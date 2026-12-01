@@ -74,8 +74,14 @@ design — but it also means **breaking that file breaks all 67**.
   `layout.js` lifts the footer as everything between `</main>` and `SITE_JS_TAG`, so a
   tag inserted *above* that marker gets swept into the footer and duplicated onto all 67
   generated pages. It is idempotent, so a rebuild does not stack copies.
-  **Vercel Web Analytics must also be enabled on the project** — the tag collects
-  nothing on its own, and the endpoint 404s until that switch is on.
+  **Web Analytics is enabled on the project and collecting.** Do not conclude
+  otherwise from the API: `aggregate_pageviews` and `count_pageviews` both answer
+  `404 Web Analytics not found` for this project while the dashboard shows real
+  numbers, because the Web Analytics *query API* is not available on the Hobby plan.
+  That 404 says nothing about whether the feature is on. It was read as "not
+  enabled" twice, and sent Josh to flip a switch that was already flipped. Read the
+  figures in the Vercel dashboard under the project's own Analytics tab, or ask him,
+  and treat the API as unavailable until the project is on Pro.
 - **`"framework": null` in `vercel.json`.** The Vercel project's preset is Next.js.
   Without this override, every deploy runs `next build`, finds no `package.json`, and
   fails. Do not remove it.
