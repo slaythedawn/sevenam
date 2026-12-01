@@ -465,6 +465,50 @@ this repository deliberately — the key's whole job is to be publicly fetchable
 which is how it proves the domain is ours. Delete that file and IndexNow returns
 403. Nothing else uses it.
 
+## Why Domain Rating is 0.3, and the disavow
+
+**Do not re-diagnose this from scratch.** `sevenam.com.au` has 417 referring domains
+and a Domain Rating of 0.3, which looks contradictory until you look at what the links
+are. Two unrelated things are in that profile.
+
+**The domain had a previous life.** Links from Airbnb across ten country domains,
+Untappd, WorldNomads and TrueLocal, anchored `seven:am`, dating 2013–2018. It was a
+café or bar before it was this. Those links are topically irrelevant to what the site
+sells now, so they pass nothing — but they are **not harmful and must not be
+disavowed**. Ahrefs does not flag them as spam and neither should we.
+
+**250 domains link-blasted the site between 17 and 28 September 2026**, about a month
+after launch. Almost all `.shop` (194), `.xyz` (29) or `.store` (25) on generated names
+— *rankzira, seoqano, indexvora, crawlviro* — Domain Rating 0, one link each. Every
+anchor is flagged `is_spam` by Ahrefs and they read like vendor copy: *"sevenam.com.au
+delivers penalty-safe API integrations and scalable scholarship links…"* (91 domains),
+*"Guest posting from SEO Express means 350 editorial sites with DR 60+…"* (61 domains).
+
+That is why nothing ranks. Not thin content, not the snippets. To Google the domain
+looks like a site buying links, so its authority is discounted to nothing.
+
+**A disavow covering those 250 domains was uploaded on 1 December 2026.** Two things
+to know if it ever needs redoing:
+
+- **The disavow tool refuses Domain properties.** The Search Console property is
+  `sc-domain:sevenam.com.au`, and the tool answers "Domain properties are not supported
+  at this time". A **URL-prefix** property for `https://sevenam.com.au/` had to be added
+  and verified first; verification is immediate because the domain is already verified
+  by DNS. Upload against that property.
+- **Google replaces the file on each upload, it does not merge.** A first attempt went
+  up with only 99 domains because the Ahrefs query had been capped at 100 rows and
+  filtered by date; the complete set comes from filtering backlinks on `is_spam` with
+  `aggregation: 1_per_domain`, which returned 250 of a 300 limit — under the cap, so
+  complete. Check the returned row count against the limit before trusting a pull.
+
+Disavowing **removes a handicap, it does not add authority**, and it does not move the
+ceiling: the whole Australian market for every term worth having is about 3,900 searches
+a month. Recovery is a recrawl cycle — weeks to a couple of months. The thing to watch
+is Domain Rating and referring domains, not rankings, which lag further behind. If DR
+lifts, the 85 pages already built start being judged on merit. If it does not move at
+all, the problem is deeper than the blast and the domain's history becomes a fair
+question.
+
 ## Design
 
 `DESIGN.md` is the playbook — the type scale with its paired leading and tracking,
