@@ -647,3 +647,35 @@ the shared `onboarding@resend.dev` sender used when `LEAD_FROM` is unset only de
 to the Resend account owner's own address. The real message is never in the response
 body — the client is the public — so read it with `get_runtime_errors` for route
 `/api/lead`, or in the function logs.
+
+
+## Open items
+
+Everything known to be outstanding, as of 1 December 2026. **Josh** means it needs an
+account or a DNS record only he can change; **either** means ask and it can be done
+from a session. Delete a line when it is done rather than letting this rot.
+
+| What | Where | Who |
+| --- | --- | --- |
+| Forge receiving MX not added | DNS provider: `receive-apne1.forge.rmta.net`, priority 10, at the root | Josh |
+| Click and Open Tracking still on | Resend › Domains › sevenam.com.au — turn both off | Josh |
+| Two dead API keys to delete | Resend › API Keys: "Sevenam site", "Sevenam site (v2)" | either |
+| `/marketing-automation` images missing | drop `img/automation-whiteboard-a1.jpg` and `img/automation-workshop-a1.jpg` in, then rebuild | Josh |
+| Confirm what `LEAD_TO` points at | Vercel › Settings › Environment Variables | Josh |
+| Check whether the disavow took | pull Domain Rating, referring domains and Search Console together, from about 1 January 2027 | either |
+| Sending key rotation | due about 1 March 2027; CI raises it, then update `KEY_ISSUED` in `tools/key-age.js` | either |
+| Positioning not decided | Meta ads line or the automation line — the growth plan argues for automation | Josh |
+| Distribution not decided | paid search, founder-time outbound, or neither | Josh |
+
+**Forge** was enabled on the domain on 1 December. Its CNAME verified; the receiving MX
+is the pending half. Sending works either way, so this is not urgent — but the domain
+reads `partially_verified` until it lands, which is easy to misread as a sending fault.
+
+**Click and Open Tracking** matter more than they look. They are on while the `insights`
+tracking CNAME is unverified, so Resend rewrites every link in outgoing mail through a
+host that does not resolve. The lead notification carries the applicant's website URL,
+which is exactly the link that gets mangled. Transactional mail does not need tracking.
+
+The last two are not tasks, they are decisions, and nothing else here substitutes for
+them: at ~27 impressions a day against a market of about 3,900 searches a month, no
+amount of site work produces leads on its own.
