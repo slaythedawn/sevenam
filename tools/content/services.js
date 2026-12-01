@@ -94,7 +94,7 @@ const PAGES = [
       note: 'Statics from four categories, each produced end to end without a shoot. Motion and cuts are made the same way; these are the frames that reproduce well on a page.',
     },
     title: 'AI Ad Creative for Ecommerce Brands | Sevenam',
-    description: 'Ad creative produced end to end on an AI line: concepts, hooks, cuts and statics, ordered on demand and delivered in days rather than weeks.',
+    description: 'Concepts, hooks, cuts and statics produced on an AI line and delivered in days rather than weeks. What that changes about how much you can test, and where it still needs a person.',
     eyebrow: 'AD CREATIVE', h1: 'Ad creative, without waiting on a shoot.',
     lead: 'Order what the account needs. It comes back in days, priced per concept.',
     s1: {
@@ -477,8 +477,8 @@ const PAGES = [
       { href: '/digital-marketing-agency-perth', label: 'Perth' },
       { href: '/digital-marketing-agency-canberra', label: 'Canberra' },
     ] },
-    title: 'Digital Marketing Agency Australia — Or Specialise | Sevenam',
-    description: 'Full-service digital agencies run Meta as one line item among many. Here is when that costs you more than it saves, and what the alternative looks like.',
+    title: 'Digital Marketing Agency in Australia | Sevenam',
+    description: 'Full-service agencies run Meta as one line item among many. Where that works, where it quietly costs more than it saves, and the questions that tell the two apart.',
     eyebrow: 'DIGITAL MARKETING', h1: 'Digital Marketing Agency',
     lead: 'Full service is a staffing model, not a performance advantage.',
     s1: {

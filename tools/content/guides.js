@@ -472,7 +472,7 @@ const PAGES = [
   {
     slug: 'gst-on-facebook-advertising',
     title: 'Do Facebook Ads Have GST in Australia? | Sevenam',
-    description: 'Yes, unless your ad account carries a valid ABN and confirms you are registered for GST. The 10% rule, the reverse charge, and what to check in payment settings.',
+    description: 'Whether Meta charges you the 10% comes down to two fields in your ad account. What the ABN and GST-registration settings actually do, how the reverse charge applies, and what to check before the next invoice.',
     eyebrow: 'GUIDE', h1: 'Do Facebook Ads Have GST?',
     lead: 'In Australia, usually yes \u2014 unless your ad account tells Meta you are a GST-registered business.',
     s1: {
