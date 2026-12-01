@@ -659,7 +659,6 @@ from a session. Delete a line when it is done rather than letting this rot.
 | --- | --- | --- |
 | Forge receiving MX not added | DNS provider: `receive-apne1.forge.rmta.net`, priority 10, at the root | Josh |
 | Click and Open Tracking still on | Resend › Domains › sevenam.com.au — turn both off | Josh |
-| Two dead API keys to delete | Resend › API Keys: "Sevenam site", "Sevenam site (v2)" | either |
 | `/marketing-automation` images missing | drop `img/automation-whiteboard-a1.jpg` and `img/automation-workshop-a1.jpg` in, then rebuild | Josh |
 | Confirm what `LEAD_TO` points at | Vercel › Settings › Environment Variables | Josh |
 | Check whether the disavow took | pull Domain Rating, referring domains and Search Console together, from about 1 January 2027 | either |
