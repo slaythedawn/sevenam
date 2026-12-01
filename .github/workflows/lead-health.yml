@@ -31,3 +31,15 @@ jobs:
           node-version: 20
       # No dependencies to install — tools/probe-lead.js is plain Node.
       - run: node tools/probe-lead.js
+
+  # Separate job on purpose. A rotation reminder is not an outage, and mixing
+  # the two would make every "lead-health failed" mail ambiguous. The job name
+  # in the failure mail says which one fired.
+  key-rotation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/key-age.js
