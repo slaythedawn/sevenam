@@ -523,7 +523,20 @@ Vercel runtime logs whatever happens next, then delivers by the first route conf
 | `RESEND_API_KEY` | Emails the lead via Resend. `reply_to` is the applicant. |
 | `LEAD_TO` | Who it goes to. **Required** alongside the key — there is no default, because this repository is public and a default would be an address on display. |
 | `LEAD_WEBHOOK` | POSTs the lead as JSON instead. |
-| `LEAD_FROM` | Sender. Defaults to Resend's `onboarding@resend.dev` until the domain is verified there. |
+| `LEAD_FROM` | Sender. Falls back to Resend's shared `onboarding@resend.dev` when unset — **set it**, see below. |
+
+**`sevenam.com.au`'s sending records are verified in Resend** (DKIM, both SPF records
+and the SPF CNAME), checked 1 December 2026. The domain reads `partially_verified`
+only because the receiving MX and the `insights` tracking CNAME are still pending, and
+neither of those has anything to do with sending. So mail *can* go out from an
+`@sevenam.com.au` address today, and `LEAD_FROM` should be set to one. Leaving it unset
+is what pins the function to the shared `onboarding@resend.dev` sender, which delivers
+to nobody but the Resend account owner — the trap below.
+
+Note also that Open and Click Tracking are **on** for this domain while the `insights`
+tracking CNAME is unverified. Resend rewrites links through that subdomain, so for
+transactional lead mail it is worth turning both off rather than shipping rewritten
+links through a host that does not resolve yet.
 
 **These live in the Vercel project, never in the repo.** With none of them set the
 function returns 503 rather than claiming success.
