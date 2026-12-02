@@ -2136,7 +2136,132 @@ const PAGES = [
     ],
     closing: { h2: 'Start with where the week goes.', p: "Tell us four things and Josh comes back with which parts of your chain are worth handing over, which are not, and whether the saving is real." },
   },
+  {
+    /* The positioning hub. The homepage sells the ad system because that is
+       what most visitors arrive for; this page exists so a referral, a direct
+       visit or an assistant reading the site can see that the business runs
+       five lines of work and not one. It is deliberately the only page that
+       describes the whole range — the money pages stay written against their
+       own search terms. */
+    slug: 'services',
+    title: 'Services — Advertising, Automation and AI Search | Sevenam',
+    description: 'Media buying, ad creative, marketing automation, AI search visibility and email. One operator running the whole marketing system, with a person approving every change.',
+    eyebrow: 'SERVICES',
+    h1: 'What Sevenam Runs',
+    lead: 'Five lines of work with one system underneath them. Most clients start with whichever piece is binding this quarter and add the next when it stops being the constraint.',
+    s1: {
+      h2: 'One system, five jobs.',
+      paras: [
+        'These pieces are usually sold as separate retainers by separate suppliers: one buys the media, one makes the creative, one wires up the CRM, one writes the posts. They rarely talk to each other, so something the account learns on Tuesday reaches the creative brief six weeks later, and the automation that was meant to catch the lead sends the sequence it was given a year ago.',
+        'Running them together is the whole point. The same read of the account that decides what to turn off today decides what to make next month, what the follow-up should say, and which questions buyers are asking that nothing on your site answers yet. One feedback loop instead of four briefs and a status call.',
+      ],
+      items: [
+        'Media buying — Meta and paid social, in your account, with the day’s decisions drafted overnight and approved by you.',
+        'Ad creative — new concepts and iterations in market weekly, without waiting on a shoot.',
+        'Marketing automation — the systems underneath the ads: lead routing, CRM, the follow-up that was always going to get built later.',
+        'AI search optimisation — whether an assistant names you when somebody asks who does this.',
+        'Email and CRM — the sequences that decide whether a lead turns into revenue.',
+      ],
+    },
+    s2: {
+      h2: 'How the work actually runs.',
+      paras: [
+        'An AI reads the account and the systems around it and drafts the decisions before you are up. You work through them, decide what runs, and we action it. Nothing changes without a person approving it — not because the model is unreliable, but because the consequences of a wrong call land on your spend rather than ours, and you should be the one making it.',
+        'Sevenam is Sydney-based and works wherever the auction runs. There is no account-manager layer: you deal with the person doing the work, which is the trade for how few accounts run at once. Everything is priced to the work and quoted after we read the account, because a business spending $30k a month and one spending $500k do not need the same thing.',
+      ],
+      items: [
+        'Your accounts, your data, your assets — permanently.',
+        'A person approves every change before it goes live.',
+        'Priced to the work, quoted once we have read the account.',
+        'Stop at the end of any month on the ongoing work.',
+      ],
+    },
+    faqs: [
+      {
+        q: 'Do I have to buy all of it?',
+        a: 'No, and most clients do not. Each line stands on its own, and the usual start is whichever one is binding this quarter — normally the ad account, sometimes the systems underneath it. We will say so if the one you asked about is the wrong place to begin.',
+      },
+      {
+        q: 'Which one should I start with?',
+        a: 'Whichever is costing you most right now. If the ads run and the spend does not convert, start with the account. If the ads work and the leads go nowhere, start with the automation. If nobody has heard of you yet, advertising has nothing to amplify and that is a different conversation.',
+      },
+      {
+        q: 'What does it cost?',
+        a: 'The setup is one fixed fee, the daily decisions a flat monthly, creative priced by package, and automation bespoke to the stack you already have. All of it is priced to the work and quoted after we read the account, which is why there is no figure on this page.',
+      },
+      {
+        q: 'Do you only work with Australian businesses?',
+        a: 'No. Sevenam is Sydney-based and most clients are Australian, but the work is remote and the auction behaves the same wherever it runs. There are pages here for New Zealand, Singapore and Malaysia because those markets differ structurally, not because the service does.',
+      },
+      {
+        q: 'Who does the work?',
+        a: 'Josh, with AI doing the reading and the drafting. There is nobody between you and the account, which is why the number of accounts running at once is deliberately small.',
+      },
+    ],
+    related: [
+      { href: '/system', title: 'The daily decisions', note: 'How the overnight read and the morning approval actually work.' },
+      { href: '/ad-creative', title: 'Ad creative', note: 'New concepts and iterations in market every week.' },
+      { href: '/marketing-automation', title: 'Marketing automation', note: 'The systems underneath the ads, built to the stack you have.' },
+      { href: '/ai-search-optimisation', title: 'AI search optimisation', note: 'Whether an assistant names you in the answer itself.' },
+      { href: '/social-media-automation', title: 'Social media automation', note: 'Publishing and reporting without the daily handling.' },
+      { href: '/email-marketing-agency', title: 'Email and CRM', note: 'The sequences that turn a captured lead into revenue.' },
+    ],
+    closing: {
+      h2: 'Start with whichever one is hurting.',
+      p: 'Four fields — your email, your site, what you spend and which line you are asking about. We read it and tell you where we would start, including when that is somewhere other than where you asked.',
+    },
+  },
 ];
+
+/* The hero sub-lead defaults to SUPPORT, which describes the Meta install. That
+   is right on the advertising pages it was written for and wrong on every line
+   of work that is not advertising — it was telling a visitor to the automation
+   and AI-search pages that this business installs Meta ads, which is the single
+   most repeated positioning sentence on the site. These pages say what is
+   actually run instead. The ads pages keep SUPPORT: their copy is written
+   against their search terms and is not broadened for tone. */
+const SUPPORT_BROAD = "Sevenam runs the marketing system end to end \u2014 the media buying, the creative that feeds it, the automation underneath it, and whether an assistant names you when a buyer asks who does this. Written decisions every morning, approved by you, priced to the work.";
+
+const SUPPORT_AUTOMATION = "Sevenam builds the system underneath your marketing \u2014 a repository of what the market is telling you, a set of agents with real job specs, and the workflows that connect them to the CRM and the tools you already own. Scoped and quoted after we map what you run.";
+
+/* OWNERSHIP names the Business Manager, the ad account and the pixel, which is
+   the right list on an advertising page and the wrong one on a page about AI
+   search or automation. Same reasoning as SUPPORT_BROAD: the structural promise
+   is identical, only the assets named change. */
+const OWNERSHIP_BROAD = {
+  h2: 'What you own at the end of it.',
+  paras: [
+    "Everything is built inside accounts you already own \u2014 the ad account and the pixel, the CRM and the data in it, the automations and the workflows that drive them, the creative files and the reporting. There is no agency-owned asset you rent access to, and nothing to negotiate over if the relationship ends.",
+    "That single structural choice is what makes the rest of it possible. An arrangement where the provider owns the asset has to be renewed; one where you own it has to be earned.",
+  ],
+  items: [
+    'Your accounts, your data, your creative library. Always.',
+    'Priced to the work, quoted once we have read the account.',
+    'Month to month, with no notice period.',
+    'Every decision written down, with the numbers behind it.',
+  ],
+};
+
+for (const slug of ['services', 'ai-search-optimisation', 'social-media-automation']) {
+  const page = PAGES.find(x => x.slug === slug);
+  if (!page) throw new Error('ownership override names a slug that does not exist: ' + slug);
+  if (!page.ownership) page.ownership = OWNERSHIP_BROAD;
+}
+
+for (const [line, slugs] of [
+  [SUPPORT_BROAD, ['services', 'ai-search-optimisation', 'social-media-automation',
+                   'digital-marketing-agency', 'digital-marketing-agency-sydney',
+                   'digital-marketing-agency-melbourne', 'digital-marketing-agency-brisbane',
+                   'digital-marketing-agency-perth', 'digital-marketing-agency-canberra']],
+  [SUPPORT_AUTOMATION, ['marketing-automation-new-zealand', 'marketing-automation-singapore',
+                        'marketing-automation-malaysia']],
+]) {
+  for (const slug of slugs) {
+    const page = PAGES.find(x => x.slug === slug);
+    if (!page) throw new Error('support override names a slug that does not exist: ' + slug);
+    if (!page.support) page.support = line;
+  }
+}
 
 function build() {
   return PAGES.map(p => ({

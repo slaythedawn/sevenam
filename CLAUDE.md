@@ -137,6 +137,16 @@ design — but it also means **breaking that file breaks all 67**.
   Automation tab moved it. **Add or rename a nav link and you must re-measure and
   move all three** — the measurement is a 20px sweep of `[data-nav-bar]` height,
   looking for where it stops being 103px and becomes 65px.
+  **That sweep no longer works on its own, measured 2 December.** `setupNav()` now
+  builds a hamburger below the breakpoint, so with JS on the bar is 65px at every
+  width and there is no 103px state to find. Measure with **JavaScript disabled**
+  and a fresh page per width (reflow carries over otherwise), watching whether
+  `[data-nav-links]` sits on its own row. Measured that way the current nav —
+  **seven links plus the Get started button**, not eight links — fits on one line
+  down to about **910px**, so 939/940 is conservative by ~30px rather than exact.
+  That slack is why swapping a label of the same length needs no re-measure. The
+  numbers were left at 939/940: moving them down to the true fit buys nothing and
+  risks the capsule bug described below.
   They were once 780 and 640, and in the 140px between them the nav was a fixed
   999px-radius pill wrapped to three rows and 152px tall: the capsule broke, and
   since the hero only takes back a fixed 128px, the nav sat on the `h1`.
@@ -429,6 +439,45 @@ and the fifteen-minute call is where qualifying is decided. If that copy is
 softened, the discretion has to survive it. Josh should have a lawyer read it if it
 ever matters commercially — it is written carefully, not written by a solicitor.
 
+## Positioning: `/services`, and the two blocks that leaked Meta everywhere
+
+**Positioning was decided on 2 December: the site sells the whole system, not Meta
+ads.** Josh runs five lines — media buying, ad creative, marketing automation, AI
+search optimisation, and email/CRM — and the homepage, hero and nav sold only the
+first. That is now fixed, and the fix has a shape worth keeping.
+
+**The two layers do different jobs and must not be confused.** The homepage, hero,
+nav and `/services` are the *positioning* layer: what a referral, a direct visit or
+an assistant reads to learn what the business is. The 87 SEO pages are the
+*acquisition* layer, written against search terms. Broadening positioning does
+**not** license rewriting the money pages — `growth systems` is 20 searches a month
+and can carry a homepage but can never carry a ranking.
+
+`/services` is the hub, generated from `tools/content/services.js` like any other
+service page — no new layout component, just `related` doing the card grid. It is
+deliberately the only page that describes the whole range.
+
+**`SUPPORT` and `OWNERSHIP` are the trap.** Both are constants in each
+`tools/content/*.js`, rendered on all 70 generated pages, and both were written for
+an advertising page:
+
+- `SUPPORT` is the hero sub-lead. It said *"Sevenam installs a Meta advertising
+  system on your own ad account"* — the single most repeated positioning sentence on
+  the site, and it was appearing under the hero of `/marketing-automation`,
+  `/ai-search-optimisation`, `/social-media-automation` and the three automation
+  market pages, telling those visitors the business does something else.
+- `OWNERSHIP` is the "What you own at the end of it" section. It names the Business
+  Manager, the ad account and the pixel — the right asset list on an ads page and the
+  wrong one on a page about AI search.
+
+Both are per-page overridable (`p.support`, `p.ownership`). `services.js` now
+carries `SUPPORT_BROAD`, `SUPPORT_AUTOMATION` and `OWNERSHIP_BROAD` plus an explicit
+slug list that assigns them, so the override is in one readable place rather than
+scattered through the page objects, and an unknown slug in that list **throws**
+rather than being skipped. The 22 advertising pages keep the originals on purpose.
+**Add a non-advertising page and you must add it to those lists**, or it ships
+announcing that Sevenam installs Meta ads.
+
 ## Icons and social cards
 
 `img/favicon.svg` is the source — volt square, ink 7. The PNGs beside it
@@ -711,7 +760,6 @@ from a session. Delete a line when it is done rather than letting this rot.
 | Confirm what `LEAD_TO` points at | Vercel › Settings › Environment Variables | Josh |
 | Check whether the disavow took | pull Domain Rating, referring domains and Search Console together, from about 1 January 2027 | either |
 | Sending key rotation | due about 1 March 2027; CI raises it, then update `KEY_ISSUED` in `tools/key-age.js` | either |
-| Positioning not decided | two pages now exist on the AI-search line (2 Dec) but the homepage, nav and hero still sell Meta ads | Josh |
 | Distribution not decided | paid search, founder-time outbound, or neither | Josh |
 
 **Forge** was enabled on the domain on 1 December. Its CNAME verified; the receiving MX
