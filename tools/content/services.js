@@ -2018,6 +2018,124 @@ const PAGES = [
       { href: '/email-marketing-agency', title: 'Email and CRM', note: 'Keeping a long cycle warm.' },
     ],
   },
+  {
+    /* The biggest measured opportunity on this site, and the newest. In Australia
+       "ai search optimisation" is 700 a month at difficulty 22 and a $19 CPC --
+       the highest commercial signal in anything scanned for this business. Around
+       it: "ai visibility" 400, "generative engine optimisation" 600, "llm seo"
+       350, "geo agency" 300 at difficulty 5, "answer engine optimization" 200.
+       About 2,550 a month between them, against 1,680 for the whole Meta-ads
+       cluster this site was built around.
+
+       The category genuinely did not exist eighteen months ago, which is why the
+       page is written to explain rather than to sell: most people searching these
+       terms are still working out whether the thing is real. The honest answer --
+       that nobody can guarantee a citation, and anyone promising one is selling
+       something -- is the page's strongest asset, not a hedge. */
+    slug: 'ai-search-optimisation',
+    title: 'AI Search Optimisation and GEO in Australia | Sevenam',
+    description: 'Ranking earns a link; being cited earns the answer. What actually decides whether an assistant names your brand, what nobody can promise, and how to find out where you stand now.',
+    eyebrow: 'AI SEARCH', h1: 'AI Search Optimisation',
+    lead: 'Ranking gets you a link. Being cited gets you the answer — and increasingly the answer is where the question stops.',
+    s1: {
+      h2: 'What actually changed.',
+      paras: [
+        "A classic search result is a list to choose from. An assistant answer is a decision already made: it names two or three sources, summarises them, and most people stop there. The click that used to be the prize is now the exception, and the brands being named are not always the ones ranking first.",
+        "That gap is the whole discipline. It has four or five names — generative engine optimisation, answer engine optimisation, LLM SEO, AI search optimisation — which tells you how new it is. The names will settle. The underlying question will not: when a model is asked who does this in Australia, does it say you?",
+      ],
+      items: [
+        'Assistants cite sources; they rarely send the traffic a ranking would.',
+        'Being summarised accurately matters more than being summarised first.',
+        'The sources models reach for are not the ones that rank best.',
+        'Nothing here replaces search. It takes the top of it.',
+      ],
+    },
+    s2: {
+      h2: 'What influences it, and what nobody can promise.',
+      paras: [
+        "What helps is unglamorous: saying plainly what you do and who for, in language a model can lift without interpreting; being described consistently in the places models already trust; and publishing the specifics — numbers, methods, limits — that make a page worth quoting rather than paraphrasing. Structure helps because it removes ambiguity, not because a schema tag is a ranking signal.",
+        "What nobody can promise is a citation. There is no index to submit to, no console, no ranking report, and the same prompt asked twice can answer differently. Any agency quoting you a guaranteed position in an assistant's answer is selling a thing that does not exist. The honest measure is directional: ask the models the questions your buyers ask, record what comes back, change something, ask again.",
+      ],
+      items: [
+        'Plain, liftable copy beats keyword density, because the model is reading not matching.',
+        'Consistency across the places models already trust, not volume of new pages.',
+        'Specifics — figures, methods, caveats — are what make a page quotable.',
+        'Measurement is a tracked panel of prompts over time, not a rank check.',
+      ],
+    },
+    faqs: [
+      { q: 'What is the difference between GEO, AEO and LLM SEO?', a: "Mostly nothing. Generative engine optimisation, answer engine optimisation and LLM SEO are four names for the same question: whether an assistant names you when someone asks what you do. The naming is unsettled because the category is about eighteen months old. Pick whichever term your team will actually use and ignore the rest." },
+      { q: 'Does this replace SEO?', a: "No, and treating it as a replacement is the common mistake. Assistants are largely reading pages that ordinary search already surfaces, so the work that makes a page findable still matters. What changes is what a good page has to do once it is found: it has to be quotable, not just rankable." },
+      { q: 'Can you guarantee my brand gets cited?', a: "No, and nobody can. There is no submission, no index, no console and no ranking position to buy. The same prompt can answer differently on consecutive runs. Anyone offering a guarantee is describing a mechanism that does not exist." },
+      { q: 'How would I know whether any of this is working?', a: "By asking. Take the twenty or thirty questions a buyer would actually type, put them to the assistants your market uses, and record who gets named and how you are described. Repeat it on a schedule. That panel is slow and unglamorous and it is the only honest measurement available today." },
+      { q: 'Is an llms.txt file worth adding?', a: "It costs nothing and it is not magic. It is a plain summary of what a site is and which pages matter, served at a predictable address. No assistant is obliged to read it and none will cite you because it exists. We publish one for this site because writing down what we do in plain language is useful whoever reads it." },
+      { q: 'Where does this sit next to the advertising work?', a: "Alongside it, not instead. Paid acquisition buys attention now; being the named answer compounds and costs nothing per query. They fail differently too, which is the point of running both — an ad account can be switched off by one platform decision, and an assistant's answer cannot." },
+    ],
+    related: [
+      { href: '/marketing-automation', title: 'Marketing automation', note: 'The systems underneath.' },
+      { href: '/meta-ads-mcp', title: 'Meta Ads MCP', note: 'Pointing an agent at a live account.' },
+      { href: '/learn', title: 'The guides', note: 'Everything published, in order.' },
+      { href: '/what-are-meta-ads', title: 'What Meta ads are', note: 'The channel, from the start.' },
+    ],
+    closing: { h2: 'Find out where you stand.', p: "Tell us four things and Josh comes back with what the assistants currently say about your category, where you appear in it, and whether that is worth acting on yet." },
+  },
+  {
+    /* "social media automation" is only 150 a month in Australia, but its traffic
+       potential is 1,200 -- the highest of anything scanned for this site. The
+       page ranking first for it earns far more than the head term alone, because
+       the surrounding long tail is enormous. That is the whole case for this page;
+       the head term by itself would not justify it.
+
+       Deliberately NOT built alongside it: "content automation" (80 a month,
+       traffic potential 0), "content marketing automation" (60), "ai content
+       agency" (30) and "growth systems" (20). Josh asked for pages on those and
+       the demand is not there -- see the note in the growth plan. */
+    slug: 'social-media-automation',
+    title: 'Social Media Automation That Does Not Sound Automated | Sevenam',
+    description: 'Most social automation saves the wrong hour: it schedules posts nobody was going to miss. Where the real time goes, which parts survive being handed to a machine, and which do not.',
+    eyebrow: 'AUTOMATION', h1: 'Social Media Automation',
+    lead: 'Scheduling was never the expensive part. The expensive part is deciding what is worth posting, and that is the part most tools leave alone.',
+    s1: {
+      h2: 'The hour most tools save is the cheap one.',
+      paras: [
+        "Queue a month of posts and you have automated the typing. The work that actually consumes a week is upstream of that: deciding what to make, judging whether the last thing worked, cutting the version that fits each placement, and keeping all of it recognisably one brand. A scheduler does none of it and was never meant to.",
+        "So the question is not which tool to buy. It is which decisions in the chain can be handed over safely, which need a person, and where the handover point sits. Put it in the wrong place and you get volume that costs you more attention to supervise than doing it by hand would have.",
+      ],
+      items: [
+        'Scheduling is the smallest cost in the chain and the first thing automated.',
+        'Production, resizing and versioning absorb most of the week.',
+        'Judging what worked is where automation pays, and where it is rarest.',
+        'Volume without judgement is a cost, not an output.',
+      ],
+    },
+    s2: {
+      h2: 'Where the line sits.',
+      paras: [
+        "Machines are good at the parts with a right answer: cutting one asset into every placement, enforcing the brand's own rules, assembling variants from pieces that already exist, pulling what performed into a form somebody can read on Monday. Those are rules and arithmetic, and they do not get worse at three in the morning.",
+        "They are bad at the parts that require taste or carry risk — what to say when something goes wrong, whether a joke lands in this market this week, whether a claim is one a regulator would accept. Those stay with a person, which means the system has to be built so a person can see what it is about to do and stop it. Approval is a feature, not friction.",
+      ],
+      items: [
+        'Automate what has a right answer: formats, sizes, rules, reporting.',
+        'Keep taste, risk and anything regulated with a person.',
+        'An approval gate the person actually reads, not a notification they mute.',
+        'Everything the system does is written down, so it can be audited later.',
+      ],
+    },
+    faqs: [
+      { q: 'Is this just a scheduling tool?', a: "No — scheduling is the part already solved and the cheapest hour in the week. The work here is upstream: producing the variants, enforcing the brand rules, and turning what performed into something a person can act on. A scheduler is where the output lands, not what produces it." },
+      { q: 'Will automated social sound automated?', a: "It will if you automate the wrong half. Hand over formats, sizes, versioning and reporting and the voice is untouched, because a person still decides what is being said. Hand over the saying and it reads exactly as you fear. The line is the whole design problem." },
+      { q: 'What stays with a human?', a: "Anything requiring taste or carrying risk: tone in a bad week, whether a joke lands, anything a regulator might read, and the final yes before something publishes. The system is built so those moments are visible and interruptible rather than buried in a queue." },
+      { q: 'Does this work for a small team?', a: "It is mostly built for small teams — a large one can absorb the manual version. The caution is that a system needs supervising, and a team of one who automates badly has swapped a known cost for a hidden one. Start by automating the part you can check at a glance." },
+      { q: 'How does this relate to the advertising work?', a: "Creative production overlaps almost entirely. The same line that produces ad concepts, hooks and cuts produces organic variants, and the same measurement tells you which earned attention. Running them as separate functions duplicates the expensive half." },
+    ],
+    related: [
+      { href: '/marketing-automation', title: 'Marketing automation', note: 'The wider system.' },
+      { href: '/ad-creative', title: 'Ad creative', note: 'Where the variants come from.' },
+      { href: '/ai-search-optimisation', title: 'AI search optimisation', note: 'Being the cited answer.' },
+      { href: '/social-media-advertising-agency', title: 'Paid social', note: 'The media side.' },
+    ],
+    closing: { h2: 'Start with where the week goes.', p: "Tell us four things and Josh comes back with which parts of your chain are worth handing over, which are not, and whether the saving is real." },
+  },
 ];
 
 function build() {

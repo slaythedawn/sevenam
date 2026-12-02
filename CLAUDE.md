@@ -465,6 +465,54 @@ this repository deliberately — the key's whole job is to be publicly fetchable
 which is how it proves the domain is ours. Delete that file and IndexNow returns
 403. Nothing else uses it.
 
+## llms.txt, and the AI-search pages
+
+`llms.txt` at the site root is a plain-language map of the site for anything reading
+it to answer a question rather than to crawl it. **It is generated** by
+`tools/build-llms.js`, which `build-pages.js` runs, and `check.js` fails the build if
+it names a page that no longer exists. Titles and descriptions are lifted from the
+built HTML, so the file cannot disagree with the pages; the groups and their slugs are
+the only hand-kept part.
+
+It lists 27 pages, not all 87, on purpose — llms.txt is a summary, and dumping every
+page is the sitemap again, which is already served. A slug listed that does not exist
+stops the build rather than being skipped silently.
+
+**It promises nothing.** No assistant is obliged to read it and none will cite Sevenam
+because it exists. `/ai-search-optimisation` says exactly that on the page, and the
+file is worth keeping for the same reason the page is honest: writing down plainly what
+this business does is useful whoever reads it. `robots.txt` already admits GPTBot,
+OAI-SearchBot, ClaudeBot, PerplexityBot and Google-Extended.
+
+**Two pages were added on 2 December, both on measured demand:**
+
+- `/ai-search-optimisation` — the biggest opportunity measured for this site. In
+  Australia *ai search optimisation* is 700 a month at difficulty 22 with a **$19 CPC**,
+  the highest commercial signal in anything scanned here; around it *ai visibility* 400,
+  *generative engine optimisation* 600, *llm seo* 350, *geo agency* 300 at difficulty 5,
+  *answer engine optimization* 200. About **2,550 a month**, against 1,680 for the whole
+  Meta-ads cluster this site was built around.
+- `/social-media-automation` — only 150 a month, but a **traffic potential of 1,200**,
+  the highest of anything scanned. The head term alone would not justify the page; the
+  long tail around it does.
+
+**Deliberately not built, because the demand is not there.** Do not add these because
+they sound like services this business offers:
+
+| Term | AU volume | Note |
+| --- | --- | --- |
+| growth systems | 20 | Sevenam's own positioning language. Nobody searches it. |
+| content automation | 80 | Traffic potential 0. |
+| content marketing automation | 60 | Traffic potential 10. |
+| ai content agency | 30 | |
+| social media ai tools | 30 | Difficulty 79. |
+| ai growth agency | 0 | |
+| brand visibility in ai | 0 | |
+
+The lesson that produced this table: `/ecommerce-facebook-ads-agency` was built as the
+site's core positioning and the term is **20 searches a month**. Check volume before
+writing a page, not after.
+
 ## Why Domain Rating is 0.3, and the disavow
 
 **Do not re-diagnose this from scratch.** `sevenam.com.au` has 417 referring domains
@@ -663,7 +711,7 @@ from a session. Delete a line when it is done rather than letting this rot.
 | Confirm what `LEAD_TO` points at | Vercel › Settings › Environment Variables | Josh |
 | Check whether the disavow took | pull Domain Rating, referring domains and Search Console together, from about 1 January 2027 | either |
 | Sending key rotation | due about 1 March 2027; CI raises it, then update `KEY_ISSUED` in `tools/key-age.js` | either |
-| Positioning not decided | Meta ads line or the automation line — the growth plan argues for automation | Josh |
+| Positioning not decided | two pages now exist on the AI-search line (2 Dec) but the homepage, nav and hero still sell Meta ads | Josh |
 | Distribution not decided | paid search, founder-time outbound, or neither | Josh |
 
 **Forge** was enabled on the domain on 1 December. Its CNAME verified; the receiving MX

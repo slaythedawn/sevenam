@@ -189,6 +189,23 @@ try {
   fail('sitemap.xml', 'unreadable: ' + e.message);
 }
 
+/* llms.txt names a short list of pages for anything reading the site to answer
+   a question. It is generated from the built HTML, so the risk is not a typo —
+   it is a page being renamed or dropped while the file keeps describing it.
+   A dead link in a file whose whole purpose is being quoted is worse than no
+   file, because the quote outlives the page. */
+try {
+  const llms = fs.readFileSync(path.join(ROOT, 'llms.txt'), 'utf8');
+  const named = [...llms.matchAll(/\]\((https?:\/\/[^)]+)\)/g)]
+    .map(m => m[1].replace(ORIGIN, '') || '/');
+  if (!named.length) fail('llms.txt', 'lists no pages');
+  for (const n of named) {
+    if (!routes.has(n)) fail('llms.txt', `lists ${n}, which is not a page`);
+  }
+} catch (e) {
+  fail('llms.txt', 'unreadable: ' + e.message);
+}
+
 /* Serverless functions. There is no build step and no staging, so a syntax error
    in api/ reaches production and only shows up when someone submits the form —
    by which point the lead is the thing being lost. Loading each file catches

@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Automation That Does Not Sound Automated | Sevenam</title>
+<meta name="description" content="Most social automation saves the wrong hour: it schedules posts nobody was going to miss. Where the real time goes, which parts survive being handed to a machine, and which do not.">
+<link rel="canonical" href="https://sevenam.com.au/social-media-automation">
+<meta property="og:title" content="Social Media Automation That Does Not Sound Automated | Sevenam">
+<meta property="og:description" content="Most social automation saves the wrong hour: it schedules posts nobody was going to miss. Where the real time goes, which parts survive being handed to a machine, and which do not.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sevenam.com.au/social-media-automation">
+<meta property="og:site_name" content="Sevenam">
+<meta property="og:image" content="https://sevenam.com.au/og/social-media-automation.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Social Media Automation — Sevenam">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0A0A0A">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sevenam.com.au/#org","name":"Sevenam","url":"https://sevenam.com.au","description":"Sevenam builds growth systems with AI and technology — Meta advertising installed on businesses' own ad accounts, the creative that feeds it, and marketing automation across the wider business.","founder":{"@type":"Person","name":"Josh Peacock","jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/josh-peacock-b36b6b20/"]},"areaServed":"AU","address":{"@type":"PostalAddress","addressLocality":"Sydney","addressRegion":"NSW","addressCountry":"AU"}},{"@type":"WebPage","url":"https://sevenam.com.au/social-media-automation","name":"Social Media Automation That Does Not Sound Automated | Sevenam","description":"Most social automation saves the wrong hour: it schedules posts nobody was going to miss. Where the real time goes, which parts survive being handed to a machine, and which do not.","isPartOf":{"@id":"https://sevenam.com.au/#org"}},{"@type":"Service","name":"Social Media Automation","serviceType":"Meta advertising","provider":{"@id":"https://sevenam.com.au/#org"},"areaServed":"AU","url":"https://sevenam.com.au/social-media-automation"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this just a scheduling tool?","acceptedAnswer":{"@type":"Answer","text":"No — scheduling is the part already solved and the cheapest hour in the week. The work here is upstream: producing the variants, enforcing the brand rules, and turning what performed into something a person can act on. A scheduler is where the output lands, not what produces it."}},{"@type":"Question","name":"Will automated social sound automated?","acceptedAnswer":{"@type":"Answer","text":"It will if you automate the wrong half. Hand over formats, sizes, versioning and reporting and the voice is untouched, because a person still decides what is being said. Hand over the saying and it reads exactly as you fear. The line is the whole design problem."}},{"@type":"Question","name":"What stays with a human?","acceptedAnswer":{"@type":"Answer","text":"Anything requiring taste or carrying risk: tone in a bad week, whether a joke lands, anything a regulator might read, and the final yes before something publishes. The system is built so those moments are visible and interruptible rather than buried in a queue."}},{"@type":"Question","name":"Does this work for a small team?","acceptedAnswer":{"@type":"Answer","text":"It is mostly built for small teams — a large one can absorb the manual version. The caution is that a system needs supervising, and a team of one who automates badly has swapped a known cost for a hidden one. Start by automating the part you can check at a glance."}},{"@type":"Question","name":"How does this relate to the advertising work?","acceptedAnswer":{"@type":"Answer","text":"Creative production overlaps almost entirely. The same line that produces ad concepts, hooks and cuts produces organic variants, and the same measurement tells you which earned attention. Running them as separate functions duplicates the expensive half."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sevenam.com.au/"},{"@type":"ListItem","position":2,"name":"Social Media Automation","item":"https://sevenam.com.au/social-media-automation"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<style>x-dc{display:none!important}</style>
+<style>html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style>
+<style>
+  html, body { margin:0; padding:0; }
+  body { font-family:'Inter Tight', -apple-system, system-ui, sans-serif; background:#F7F7F5; color:#0A0A0A; -webkit-font-smoothing:antialiased; }
+  a { color:#0A0A0A; text-decoration:none; }
+  a:hover { color:#55554F; }
+  * { box-sizing:border-box; }
+  @media (max-width: 720px) {
+    section { padding-left:20px !important; padding-right:20px !important; }
+    h1 { letter-spacing:-0.03em !important; }
+    img { max-width:100%; }
+  }
+  @media (max-width: 420px) { body { -webkit-text-size-adjust:100%; } }
+</style>
+<style>
+  html, body { margin:0; padding:0; }
+  body { font-family:'Inter Tight', -apple-system, system-ui, sans-serif; background:#F7F7F5; color:#0A0A0A; -webkit-font-smoothing:antialiased; }
+  a { color:#0A0A0A; text-decoration:none; }
+  a:hover { color:#55554F; }
+  * { box-sizing:border-box; }
+  @keyframes pulseDot { 0%, 100% { opacity:1; } 50% { opacity:0.3; } }
+  @keyframes chipIn { from { opacity:0; transform:translateY(-6px); } to { opacity:1; transform:none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+  @media (max-width: 939px) { [data-nav-links] { order:3; width:100%; justify-content:flex-start; overflow-x:auto; padding-bottom:4px; scrollbar-width:none; } [data-nav-links]::-webkit-scrollbar { display:none; } [data-nav-bar] { padding:12px 20px !important; min-height:64px !important; } }
+</style>
+<style id="sv-theme">
+/* ============================================================== the nav ====
+   A floating capsule rather than a bar welded to the top of the viewport. The
+   header goes transparent and loses its rule; the inner row becomes a
+   translucent pill that blurs whatever is behind it, so it reads over the hero
+   image and over paper sections alike.
+
+   [data-nav-bar] and [data-nav-links] are behaviour hooks for site.js and are
+   only styled here, never restructured. */
+header[style*="position: sticky"] {
+  /* fixed, not sticky. Sticky keeps the header in flow, so a transparent one
+     lets the page background show above the hero and the pill floats over a
+     white strip. Fixed lifts it out, the hero fills from y=0 behind it, and the
+     first section takes the height back as padding. */
+  position: fixed !important;
+  left: 0; right: 0;
+  background: transparent !important;
+  border-bottom: 0 !important;
+  top: 14px !important;
+  padding: 0 20px;
+  pointer-events: none;
+}
+header[style*="position: sticky"] [data-nav-bar] {
+  pointer-events: auto;
+  min-height: 62px !important;
+  padding: 9px 10px 9px 22px !important;
+  border-radius: 999px;
+  /* Near-solid. At .72 the pill went muddy grey over Paper sections and the nav
+     links lost contrast — a translucent dark fill only works when what is behind
+     it is reliably dark, and half these pages open on Paper. */
+  background: rgba(10, 10, 10, 0.92);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.10),
+    0 16px 40px -16px rgba(0, 0, 0, 0.8);
+}
+
+/* The hero sits under a floating nav now, so it needs the height back that the
+   old sticky bar used to occupy. */
+main > section:first-of-type { padding-top: 128px !important; }
+
+/* On a phone the nav wraps to more than one line, so a fixed header of unknown
+   height cannot be cleared by a fixed padding — the h1 ended up underneath it on
+   several pages. Below the wrap it goes back to sticky and in flow, which pushes
+   content down by exactly its own height whatever that turns out to be. The
+   floating capsule is a desktop flourish.
+
+   This breakpoint must match the one in the page stylesheet that sends
+   [data-nav-links] to its own full-width row, and the min-width in setupNav().
+   All three are 939px, because 940 is the first width where the EIGHT links,
+   the logo and the button fit on one line — measured after the Automation tab
+   was added, which pushed it up from 830.
+
+   It used to say 640 here and 780 there, and the gap between them was a fixed
+   999px-radius pill wrapped to three rows and 152px tall: the capsule shape
+   broke, and because the hero only takes back a fixed 128px of padding, a 152px
+   nav sat on top of the h1. Change one of these two numbers and you must change
+   the other, and re-measure the fit width if a nav link is ever added. */
+@media (max-width: 939px) {
+  header[style*="position: sticky"] {
+    position: sticky !important;
+    top: 0 !important; padding: 0;
+    background: rgba(10, 10, 10, 0.94) !important;
+    backdrop-filter: blur(18px) saturate(150%);
+    -webkit-backdrop-filter: blur(18px) saturate(150%);
+  }
+  header[style*="position: sticky"] [data-nav-bar] {
+    border-radius: 0; border: 0; background: transparent; box-shadow: none;
+    min-height: 0 !important; padding: 10px 16px !important;
+    gap: 8px 12px !important;
+  }
+  /* Not zero. The floating capsule needed 128px taken back; an in-flow bar needs
+     none of it — but taking all of it away left 2px between the nav and the
+     eyebrow on every page, which read as the header sitting on the content. */
+  main > section:first-of-type { padding-top: 44px !important; }
+
+  /* The page stylesheet sends the links to their own full-width row, which put
+     the logo, the button and the links on three separate lines — 156px of
+     sticky nav, 18% of a phone viewport, held there for the whole scroll. The
+     links scroll horizontally anyway, so they do not need the full width: they
+     take the remaining space on the button's line instead and the bar comes
+     down to 105px at every width from 320 up. */
+  /* Tried and reverted: a blanket "padding: 80px" on every section made the
+     homepage LONGER, 18,856px to 19,176px. Most sections are deliberately set to
+     padding-top: 0 so a stacked run does not double up, and a blanket rule put
+     80px back on every one of them. Section padding is 6.5% of this page — the
+     height is the content, and the only real lever is showing less of it. */
+
+  /* The hamburger. Everything here is scoped to [data-nav-ready], which only
+     setupNav() sets — so with JS off none of it applies and the links stay the
+     scrolling row below, rather than hiding behind a button that cannot open. */
+  [data-nav-toggle] { display: inline-flex !important; color: #F7F7F5 !important; }
+  /* space-between across three items pushed the logo into the middle-right once
+     the button joined the row. Pack them left and let the nav claim the rest. */
+  [data-nav-bar][data-nav-ready] { justify-content: flex-start !important; }
+  [data-nav-bar][data-nav-ready] > a:first-of-type { margin-right: auto !important; }
+  [data-nav-bar][data-nav-ready] [data-nav-links] { display: none !important; }
+  [data-nav-bar][data-nav-ready][data-nav-open] [data-nav-links] {
+    display: flex !important;
+    order: 3 !important;
+    width: 100% !important;
+    flex: 0 0 100% !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0 !important;
+    overflow: visible !important;
+    padding: 8px 0 4px !important;
+    margin-top: 6px !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+  }
+  /* A stacked link is a row you tap, not a word you aim at. */
+  [data-nav-bar][data-nav-ready][data-nav-open] [data-nav-links] > * {
+    display: block !important;
+    width: 100% !important;
+    padding: 13px 4px !important;
+    font-size: 17px !important;
+  }
+
+  [data-nav-links] {
+    order: 0 !important;
+    width: auto !important;
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    overflow-x: auto !important;
+    justify-content: flex-start !important;
+    padding-bottom: 0 !important;
+    /* Sharing a line with the button means the last link gets sliced mid-word at
+       the scroll edge, which reads as broken rather than as "there is more".
+       The fade turns the cut into an affordance; the padding keeps the text off
+       the button. */
+    padding-right: 14px !important;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 20px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 20px), transparent);
+  }
+}
+
+/* The hamburger exists only below the breakpoint; above it the seven links fit
+   on one line and a menu button would be a step backwards. */
+[data-nav-toggle] { display: none; }
+
+/* ======================================================= grid robustness ==
+   A grid item will not shrink below its own min-content width unless it is told
+   it may, and a track that cannot shrink pushes the whole grid past its
+   container. Chromium resolved the case-study strip to one column on a phone;
+   Safari widened the layout viewport instead and rendered two columns with the
+   second sliced off the screen — cards side by side, the right one wrapping one
+   word per line.
+
+   min-width: 0 on grid children is the fix for that class of bug in every
+   engine, and it is a no-op wherever the content already fits. */
+main [style*="display: grid"] > * { min-width: 0; }
+
+/* The other half of it. auto-fit can resolve to a single track on a narrow
+   screen, and a "grid-column: span 2" child then demands a second one — which
+   the engine invents. index.html already neutralised the span below 720px;
+   moving it here extends the same guard to all 71 pages and up to the width
+   where a second column is genuinely wanted. */
+@media (max-width: 829px) {
+  main [style*="grid-column: span 2"] { grid-column: auto !important; }
+}
+
+/* And the half that min-width: 0 did not fix. Reported again from a real
+   iPhone after the first attempt shipped: two case-study cards side by side,
+   the second sliced off the screen, its text wrapping one word per line.
+
+   The card grids are written minmax(min(240px, 100%), 1fr), and that min()
+   is the guard that is supposed to let a track shrink below its floor on a
+   narrow screen. Chromium honours it. WebKit resolves the 100% against a
+   container width it does not consider definite yet, keeps the pixel floor,
+   fits two tracks it has no room for, and overflows.
+
+   So stop asking an engine to work it out. Below the width where a second
+   column could honestly fit, name one column outright. The substring
+   "minmax(min(" hits exactly the ~100 card grids and none of the small stat
+   grids, which are written minmax(180px, 1fr) and are meant to sit two-up on
+   a phone — forcing those to one column is what made the page taller last
+   time.
+
+   Two thresholds because the floors differ: a 280px-and-up card needs
+   2*280 + 20 gap + 64 section padding before a second column is real. */
+@media (max-width: 719px) {
+  main [style*="minmax(min(3"] { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 599px) {
+  main [style*="minmax(min(2"] { grid-template-columns: 1fr !important; }
+}
+
+/* ============================================================ atmosphere ==
+   Ink sections become floating panels rather than full-bleed bands: inset from
+   the page edge with a large radius, over a Volt mesh. Glass needs something
+   behind it to refract, and a flat #0A0A0A gives it nothing — this is what makes
+   the tiles read as glass rather than as grey rectangles.
+
+   The hero keeps its full bleed; only the sections below float. */
+main section[style*="background: rgb(10, 10, 10)"] {
+  position: relative; isolation: isolate;
+  border-radius: 36px;
+  margin: 0 24px;
+  /* clip, not hidden: overflow-clip-margin lets a card's 4px hover lift and its
+     glow cross the panel edge without being sliced off, while the corners still
+     clip. "hidden" cut the top off every card sitting flush to the edge. */
+  overflow: clip;
+  overflow-clip-margin: 16px;
+}
+/* A run of adjacent Ink sections is one panel, not a stack of them. Without
+   this, three sections in a row each round separately and the internal seams
+   read as a rendering bug. Square the inside edges; keep the outer corners. */
+main > section[style*="background: rgb(10, 10, 10)"] + section[style*="background: rgb(10, 10, 10)"] {
+  border-top-left-radius: 0; border-top-right-radius: 0;
+}
+main > section[style*="background: rgb(10, 10, 10)"]:has(+ section[style*="background: rgb(10, 10, 10)"]) {
+  border-bottom-left-radius: 0; border-bottom-right-radius: 0;
+}
+
+/* The footer is full-bleed Ink and sits outside main, so a floating last section
+   left a 24px notch either side of it — visible on 63 of 68 pages. The last Ink
+   section merges into the footer instead: full width, with the shoulder rounded
+   where it rises out of a Paper section above. Closing CTA and footer then read
+   as one dark base rather than a panel dropped onto a bar. */
+main > section[style*="background: rgb(10, 10, 10)"]:last-child {
+  margin: 0;
+  border-radius: 36px 36px 0 0;
+}
+/* Unless it continues a run of Ink, in which case there is no shoulder to round. */
+main > section[style*="background: rgb(10, 10, 10)"] + section[style*="background: rgb(10, 10, 10)"]:last-child {
+  border-radius: 0;
+}
+
+/* The hero is full bleed. Anything continuing straight out of it has to be too,
+   or a full-width band flows into an inset panel and the corners look broken. */
+main > section[style*="background: rgb(10, 10, 10)"]:first-of-type,
+main > section[style*="background: rgb(10, 10, 10)"]:first-of-type + section[style*="background: rgb(10, 10, 10)"] {
+  border-radius: 0 !important; margin: 0;
+}
+main section[style*="background: rgb(10, 10, 10)"]::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(880px 520px at 84% -10%, rgba(216, 255, 0, 0.22), transparent 58%),
+    radial-gradient(720px 480px at 10% 106%, rgba(216, 255, 0, 0.13), transparent 60%),
+    radial-gradient(1100px 700px at 50% 50%, rgba(255, 255, 255, 0.07), transparent 72%);
+}
+
+/* Grain. A flat gradient on a large dark panel bands on cheap screens and reads
+   as digital; a little noise breaks the ramp and gives the surface a material.
+   Generated inline so it costs no request. */
+main section[style*="background: rgb(10, 10, 10)"]::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  opacity: 0.24; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ============================================================ glass tiles ==
+   Cards on Ink. A real front surface: a bright top edge, a visible fill, a
+   saturating blur, and a wide shadow so the tile sits above the panel. */
+[style*="border: 1px solid rgb(35, 35, 32)"][style*="border-radius"] {
+  /* background-IMAGE, never the shorthand. The shorthand replaces the fill, and
+     several cards set their own — the homepage quote is background: rgb(22,22,19)
+     with #F7F7F5 text, so replacing it turned white text onto a near-white card.
+     A sheen layered over whatever colour the element already has works on every
+     surface. !important is still needed: the inline "background" shorthand sets
+     background-image: none, which would otherwise win. */
+  background-image:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.025) 58%) !important;
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  border-color: rgba(255, 255, 255, 0.17) !important;
+  border-radius: 16px !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 28px 60px -24px rgba(0, 0, 0, 0.95);
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1),
+              box-shadow 0.5s cubic-bezier(0.2, 0.7, 0.2, 1),
+              border-color 0.3s ease;
+}
+/* Movement means clickable. A lift is a promise that something happens on click,
+   and 49 of the 107 cards on this site are not links at all — hovering one and
+   getting a lift is a false affordance.
+
+   So the lift belongs to cards that ARE an <a>, where the whole surface is the
+   target. Everything else gets an acknowledgement without a promise: the edge
+   brightens and the sheen lifts, nothing moves, and the cursor stays an arrow. */
+a[style*="border: 1px solid rgb(35, 35, 32)"][style*="border-radius"]:hover {
+  transform: translateY(-4px);
+  border-color: rgba(216, 255, 0, 0.5) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    0 36px 70px -26px rgba(0, 0, 0, 1),
+    0 0 34px -6px rgba(216, 255, 0, 0.22);
+}
+[style*="border: 1px solid rgb(35, 35, 32)"][style*="border-radius"]:not(a):hover {
+  transform: none;
+  border-color: rgba(255, 255, 255, 0.26) !important;
+  background-image:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.155), rgba(255, 255, 255, 0.04) 58%) !important;
+}
+
+/* ================================================================= depth ==
+   Paper cards get a larger radius and a real lift. 4-6px corners are what make
+   a layout read as utilitarian; 16px is the single biggest visual change here. */
+[style*="background: rgb(255, 255, 255)"][style*="border-radius: 6px"],
+[style*="background: rgb(255, 255, 255)"][style*="border-radius: 8px"],
+[style*="background: rgb(255, 255, 255)"][style*="border-radius: 4px"] {
+  border-radius: 16px !important;
+  box-shadow:
+    0 2px 4px rgba(10, 10, 10, 0.05),
+    0 18px 44px -18px rgba(10, 10, 10, 0.24);
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1),
+              box-shadow 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+a[style*="background: rgb(255, 255, 255)"]:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 2px 4px rgba(10, 10, 10, 0.06),
+    0 32px 64px -20px rgba(10, 10, 10, 0.3);
+}
+/* Same rule on Paper: a card that is not a link does not move. */
+[style*="background: rgb(255, 255, 255)"][style*="border-radius: 6px"]:not(a):hover,
+[style*="background: rgb(255, 255, 255)"][style*="border-radius: 8px"]:not(a):hover {
+  transform: none;
+  box-shadow:
+    0 2px 4px rgba(10, 10, 10, 0.06),
+    0 20px 48px -18px rgba(10, 10, 10, 0.26);
+}
+
+/* Clip children to the new corner. Rounding the image itself only works when
+   it is a direct child; overflow does it however the card is nested, which is
+   what stops a square image corner punching through a rounded card. */
+[style*="background: rgb(255, 255, 255)"][style*="border-radius: 6px"],
+[style*="background: rgb(255, 255, 255)"][style*="border-radius: 8px"],
+[style*="background: rgb(255, 255, 255)"][style*="border-radius: 4px"],
+[style*="border: 1px solid rgb(35, 35, 32)"][style*="border-radius"] {
+  overflow: hidden;
+}
+
+/* ============================================================== actions ===
+   Pill geometry on buttons — the other half of what makes 4px corners read as
+   dated. Volt CTAs bloom rather than cast grey. */
+a[style*="background: rgb(216, 255, 0)"],
+a[style*="border: 1px solid rgb(85, 85, 79)"],
+button[style*="background: rgb(216, 255, 0)"] {
+  border-radius: 999px !important;
+  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.35s ease;
+}
+a[style*="background: rgb(216, 255, 0)"]:hover,
+button[style*="background: rgb(216, 255, 0)"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px -10px rgba(216, 255, 0, 0.55);
+}
+a[style*="border-radius: 100px"] { transition: box-shadow 0.35s ease, border-color 0.3s ease; }
+a[style*="border-radius: 100px"]:hover { box-shadow: 0 8px 22px -8px rgba(10, 10, 10, 0.3); }
+
+/* =============================================================== motion ===
+   Reveals stagger by position so a row arrives in sequence. */
+[data-reveal]:nth-child(2) { transition-delay: 80ms; }
+[data-reveal]:nth-child(3) { transition-delay: 160ms; }
+[data-reveal]:nth-child(4) { transition-delay: 240ms; }
+[data-reveal]:nth-child(5) { transition-delay: 320ms; }
+[data-reveal]:nth-child(6) { transition-delay: 400ms; }
+
+/* Surfaces keep their depth and lose every movement. The glass is a look. */
+@media (prefers-reduced-motion: reduce) {
+  [style*="border: 1px solid rgb(35, 35, 32)"],
+  [style*="background: rgb(255, 255, 255)"],
+  a[style*="background: rgb(216, 255, 0)"],
+  a[style*="border-radius: 100px"] { transition: none !important; }
+  [style*="border: 1px solid rgb(35, 35, 32)"]:hover,
+  a[style*="background: rgb(255, 255, 255)"]:hover,
+  a[style*="background: rgb(216, 255, 0)"]:hover { transform: none !important; }
+  [data-reveal] { transition-delay: 0ms !important; }
+}
+
+/* A narrow phone has no room for an inset panel. */
+@media (max-width: 640px) {
+  main section[style*="background: rgb(10, 10, 10)"] { margin: 0; border-radius: 0; }
+}
+
+@media print {
+  [style*="border: 1px solid rgb(35, 35, 32)"] {
+    backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+    box-shadow: none !important;
+  }
+  main section[style*="background: rgb(10, 10, 10)"] { margin: 0; border-radius: 0; }
+  main section[style*="background: rgb(10, 10, 10)"]::before,
+  main section[style*="background: rgb(10, 10, 10)"]::after { display: none; }
+}
+
+/* ====================================================== legible muted text ==
+   #55554F is the "body on paper" token. On Paper it is 7.2:1; on Ink it is
+   2.64:1, which is illegible and fails AA outright — and it had leaked onto
+   dark surfaces on all 68 pages, most visibly in the footer and inside the
+   dark cards. The page HTML is inline styles with no classes, so the colour
+   cannot be corrected per element without knowing which surface each one
+   actually sits on.
+
+   A custom property solves it the way a descendant selector cannot: it
+   inherits, so the *nearest* background-setting ancestor wins. A dark card
+   inside a paper section resolves dark, and a white card inside an ink section
+   resolves light, with no ordering games and no :not() chains. */
+:root { --sv-muted: #55554F; --sv-faint: #6B6B63; }
+
+[style*="background: rgb(10, 10, 10)"],
+[style*="background: rgb(17, 17, 16)"],
+[style*="background: rgb(22, 22, 19)"],
+[style*="background: rgb(35, 35, 32)"],
+[style*="background:#0A0A0A"],
+[style*="background:#161613"] { --sv-muted: #B5B5AD; --sv-faint: #9A9A92; }
+
+[style*="background: rgb(255, 255, 255)"],
+[style*="background: rgb(250, 250, 248)"],
+[style*="background: rgb(247, 247, 245)"],
+[style*="background: rgb(227, 227, 221)"],
+[style*="background: rgb(216, 255, 0)"] { --sv-muted: #55554F; --sv-faint: #6B6B63; }
+
+[style*="color: rgb(85, 85, 79)"] { color: var(--sv-muted) !important; }
+[style*="color: rgb(154, 154, 146)"] { color: var(--sv-faint) !important; }
+
+/* Same problem one layer out. A control whose outline is the only thing marking
+   it as a control needs 3:1 against its surface (WCAG 1.4.11), and #55554F on
+   Ink is 2.64:1 — so the secondary button on every dark hero had an edge you
+   could not reliably see. On Paper the same value is 7:1 and stays put. Card
+   hairlines are deliberately not included: a card with its own fill is not
+   identified by its border, and decoration is exempt. */
+:root { --sv-control-edge: #55554F; }
+[style*="background: rgb(10, 10, 10)"],
+[style*="background: rgb(17, 17, 16)"],
+[style*="background: rgb(22, 22, 19)"],
+[style*="background: rgb(35, 35, 32)"] { --sv-control-edge: #6B6B63; }
+[style*="background: rgb(255, 255, 255)"],
+[style*="background: rgb(250, 250, 248)"],
+[style*="background: rgb(247, 247, 245)"] { --sv-control-edge: #55554F; }
+
+a[style*="border: 1px solid rgb(85, 85, 79)"],
+button[style*="border: 1px solid rgb(85, 85, 79)"] { border-color: var(--sv-control-edge) !important; }
+
+/* The secondary hero button specifically. The custom property above resolves off
+   the nearest ancestor that declares a background, and a hero that paints itself
+   with an image declares none — so it kept the Paper value on a dark hero. Light
+   text on that outline is only ever used on Ink, so the pair identifies the
+   surface where an ancestor walk cannot. */
+a[style*="border: 1px solid rgb(85, 85, 79)"][style*="color: rgb(247, 247, 245)"],
+a[style*="border: 1px solid rgb(85, 85, 79)"][style*="color: rgb(255, 255, 255)"] {
+  border-color: #6B6B63 !important;
+}
+
+/* Nothing sets a placeholder colour, so every field fell back to Chromium's own
+   #757575 — 4.3:1 on Ink and 3.9:1 on the raised surface, both under AA. The
+   forms are the whole conversion path; the hint text in them has to be readable. */
+input::placeholder, textarea::placeholder { color: #B5B5AD; opacity: 1; }
+
+/* The fee calculator's percentage/retainer toggle. The active tab is filled
+   Volt and unmistakable; the inactive one is transparent with muted text, so
+   its outline is the only thing saying it is a control — and the glass rule
+   above was repainting that edge to rgba(255,255,255,0.17), 1.58:1 on Ink.
+   Keyed on aria-pressed, which site.js already maintains. */
+button[data-tab][aria-pressed="false"] { border-color: #6B6B63 !important; }
+button[data-tab][aria-pressed="true"] { border-color: #D8FF00 !important; }
+input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #B5B5AD; opacity: 1; }
+</style>
+</head>
+<body>
+<div class="sc-host"><div class="sc-host"><header style="position: sticky; top: 0px; z-index: 50; background: rgb(10, 10, 10); border-bottom: 1px solid rgb(35, 35, 32);">
+  <div data-nav-bar="" style="max-width: 1240px; margin: 0px auto; padding: 14px 32px; min-height: 80px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px;">
+    <a href="/" style="display: flex; align-items: flex-end; gap: 7px; flex-shrink: 0;">
+      <span style="font-size: 23px; font-weight: 600; letter-spacing: -0.035em; white-space: nowrap; color: rgb(255, 255, 255);">sevenam</span>
+      <span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(216, 255, 0); margin-bottom: 5px; flex-shrink: 0; animation: 3.4s ease-in-out 0s infinite normal none running pulseDot;"></span>
+    </a>
+    <nav style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px; flex: 1 1 auto; min-width: 0px;">
+      <span data-nav-links="" style="display: flex; align-items: center; gap: 2px; min-width: 0px;">
+        <a href="/system" class="scp5" style="font-size: 15px; font-weight: 500; color: rgb(181, 181, 173); padding: 10px 12px; border-radius: 4px; white-space: nowrap;">How it works</a>
+        <a href="/pricing" class="scp5" style="font-size: 15px; font-weight: 500; color: rgb(181, 181, 173); padding: 10px 12px; border-radius: 4px; white-space: nowrap;">Pricing</a>
+        <a href="/ad-creative" class="scp5" style="font-size: 15px; font-weight: 500; color: rgb(181, 181, 173); padding: 10px 12px; border-radius: 4px; white-space: nowrap;">Creative</a>
+        <a href="/marketing-automation" class="scp5" style="font-size: 15px; font-weight: 500; color: rgb(181, 181, 173); padding: 10px 12px; border-radius: 4px; white-space: nowrap;">Automation</a>
+        <a href="/tools" class="scp5" style="font-size: 15px; font-weight: 500; color: rgb(181, 181, 173); padding: 10px 12px; border-radius: 4px; white-space: nowrap;">Free tools</a>
+        <a href="/learn" class="scp5" style="font-size: 15px; font-weight: 500; color: rgb(181, 181, 173); padding: 10px 12px; border-radius: 4px; white-space: nowrap;">Learn</a>
+        <a href="/about" class="scp5" style="font-size: 15px; font-weight: 500; color: rgb(181, 181, 173); padding: 10px 12px; border-radius: 4px; white-space: nowrap;">About</a>
+      </span>
+      <a href="/apply" class="scp0" style="display: inline-flex; align-items: center; gap: 9px; margin-left: 8px; background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 15px; font-weight: 600; padding: 13px 20px; border-radius: 4px; white-space: nowrap; flex-shrink: 0;">
+        <span>Get started</span>
+        <span aria-hidden="true" style="opacity: 0.55;">→</span>
+      </a>
+    </nav>
+  </div>
+  </header></div><main style="background: rgb(247, 247, 245); color: rgb(10, 10, 10);">
+  <section style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: 110px 32px 120px;">
+    <div style="max-width: 1240px; margin: 0px auto;">
+      <span style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; color: rgb(216, 255, 0);">AUTOMATION</span>
+      <h1 style="margin: 26px 0px 0px; max-width: 22ch; font-size: clamp(40px, 6vw, 84px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.04; color: rgb(255, 255, 255); text-wrap: balance;">Social Media Automation</h1>
+      <p style="margin: 32px 0px 0px; max-width: 60ch; font-size: 21px; font-weight: 500; line-height: 1.5; letter-spacing: -0.01em; color: rgb(247, 247, 245);">Scheduling was never the expensive part. The expensive part is deciding what is worth posting, and that is the part most tools leave alone.</p>
+      <p style="margin: 24px 0px 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(181, 181, 173);">Sevenam installs a Meta advertising system on your own ad account and runs the technology that operates it — written decisions at 7am every morning telling you exactly what to do that day. One fixed setup fee, a fixed monthly, priced to the work.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 44px;">
+        <a href="/apply" class="scp0" style="background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 16px; font-weight: 600; padding: 16px 26px; border-radius: 4px;">Get started</a>
+        <a href="/system" class="scp1" style="border: 1px solid rgb(85, 85, 79); color: rgb(247, 247, 245); font-size: 16px; font-weight: 600; padding: 15px 26px; border-radius: 4px;">See how it works</a>
+      </div>
+      <p style="margin: 20px 0px 0px; max-width: 58ch; font-size: 15px; line-height: 1.65; color: rgb(181, 181, 173);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit — offered at our discretion and in limited numbers.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 32px; font-size: 14px; font-weight: 500; color: rgb(181, 181, 173);"><span>No retainer</span><span>·</span><span>No lock-in</span><span>·</span><span>Priced to the work</span></div>
+    </div>
+  </section>
+
+  <section style="border-bottom: 1px solid rgb(227, 227, 221); padding: 112px 32px;">
+    <div style="max-width: 1240px; margin: 0px auto;">
+      <h2 style="margin: 0px; max-width: 24ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">The hour most tools save is the cheap one.</h2>
+      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Queue a month of posts and you have automated the typing. The work that actually consumes a week is upstream of that: deciding what to make, judging whether the last thing worked, cutting the version that fits each placement, and keeping all of it recognisably one brand. A scheduler does none of it and was never meant to.</p>
+      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">So the question is not which tool to buy. It is which decisions in the chain can be handed over safely, which need a person, and where the handover point sits. Put it in the wrong place and you get volume that costs you more attention to supervise than doing it by hand would have.</p>
+      <div style="margin-top: 36px; display: flex; flex-direction: column; max-width: 840px;">
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;">Scheduling is the smallest cost in the chain and the first thing automated.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;">Production, resizing and versioning absorb most of the week.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;">Judging what worked is where automation pays, and where it is rarest.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); border-bottom: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;">Volume without judgement is a cost, not an output.</div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: 112px 32px;">
+    <div style="max-width: 1240px; margin: 0px auto;">
+      <h2 style="margin: 0px; max-width: 24ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">Where the line sits.</h2>
+      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(181, 181, 173);">Machines are good at the parts with a right answer: cutting one asset into every placement, enforcing the brand's own rules, assembling variants from pieces that already exist, pulling what performed into a form somebody can read on Monday. Those are rules and arithmetic, and they do not get worse at three in the morning.</p>
+      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(181, 181, 173);">They are bad at the parts that require taste or carry risk — what to say when something goes wrong, whether a joke lands in this market this week, whether a claim is one a regulator would accept. Those stay with a person, which means the system has to be built so a person can see what it is about to do and stop it. Approval is a feature, not friction.</p>
+      <div style="margin-top: 36px; display: flex; flex-direction: column; max-width: 840px;">
+        <div style="border-top: 1px solid rgb(35, 35, 32); padding: 20px 0px; font-size: 17px; line-height: 1.6;">Automate what has a right answer: formats, sizes, rules, reporting.</div>
+        <div style="border-top: 1px solid rgb(35, 35, 32); padding: 20px 0px; font-size: 17px; line-height: 1.6;">Keep taste, risk and anything regulated with a person.</div>
+        <div style="border-top: 1px solid rgb(35, 35, 32); padding: 20px 0px; font-size: 17px; line-height: 1.6;">An approval gate the person actually reads, not a notification they mute.</div>
+        <div style="border-top: 1px solid rgb(35, 35, 32); border-bottom: 1px solid rgb(35, 35, 32); padding: 20px 0px; font-size: 17px; line-height: 1.6;">Everything the system does is written down, so it can be audited later.</div>
+      </div>
+    </div>
+  </section>
+
+  <section style="border-bottom: 1px solid rgb(227, 227, 221); padding: 112px 32px;">
+    <div style="max-width: 1240px; margin: 0px auto;">
+      <h2 style="margin: 0px; max-width: 24ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">What you own at the end of it.</h2>
+      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Everything is built inside your own Business Manager from the first hour — the ad account, the pixel, the audiences, the creative files and the reporting. There is no agency-owned account that you rent access to, and nothing to negotiate over if the relationship ends.</p>
+      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">That single structural choice is what makes the rest of it possible. An arrangement where the provider owns the asset has to be renewed; one where you own it has to be earned.</p>
+      <div style="margin-top: 36px; display: flex; flex-direction: column; max-width: 840px;">
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;">Your ad account, your pixel, your creative library. Always.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;">A fixed setup fee and a fixed monthly, priced to the work.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;">Month to month, with no notice period.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); border-bottom: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;">Every decision written down, with the numbers behind it.</div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 112px 32px; border-bottom: 1px solid rgb(227, 227, 221);">
+    <div style="max-width: 1240px; margin: 0px auto;">
+      <h2 style="margin: 0px 0px 40px; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">Questions people actually ask.</h2>
+      <div style="display: flex; flex-direction: column; max-width: 840px;">
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 26px 0px;">
+          <h3 style="margin: 0px 0px 12px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">Is this just a scheduling tool?</h3>
+          <p style="margin: 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">No — scheduling is the part already solved and the cheapest hour in the week. The work here is upstream: producing the variants, enforcing the brand rules, and turning what performed into something a person can act on. A scheduler is where the output lands, not what produces it.</p>
+        </div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 26px 0px;">
+          <h3 style="margin: 0px 0px 12px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">Will automated social sound automated?</h3>
+          <p style="margin: 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">It will if you automate the wrong half. Hand over formats, sizes, versioning and reporting and the voice is untouched, because a person still decides what is being said. Hand over the saying and it reads exactly as you fear. The line is the whole design problem.</p>
+        </div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 26px 0px;">
+          <h3 style="margin: 0px 0px 12px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">What stays with a human?</h3>
+          <p style="margin: 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Anything requiring taste or carrying risk: tone in a bad week, whether a joke lands, anything a regulator might read, and the final yes before something publishes. The system is built so those moments are visible and interruptible rather than buried in a queue.</p>
+        </div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 26px 0px;">
+          <h3 style="margin: 0px 0px 12px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">Does this work for a small team?</h3>
+          <p style="margin: 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">It is mostly built for small teams — a large one can absorb the manual version. The caution is that a system needs supervising, and a team of one who automates badly has swapped a known cost for a hidden one. Start by automating the part you can check at a glance.</p>
+        </div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 26px 0px;">
+          <h3 style="margin: 0px 0px 12px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">How does this relate to the advertising work?</h3>
+          <p style="margin: 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Creative production overlaps almost entirely. The same line that produces ad concepts, hooks and cuts produces organic variants, and the same measurement tells you which earned attention. Running them as separate functions duplicates the expensive half.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 96px 32px; border-bottom: 1px solid rgb(227, 227, 221);">
+    <div style="max-width: 1240px; margin: 0px auto;">
+      <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(85, 85, 79);">Keep reading</span>
+      <div style="margin-top: 24px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px;">
+        <a href="/marketing-automation" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">Marketing automation</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">The wider system.</span></a>
+        <a href="/ad-creative" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">Ad creative</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">Where the variants come from.</span></a>
+        <a href="/ai-search-optimisation" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">AI search optimisation</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">Being the cited answer.</span></a>
+        <a href="/social-media-advertising-agency" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">Paid social</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">The media side.</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: 130px 32px;">
+    <div style="max-width: 1240px; margin: 0px auto; display: flex; flex-direction: column; align-items: flex-start; gap: 30px;">
+      <span style="background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 13px; font-weight: 600; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; padding: 5px 9px; border-radius: 3px;">07:00</span>
+      <h2 style="margin: 0px; max-width: 18ch; font-size: clamp(38px, 5.4vw, 74px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.05;">Start with where the week goes.</h2>
+      <p style="margin: 0px; max-width: 56ch; font-size: 19px; line-height: 1.65; color: rgb(181, 181, 173);">Tell us four things and Josh comes back with which parts of your chain are worth handing over, which are not, and whether the saving is real.</p>
+      <a href="/apply" class="scp0" style="background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 17px; font-weight: 600; padding: 18px 30px; border-radius: 4px;">Get started</a>
+        <a href="/apply" class="scp4" style="color: rgb(216, 255, 0); font-size: 16px; font-weight: 600; border-bottom: 1px solid rgb(85, 85, 79);">Four fields, twenty seconds →</a>
+      <p style="margin: 0px; max-width: 58ch; font-size: 15px; line-height: 1.65; color: rgb(181, 181, 173);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit — offered at our discretion and in limited numbers.</p>
+    </div>
+  </section>
+  </main>
+<div class="sc-host"><footer style="background: rgb(10, 10, 10); color: rgb(181, 181, 173); padding: 64px 32px 40px;">
+  <div style="max-width: 1240px; margin: 0px auto;">
+    <div style="min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 36px 24px; padding-bottom: 44px; border-bottom: 1px solid rgb(35, 35, 32);">
+      <div style="display: flex; flex-direction: column; gap: 18px; max-width: 340px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="display: inline-flex; background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; padding: 5px 8px; border-radius: 4px;">07:00</span>
+          <span style="font-size: 20px; font-weight: 600; letter-spacing: -0.03em; color: rgb(255, 255, 255);">sevenam</span>
+        </div>
+        <p style="margin: 0px; font-size: 15px; line-height: 1.6; color: rgb(181, 181, 173);">Sevenam builds growth systems with AI and technology. Three products: the Meta advertising system, the creative that feeds it, and the marketing automation underneath the whole business.</p>
+        <span style="font-size: 15px; color: rgb(85, 85, 79);">Sydney, Australia</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(85, 85, 79);">Products</span>
+        <a href="/install" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">One-time setup</a>
+        <a href="/system" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">The daily decisions</a>
+        <a href="/ad-creative" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Ad creative</a>
+        <a href="/marketing-automation" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Marketing automation</a>
+        <a href="/email-marketing-agency" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Email and CRM</a>
+        <a href="/ai-marketing-agency" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Where we use AI</a>
+        <a href="/tools" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Free tools</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(85, 85, 79);">Services</span>
+        <a href="/facebook-ads-agency" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Facebook ads</a>
+        <a href="/meta-ads-agency" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Meta ads</a>
+        <a href="/instagram-ads-agency" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Instagram ads</a>
+        <a href="/paid-social-agency" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Paid social</a>
+        <a href="/social-media-advertising-agency" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Social media advertising</a>
+        <a href="/meta-ads-management" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Meta ads management</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(85, 85, 79);">More services</span>
+        <a href="/facebook-marketing-agency" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Facebook marketing</a>
+        <a href="/digital-marketing-agency" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Digital marketing</a>
+        <a href="/ecommerce-marketing-agency" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Ecommerce marketing</a>
+        <a href="/facebook-ads-consultant" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Consulting</a>
+        <a href="/facebook-ads-expert" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Facebook ads expert</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(85, 85, 79);">Where</span>
+        <a href="/facebook-ads-sydney" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Sydney</a>
+        <a href="/facebook-ads-melbourne" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Melbourne</a>
+        <a href="/facebook-ads-brisbane" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Brisbane</a>
+        <a href="/facebook-ads-perth" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Perth</a>
+        <a href="/facebook-ads-canberra" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Canberra</a>
+        <a href="/learn" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">All locations →</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(85, 85, 79);">Company</span>
+        <a href="/about" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">About</a>
+        <a href="/growth" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">The growth thesis</a>
+        <a href="/learn" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Guides and glossary</a>
+        <a href="/check" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Account check</a>
+        <a href="/apply" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">Apply</a>
+        <a href="https://www.linkedin.com/in/josh-peacock-b36b6b20/" rel="noopener" class="scp6" style="color: rgb(181, 181, 173); font-size: 15px;">LinkedIn</a>
+      </div>
+    </div>
+    <div style="border-top: 1px solid rgb(35, 35, 32); padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px; color: rgb(85, 85, 79);">
+      <span>© 2026 Sevenam. Australia.</span>
+      <span>Growth systems built with AI and technology. Ours runs at seven.</span>
+    </div>
+  </div></footer></div></div>
+<script src="/site.js?v=2223e5ad" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
