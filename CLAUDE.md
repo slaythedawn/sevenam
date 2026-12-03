@@ -648,6 +648,54 @@ twice `ai search optimisation`, and the adjacent terms above are handled from
 existed and already holds a 600-a-month term at difficulty 0 — it is a real asset, not
 a leftover.
 
+## What actually gets impressions, measured 3 December
+
+Search Console, `sc-domain:sevenam.com.au`, 4 September to 1 December 2026:
+**2,435 impressions, 9 clicks, average position 37.5.** Almost nothing is visible.
+
+| Page | Impressions | Position | Clicks |
+| --- | --- | --- | --- |
+| `/gst-on-facebook-advertising` | 537 | **9.3** | 2 |
+| `/facebook-ads-brisbane` | 160 | 64.5 | 0 |
+| `/` | 148 | 9.1 | 6 |
+| `/ecommerce-facebook-ads-agency` | 127 | 16.4 | 0 |
+| `/facebook-ads-consultant` | 105 | 46.2 | 0 |
+| `/email-marketing-agency` | 97 | 76.4 | 0 |
+| `/ai-marketing-agency` | 88 | 54.0 | 0 |
+| `/agency-fee` | 74 | 54.8 | 0 |
+
+**Do not "improve the top page".** `/gst-on-facebook-advertising` is 22% of all
+impressions and the only page genuinely on page one — and it is a trap. The entire
+GST cluster is about **110 searches a month** (*is there gst on facebook advertising*
+30, *facebook ads gst* 20, *gst on facebook ads* 20, *google ads gst* 20, the rest
+under 10), and the intent is a tax answer, not hiring anyone. It ranks because the
+competition is a handful of accounting blogs, not because the page is winning
+anything worth winning. The CPC is wildly high (*is there gst on facebook advertising*
+is $30.00) because bookkeepers bid on it; that is not our buyer. Leave the page alone.
+It is doing its job.
+
+**Search Console cannot tell you which queries hit a given page.** A page-filtered
+query breakdown returns one or two rows because Google omits anonymised and long-tail
+rows from per-page tables — the API wrapper flags this with a `_note`. Ahrefs cannot
+fill the gap either: `site-explorer-organic-keywords` returns **zero** rows for this
+domain, which is what DR 0.3 looks like from the outside. Take totals from a call with
+no dimensions; treat per-page query rows as shares only.
+
+**The page worth deepening was `/ai-marketing-agency`**, not the top one: 88
+impressions at position 54 on a term worth 600 a month at difficulty 0, which is the
+head term for the whole AI positioning. Three things were wrong with it on 3 December
+and are now fixed: the `h1` was *"Why are you still buying ads like it's 2019?"*, which
+does not contain the term the page ranks for; the lead framed the business as ads-only;
+and the page linked to **28 internal pages, none of them an AI page** — every link fed
+the Meta ads cluster, so the site's AI head term passed all its internal equity to
+advertising. It now carries a "The AI work" pill group to `/ai-automation`,
+`/ai-consultant`, `/ai-search-optimisation`, `/marketing-automation`,
+`/social-media-automation` and `/services`.
+
+**At average position 37.5, on-page work has a low ceiling.** Nothing here beats the
+disavow taking. Check internal links before writing new copy: several pages predate
+the positioning change and still route everything to advertising.
+
 ## Why Domain Rating is 0.3, and the disavow
 
 **Do not re-diagnose this from scratch.** `sevenam.com.au` has 417 referring domains
