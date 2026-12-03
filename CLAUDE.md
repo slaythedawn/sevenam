@@ -696,6 +696,36 @@ advertising. It now carries a "The AI work" pill group to `/ai-automation`,
 disavow taking. Check internal links before writing new copy: several pages predate
 the positioning change and still route everything to advertising.
 
+## TikTok Shop Australia, built 3 December
+
+**The largest demand measured for this site.** `tiktok shop` is **7,700 a month** in
+Australia at difficulty 25 — four times the entire Meta-ads cluster — and
+`tiktok shop australia` is **1,100 a month at difficulty 0** with traffic potential
+1,300. `tiktok ads agency` is only 300 a month but carries traffic potential **2,100**
+at difficulty 0, which is the next page in this cluster.
+
+**This is not a pre-launch bet and does not break the check-volume-first rule.** Both
+figures predate the announcement — Australians were already searching for a product
+that does not exist here. The only speculative part is when the demand converts to
+buyers.
+
+**The facts, as at 3 December 2026. Check these before editing the page:**
+
+- Announced **1 December 2026**, during an eighteen-hour livestream with local creators.
+- The window is the **first half of 2027**. **Not Q1.** One outlet wrote Q1 and conflicts
+  with all the rest; the page says first half deliberately and must not be "corrected".
+- **No exact date, no seller eligibility rules and no fee structure** have been published.
+  The page says so, and that is the point of publishing before launch — everyone else
+  will guess, and guessing is what dates a page.
+
+**This page has an expiry risk the others do not.** When TikTok confirms the date, the
+eligibility criteria or the commission rates, the page is wrong until it is updated. That
+is the cost of being early. Put it on the list to re-check when the launch lands.
+
+The US experience is claimed **without figures and without naming a client**, which is
+the standing rule: case studies are SRW, knest.ai and Online Model Academy only, and
+never a client's revenue. Do not "strengthen" the page by adding numbers to it.
+
 ## Why Domain Rating is 0.3, and the disavow
 
 **Do not re-diagnose this from scratch.** `sevenam.com.au` has 417 referring domains
@@ -718,14 +748,25 @@ delivers penalty-safe API integrations and scalable scholarship links…"* (91 d
 That is why nothing ranks. Not thin content, not the snippets. To Google the domain
 looks like a site buying links, so its authority is discounted to nothing.
 
-**A disavow covering those 250 domains was uploaded on 1 December 2026.** Two things
-to know if it ever needs redoing:
+**A disavow covering those 250 domains was uploaded on 1 December 2026 and uploaded
+again on 3 December**, against the URL-prefix property, after the Domain property was
+refused a second time. **Treat 3 December as the start of the recrawl clock.** Two
+things to know if it ever needs redoing:
 
 - **The disavow tool refuses Domain properties.** The Search Console property is
   `sc-domain:sevenam.com.au`, and the tool answers "Domain properties are not supported
   at this time". A **URL-prefix** property for `https://sevenam.com.au/` had to be added
   and verified first; verification is immediate because the domain is already verified
   by DNS. Upload against that property.
+- **The URL-prefix property is already verified and needs no file.** The Search
+  Console API lists `https://sevenam.com.au/` as `siteOwner` / `URL_PREFIX` — ownership
+  propagates from the DNS-verified Domain property, so there is nothing to upload. In
+  the disavow property picker the Domain property displays as bare `sevenam.com.au`
+  and the URL-prefix one as `https://sevenam.com.au/`; picking the bare one is what
+  produces the "not supported" message. **Never verify this site by HTML file.**
+  `cleanUrls: true` in `vercel.json` 308-redirects every `.html` URL (`/about.html`
+  → `/about`), so Google fetches the verification file and gets a redirect. Use the
+  DNS or HTML-tag method if it is ever needed.
 - **Google replaces the file on each upload, it does not merge.** A first attempt went
   up with only 99 domains because the Ahrefs query had been capped at 100 rows and
   filtered by date; the complete set comes from filtering backlinks on `is_spam` with
@@ -892,7 +933,7 @@ from a session. Delete a line when it is done rather than letting this rot.
 | Click and Open Tracking still on | Resend › Domains › sevenam.com.au — turn both off | Josh |
 | `/marketing-automation` images missing | drop `img/automation-whiteboard-a1.jpg` and `img/automation-workshop-a1.jpg` in, then rebuild | Josh |
 | Confirm what `LEAD_TO` points at | Vercel › Settings › Environment Variables | Josh |
-| Check whether the disavow took | pull Domain Rating, referring domains and Search Console together, from about 1 January 2027 | either |
+| Check whether the disavow took | pull Domain Rating, referring domains and Search Console together, from about 1 January 2027 (uploaded 3 Dec) | either |
 | Sending key rotation | due about 1 March 2027; CI raises it, then update `KEY_ISSUED` in `tools/key-age.js` | either |
 
 **Forge** was enabled on the domain on 1 December. Its CNAME verified; the receiving MX

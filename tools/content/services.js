@@ -2364,6 +2364,91 @@ const PAGES = [
       p: 'Four fields — your email, your site, what you spend and what you are asking about. We read it and tell you whether there is work here worth doing, including when the honest answer is that there is not, or that you need a different kind of specialist.',
     },
   },
+  {
+    /* Built 3 December 2026, two days after TikTok announced the Australian
+       launch. "tiktok shop australia" is 1,100 a month at difficulty 0 with
+       traffic potential 1,300, and "tiktok shop" is 7,700 a month at
+       difficulty 25 — the largest term measured for this site, four times the
+       whole Meta cluster. Both were already at that level BEFORE the
+       announcement, so this is not a bet on demand arriving; the only
+       speculative part is when it converts to buyers.
+
+       FACTS, as at 3 December 2026 — check before editing:
+       - Announced 1 December 2026, during an 18-hour livestream with local creators.
+       - Window is the FIRST HALF of 2027. Not Q1. One outlet said Q1 and
+         conflicts with the rest of the coverage; do not repeat it.
+       - No exact date, no seller eligibility rules and NO FEE STRUCTURE have
+         been announced. The page says so, and that honesty is the whole point
+         of publishing before the launch — everyone else will guess.
+       Update this page when TikTok confirms the date or the fees, or it ages
+       into being wrong, which is the one real risk of a pre-launch page. */
+    slug: 'tiktok-shop-australia',
+    title: 'TikTok Shop Australia: What Is Confirmed, and What Is Not | Sevenam',
+    description: 'TikTok Shop launches in Australia in the first half of 2027. What has actually been announced, what has not, and what the US launch taught about which sellers made money.',
+    eyebrow: 'TIKTOK SHOP',
+    h1: 'TikTok Shop Australia',
+    lead: 'Confirmed for the first half of 2027. No exact date, no seller eligibility rules and no fee structure yet — so here is what has genuinely been announced, and what the US launch suggests about the rest.',
+    s1: {
+      h2: 'What is actually confirmed.',
+      paras: [
+        'TikTok announced the Australian launch on 1 December 2026, during an eighteen-hour livestream with local creators. The window given is the first half of 2027. Some coverage has already compressed that to "Q1", which is not what was said, and the difference matters if you are planning inventory against it.',
+        'The feature set reported is the one TikTok has run elsewhere: shoppable video, LIVE shopping, a product showcase on the profile, Shop Ads, and an affiliate programme that pays creators commission on what they sell. Nothing about that is Australia-specific, which is itself useful information — it means the US playbook is the closest guide anyone has.',
+      ],
+      items: [
+        'Announced 1 December 2026. Launch window: first half of 2027.',
+        'No exact date has been given.',
+        'No seller eligibility criteria have been published.',
+        'No commission or fee structure has been published.',
+        'Features reported: shoppable video, LIVE shopping, showcase, Shop Ads, affiliate.',
+      ],
+    },
+    s2: {
+      h2: 'What the US launch actually taught.',
+      paras: [
+        'We have sold on TikTok Shop in the US, and the single most expensive assumption there was that it is a social channel with a checkout attached. It behaves much more like a marketplace: discovery is the algorithm’s decision rather than your audience’s, the affiliate programme does more volume than brand-owned video for most categories, and the operational load — listings, stock, returns, creator sampling — lands on the same people who were already running the ads.',
+        'The sellers who did well were not the ones with the biggest followings. They were the ones with a product that demonstrates in fifteen seconds, enough margin to fund creator commission on top of ad spend, and the fulfilment to survive one video going unexpectedly well. That last one broke more accounts than poor creative ever did, and it is a question worth answering before the Australian launch rather than during it.',
+      ],
+      items: [
+        'It behaves like a marketplace, not like a social channel with a checkout.',
+        'Affiliate and creator volume usually beats brand-owned video.',
+        'Margin has to cover creator commission as well as media.',
+        'Fulfilment is the failure point when something takes off.',
+        'The operational load is real and it lands on whoever runs the ads.',
+      ],
+    },
+    faqs: [
+      {
+        q: 'When exactly does TikTok Shop launch in Australia?',
+        a: 'TikTok has said the first half of 2027 and has not given a date. Anybody quoting you a specific week is guessing. Some coverage has already shortened the window to the first quarter, which is not what was announced — worth knowing if you are timing stock against it.',
+      },
+      {
+        q: 'What will it cost to sell on it?',
+        a: 'Unannounced. No commission rate or fee structure has been published for Australia, and the rates in other markets have changed more than once since launch, so quoting those here would be guessing with extra steps. Build your margin model with a range rather than a number.',
+      },
+      {
+        q: 'Do I need an existing TikTok audience?',
+        a: 'Less than you would think, which is the genuinely interesting part. Distribution is decided by the algorithm and by creators in the affiliate programme rather than by your follower count, so a product that demonstrates well can outsell a larger account. That cuts both ways: an existing audience is not the moat it is on other platforms.',
+      },
+      {
+        q: 'Is it worth preparing now, before launch?',
+        a: 'The parts worth doing now are the slow ones — deciding whether your margin survives creator commission on top of media, whether fulfilment copes with a spike, and which products demonstrate in a short video. None of that depends on the launch date. Building listings against unpublished requirements does.',
+      },
+      {
+        q: 'Have you actually done this before?',
+        a: 'In the US, yes. Australia will differ on fees, eligibility and which categories take off, and anyone claiming local launch experience before a local launch does not have it. What carries across is how the channel behaves and where sellers lose money, which is most of the useful part.',
+      },
+    ],
+    related: [
+      { href: '/ad-creative', title: 'Ad creative', note: 'Short-form that demonstrates a product, made weekly.' },
+      { href: '/ecommerce-marketing-agency', title: 'Ecommerce marketing', note: 'The rest of the channel mix a store runs on.' },
+      { href: '/social-media-automation', title: 'Social media automation', note: 'Publishing and reporting without the daily handling.' },
+      { href: '/services', title: 'Everything we run', note: 'The AI work, and the gaps it closes in the standard jobs.' },
+    ],
+    closing: {
+      h2: 'Work out now whether the maths survives.',
+      p: 'Four fields — your email, your site, what you spend and what you are asking about. We will tell you whether TikTok Shop is worth preparing for in your category, including when the honest answer is that it is not.',
+    },
+  },
 ];
 
 /* The hero sub-lead defaults to SUPPORT, which describes the Meta install. That
@@ -2395,14 +2480,14 @@ const OWNERSHIP_BROAD = {
   ],
 };
 
-for (const slug of ['services', 'ai-automation', 'ai-consultant', 'ai-search-optimisation', 'social-media-automation']) {
+for (const slug of ['services', 'ai-automation', 'ai-consultant', 'tiktok-shop-australia', 'ai-search-optimisation', 'social-media-automation']) {
   const page = PAGES.find(x => x.slug === slug);
   if (!page) throw new Error('ownership override names a slug that does not exist: ' + slug);
   if (!page.ownership) page.ownership = OWNERSHIP_BROAD;
 }
 
 for (const [line, slugs] of [
-  [SUPPORT_BROAD, ['services', 'ai-automation', 'ai-consultant', 'ai-search-optimisation', 'social-media-automation',
+  [SUPPORT_BROAD, ['services', 'ai-automation', 'ai-consultant', 'tiktok-shop-australia', 'ai-search-optimisation', 'social-media-automation',
                    'digital-marketing-agency', 'digital-marketing-agency-sydney',
                    'digital-marketing-agency-melbourne', 'digital-marketing-agency-brisbane',
                    'digital-marketing-agency-perth', 'digital-marketing-agency-canberra']],
