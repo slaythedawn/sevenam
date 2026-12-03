@@ -441,9 +441,31 @@ ever matters commercially — it is written carefully, not written by a solicito
 
 ## Positioning: `/services`, and the two blocks that leaked Meta everywhere
 
-**Positioning was decided on 2 December and sharpened on 3 December.** The site sells
-the whole system, not Meta ads — and the organising idea is **AI**, not a list of
-agency service lines. The first draft of `/services` listed five services the way a
+**Positioning was decided on 2 December and refined twice on 3 December.** The site
+sells the whole system, not Meta ads. The second refinement matters most and reversed
+the first one:
+
+**Sevenam is a growth marketing agency that uses AI. It is not an AI company.** The
+headline briefly read *"We run your marketing with AI. You approve it at 7am."* and
+Josh killed it for a good reason: **leading with "AI runs your marketing" triggers the
+exact fear the buyer already has** — AI slop, and nobody in control. The reassurance
+was in the second clause, a sentence too late. The identity is the marketing outcome;
+AI is the method; **human control is the reassurance and it has to land first**. The
+homepage now reads *"A growth marketing agency. The AI reads. You decide."* with
+*"Nothing moves until you approve it"* emphasised in the lead, and the approval card
+beside it proves the claim rather than rescuing it. **Do not reinstate an AI-first
+headline.**
+
+**`growth marketing agency` is 150 a month at difficulty 56** — low volume and hard,
+the worst pairing, in the same family as `growth systems` at 20. That is fine, because
+the homepage headline is the positioning layer and will never rank for anything but
+the brand. **It must never become an SEO bet.** Related, and much more interesting:
+`digital marketing agency` is **6,700 a month at difficulty 1** with traffic potential
+3,900, and `/digital-marketing-agency` already exists and sits at position 11.4. That
+is one of the largest winnable terms on this site and it is already built.
+
+The service organising idea underneath the headline is still AI, not a list of agency
+service lines. The first draft of `/services` listed five services the way a
 capabilities page does, which is the conventional taxonomy and buries the argument.
 Josh's framing, which the page now uses, is two categories: **the AI services a
 business needs now** (automation, agents, visibility in AI answers) and **the gaps in
