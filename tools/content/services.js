@@ -2137,49 +2137,52 @@ const PAGES = [
     closing: { h2: 'Start with where the week goes.', p: "Tell us four things and Josh comes back with which parts of your chain are worth handing over, which are not, and whether the saving is real." },
   },
   {
-    /* The positioning hub. The homepage sells the ad system because that is
-       what most visitors arrive for; this page exists so a referral, a direct
-       visit or an assistant reading the site can see that the business runs
-       five lines of work and not one. It is deliberately the only page that
-       describes the whole range — the money pages stay written against their
-       own search terms. */
+    /* The positioning hub, framed as Josh framed it on 3 December: AI services,
+       plus the gaps in standard marketing services that AI closes. The earlier
+       draft listed five service lines like an agency capabilities page, which
+       is the conventional taxonomy and hides the actual argument. Not an SEO
+       target — /ai-marketing-agency and /ai-automation carry those terms. */
     slug: 'services',
-    title: 'Services — Advertising, Automation and AI Search | Sevenam',
-    description: 'Media buying, ad creative, marketing automation, AI search visibility and email. One operator running the whole marketing system, with a person approving every change.',
+    title: 'Services — AI Automation, AI Search and the Ad Account | Sevenam',
+    description: 'Two kinds of work: the AI services a business needs now, and the standard marketing jobs AI does better than the way they are done today. One system, with a person approving every change.',
     eyebrow: 'SERVICES',
     h1: 'What Sevenam Runs',
-    lead: 'Five lines of work with one system underneath them. Most clients start with whichever piece is binding this quarter and add the next when it stops being the constraint.',
+    lead: 'Two kinds of work. The AI services a business needs now — automation, agents, visibility inside AI answers. And the standard marketing jobs AI simply does better than the way they are done today, media buying first among them.',
     s1: {
-      h2: 'One system, five jobs.',
+      h2: 'The gaps AI closes in work you already pay for.',
       paras: [
-        'These pieces are usually sold as separate retainers by separate suppliers: one buys the media, one makes the creative, one wires up the CRM, one writes the posts. They rarely talk to each other, so something the account learns on Tuesday reaches the creative brief six weeks later, and the automation that was meant to catch the lead sends the sequence it was given a year ago.',
-        'Running them together is the whole point. The same read of the account that decides what to turn off today decides what to make next month, what the follow-up should say, and which questions buyers are asking that nothing on your site answers yet. One feedback loop instead of four briefs and a status call.',
+        'Most marketing services are shaped by what one person could physically get through. An ad account is reviewed weekly because nobody can read it every morning. A new ad takes a fortnight because it waits on a shoot and an approval chain. Reporting arrives monthly, as a deck, long after the decision it describes was due. None of those intervals are correct. They are what human throughput allowed, and they got written into how the services are sold.',
+        'That is the gap, and it is the larger half of this. The work does not change — somebody still decides what to turn off and what to scale — but the interval collapses, and the person is left doing the judgement instead of the reading. It is invisible if you only look at AI as a new product to sell rather than as a different cost of doing the existing job.',
       ],
       items: [
-        'Media buying — Meta and paid social, in your account, with the day’s decisions drafted overnight and approved by you.',
-        'Ad creative — new concepts and iterations in market weekly, without waiting on a shoot.',
-        'Marketing automation — the systems underneath the ads: lead routing, CRM, the follow-up that was always going to get built later.',
-        'AI search optimisation — whether an assistant names you when somebody asks who does this.',
-        'Email and CRM — the sequences that decide whether a lead turns into revenue.',
+        'Media buying — read every morning instead of every week, with the day’s decisions already written up.',
+        'Ad creative — concepts and iterations in market weekly, instead of a fortnight waiting on a shoot.',
+        'Reporting — a written decision with the numbers behind it, not a monthly deck nobody opens.',
+        'Follow-up — the sequence that was always going to get built later, built and running.',
+        'Search — written to be cited in an answer, not only ranked in a list.',
       ],
     },
     s2: {
-      h2: 'How the work actually runs.',
+      h2: 'The AI work itself.',
       paras: [
-        'An AI reads the account and the systems around it and drafts the decisions before you are up. You work through them, decide what runs, and we action it. Nothing changes without a person approving it — not because the model is unreliable, but because the consequences of a wrong call land on your spend rather than ours, and you should be the one making it.',
-        'Sevenam is Sydney-based and works wherever the auction runs. There is no account-manager layer: you deal with the person doing the work, which is the trade for how few accounts run at once. Everything is priced to the work and quoted after we read the account, because a business spending $30k a month and one spending $500k do not need the same thing.',
+        'The other half is the AI a business needs whoever buys its media: automations and agents wired into the tools it already owns, and the separate question of whether an assistant names it when somebody asks who does this. Neither is a chatbot bolted to the website, which is what most of this gets reduced to.',
+        'All of it is built in accounts you own, and nothing changes without somebody approving it. That gate is not caution theatre. An agent with unsupervised write access to a live ad account or a CRM is a liability, and the people selling that have not had to clean one up yet.',
       ],
       items: [
-        'Your accounts, your data, your assets — permanently.',
-        'A person approves every change before it goes live.',
-        'Priced to the work, quoted once we have read the account.',
-        'Stop at the end of any month on the ongoing work.',
+        'AI automation — agents with real job specs, wired to the CRM and the tools you already run.',
+        'AI search optimisation — being named in the answer, not only ranked in the list.',
+        'Social media automation — publishing and reporting without the daily handling.',
+        'AI inside the ad account — the overnight read that writes the morning decisions.',
       ],
     },
     faqs: [
       {
+        q: 'Is this just ChatGPT with a markup?',
+        a: 'No, and the difference is the plumbing. A chat window answers a question you remembered to ask. These run on a trigger, read the systems you already own, write back into them, and stop at an approval gate. Most of the work is the connections and the job specs, not the model, which is the part that does not demo well.',
+      },
+      {
         q: 'Do I have to buy all of it?',
-        a: 'No, and most clients do not. Each line stands on its own, and the usual start is whichever one is binding this quarter — normally the ad account, sometimes the systems underneath it. We will say so if the one you asked about is the wrong place to begin.',
+        a: 'No, and most clients do not. Each line stands on its own and the usual start is whichever one is binding this quarter — often the ad account, increasingly the systems underneath it. We will say so if the one you asked about is the wrong place to begin.',
       },
       {
         q: 'Which one should I start with?',
@@ -2187,11 +2190,7 @@ const PAGES = [
       },
       {
         q: 'What does it cost?',
-        a: 'The setup is one fixed fee, the daily decisions a flat monthly, creative priced by package, and automation bespoke to the stack you already have. All of it is priced to the work and quoted after we read the account, which is why there is no figure on this page.',
-      },
-      {
-        q: 'Do you only work with Australian businesses?',
-        a: 'No. Sevenam is Sydney-based and most clients are Australian, but the work is remote and the auction behaves the same wherever it runs. There are pages here for New Zealand, Singapore and Malaysia because those markets differ structurally, not because the service does.',
+        a: 'The setup is one fixed fee, the daily decisions a flat monthly, creative priced by package, and automation scoped to the stack you already have. All of it is priced to the work and quoted after we read the account, which is why there is no figure on this page.',
       },
       {
         q: 'Who does the work?',
@@ -2199,16 +2198,89 @@ const PAGES = [
       },
     ],
     related: [
-      { href: '/system', title: 'The daily decisions', note: 'How the overnight read and the morning approval actually work.' },
-      { href: '/ad-creative', title: 'Ad creative', note: 'New concepts and iterations in market every week.' },
-      { href: '/marketing-automation', title: 'Marketing automation', note: 'The systems underneath the ads, built to the stack you have.' },
+      { href: '/ai-automation', title: 'AI automation', note: 'Agents with job specs, wired to the tools you already own.' },
       { href: '/ai-search-optimisation', title: 'AI search optimisation', note: 'Whether an assistant names you in the answer itself.' },
+      { href: '/marketing-automation', title: 'Marketing automation', note: 'The systems underneath the ads, built to the stack you have.' },
+      { href: '/system', title: 'The daily decisions', note: 'The overnight read, and the morning approval.' },
+      { href: '/ad-creative', title: 'Ad creative', note: 'New concepts and iterations in market every week.' },
       { href: '/social-media-automation', title: 'Social media automation', note: 'Publishing and reporting without the daily handling.' },
-      { href: '/email-marketing-agency', title: 'Email and CRM', note: 'The sequences that turn a captured lead into revenue.' },
     ],
     closing: {
       h2: 'Start with whichever one is hurting.',
       p: 'Four fields — your email, your site, what you spend and which line you are asking about. We read it and tell you where we would start, including when that is somewhere other than where you asked.',
+    },
+  },
+  {
+    /* Built 3 December on measured demand: "ai automation" is 1,700 a month in
+       Australia at difficulty 18 with a $4.00 CPC — higher volume and lower
+       difficulty than anything in the Meta cluster this site was built on, and
+       more than twice "ai search optimisation". The adjacent dead-ends are
+       deliberately not separate pages: "ai agency" (700) and "ai consulting"
+       (700) have traffic potential of 30 and 40, so they belong inside a hub,
+       and "ai agents" (2,600) is difficulty 79 and not winnable at DR 0.3. */
+    slug: 'ai-automation',
+    title: 'AI Automation for Australian Businesses | Sevenam',
+    description: 'What AI automation is once the demos stop: agents with job specs, wired to the tools you already own, with a person approving anything that spends or sends. Where it works, and where it does not.',
+    eyebrow: 'AI AUTOMATION',
+    h1: 'AI Automation',
+    lead: 'Not a chatbot bolted to your website. Agents with defined jobs, connected to the systems you already pay for, doing the work that currently waits on somebody having a spare afternoon.',
+    s1: {
+      h2: 'What it actually is.',
+      paras: [
+        'An automation is a job description before it is software. Something arrives — an enquiry, a lead, a change in an ad account, a row in a sheet — and a decision has to be made about it. Most businesses handle those by hand, late, or not at all, and the cost stays invisible because nothing visibly breaks. The work simply does not happen, and nobody files a complaint about the follow-up they never received.',
+        'What AI changed is which of those jobs can be written down. A rules engine needs every branch specified in advance, which is why most automation projects stall at the third exception somebody did not think of. A model can read something it has not seen before and make a defensible call, so the job spec can be written in the language you would use to brief a person rather than as a decision tree.',
+      ],
+      items: [
+        'A trigger — something that happens in a system you already run.',
+        'A job spec — what to look at, what matters, and what to do about it.',
+        'A write-back — into the CRM, the ad account, the inbox, the sheet.',
+        'An approval gate on anything that spends money or reaches a customer.',
+      ],
+    },
+    s2: {
+      h2: 'Where it works, and where it does not.',
+      paras: [
+        'It works where the volume is high enough that nobody is doing the job properly and a wrong call is recoverable: triaging and routing enquiries, drafting the follow-up a human then sends, reading an ad account every morning, keeping a CRM honest, turning a week of activity into the three things that actually need a decision.',
+        'It does not work where the judgement is the product, where the data to make the call does not exist in any system you own, or where a wrong answer is expensive and cannot be walked back. Anyone who tells you otherwise has not run one in production past the pilot. The honest version of this work is unglamorous — most of the effort is the connections and the job specs, and the model is the part that already works.',
+      ],
+      items: [
+        'Good fit — high volume, recoverable errors, a clear definition of done.',
+        'Bad fit — one-off judgement calls, or decisions with no data behind them.',
+        'Always — a person approves anything that spends or sends.',
+        'Never — an agent with unsupervised write access to a live account.',
+      ],
+    },
+    faqs: [
+      {
+        q: 'Is this just ChatGPT with extra steps?',
+        a: 'The model is the part that already works and it is not where the effort goes. A chat window answers a question you remembered to ask. An automation runs on a trigger, reads the systems you already own, writes back into them, and stops at an approval gate. The connections and the job specs are the build.',
+      },
+      {
+        q: 'What do you build it on?',
+        a: 'Whatever you already run, wherever possible. The point is to connect the CRM, the ad account, the inbox and the sheets you have rather than move you onto a new platform that becomes another thing to migrate off later. We map what is there before quoting, because that is what decides the work.',
+      },
+      {
+        q: 'What happens when the model gets something wrong?',
+        a: 'It will, which is why anything that spends money or reaches a customer stops at a person first. Everything it does is written down with the reasoning, so a wrong call is visible and reversible rather than discovered in a month. An automation you cannot audit is one you should not be running.',
+      },
+      {
+        q: 'How long does it take?',
+        a: 'The mapping is short. The build depends entirely on how many systems have to talk to each other and how clean the data in them is, which is the honest answer and also the reason nobody can quote this from a price list. Most of the overrun in these projects is data nobody looked at first.',
+      },
+      {
+        q: 'What does it cost?',
+        a: 'It is scoped and quoted after we map what you run, because the work depends on the stack you already have rather than on a tier. There is no figure on this page for the same reason there is no figure on the others.',
+      },
+    ],
+    related: [
+      { href: '/marketing-automation', title: 'Marketing automation', note: 'The same work, scoped to the marketing stack specifically.' },
+      { href: '/ai-search-optimisation', title: 'AI search optimisation', note: 'Whether an assistant names you in the answer itself.' },
+      { href: '/social-media-automation', title: 'Social media automation', note: 'Publishing and reporting without the daily handling.' },
+      { href: '/services', title: 'Everything we run', note: 'The AI work, and the gaps it closes in the standard jobs.' },
+    ],
+    closing: {
+      h2: 'Start by mapping what you already run.',
+      p: 'Four fields — your email, your site, what you spend and which line you are asking about. We read it and tell you whether there is an automation worth building, including when the answer is that there is not yet.',
     },
   },
 ];
@@ -2242,14 +2314,14 @@ const OWNERSHIP_BROAD = {
   ],
 };
 
-for (const slug of ['services', 'ai-search-optimisation', 'social-media-automation']) {
+for (const slug of ['services', 'ai-automation', 'ai-search-optimisation', 'social-media-automation']) {
   const page = PAGES.find(x => x.slug === slug);
   if (!page) throw new Error('ownership override names a slug that does not exist: ' + slug);
   if (!page.ownership) page.ownership = OWNERSHIP_BROAD;
 }
 
 for (const [line, slugs] of [
-  [SUPPORT_BROAD, ['services', 'ai-search-optimisation', 'social-media-automation',
+  [SUPPORT_BROAD, ['services', 'ai-automation', 'ai-search-optimisation', 'social-media-automation',
                    'digital-marketing-agency', 'digital-marketing-agency-sydney',
                    'digital-marketing-agency-melbourne', 'digital-marketing-agency-brisbane',
                    'digital-marketing-agency-perth', 'digital-marketing-agency-canberra']],

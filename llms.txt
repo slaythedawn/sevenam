@@ -10,7 +10,7 @@ Contact is one four-field form at /apply. There is no phone number and no calend
 
 ## Start here
 
-- [Marketing Systems — Ads, Automation and AI Search](https://sevenam.com.au/): Media buying, ad creative, marketing automation and AI search, run as one system. A written decision at 7am every morning, approved by you, on your own accounts.
+- [AI Automation, AI Search and Meta Ads](https://sevenam.com.au/): AI automation and AI search, plus the standard marketing jobs AI does better — media buying first. A written decision at 7am every morning, approved by you, on your own accounts.
 - [How It Works — Daily Meta Ads Decisions At 7am](https://sevenam.com.au/system): Your account is read overnight through the Meta API and the day's decisions arrive at 7am, in writing, with the numbers behind each one. You approve them.
 - [The Setup — Four Weeks To A Meta Ads System You Own](https://sevenam.com.au/install): Four weeks to rebuild account structure, fix tracking and measurement, and hand over a Meta advertising system that stays in your own Business Manager.
 - [How It Works to Buy — Start With a Free Consultation](https://sevenam.com.au/pricing): No packages and no retainers. One setup fee and the system is yours, then creative ordered on demand and delivered in days. We quote all three after we read your account.
@@ -18,7 +18,8 @@ Contact is one four-field form at /apply. There is no phone number and no calend
 
 ## Services
 
-- [Services — Advertising, Automation and AI Search](https://sevenam.com.au/services): Media buying, ad creative, marketing automation, AI search visibility and email. One operator running the whole marketing system, with a person approving every change.
+- [Services — AI Automation, AI Search and the Ad Account](https://sevenam.com.au/services): Two kinds of work: the AI services a business needs now, and the standard marketing jobs AI does better than the way they are done today. One system, with a person approving every change.
+- [AI Automation for Australian Businesses](https://sevenam.com.au/ai-automation): What AI automation is once the demos stop: agents with job specs, wired to the tools you already own, with a person approving anything that spends or sends. Where it works, and where it does not.
 - [Marketing Automation Agency — Systems That Replace the Busywork](https://sevenam.com.au/marketing-automation): Marketing automation built as a system: a team of AI agents, one marketing data repository, and the workflows that connect them. Bespoke, quoted after we map what you run.
 - [AI Search Optimisation and GEO in Australia](https://sevenam.com.au/ai-search-optimisation): Ranking earns a link; being cited earns the answer. What actually decides whether an assistant names your brand, what nobody can promise, and how to find out where you stand now.
 - [Social Media Automation That Does Not Sound Automated](https://sevenam.com.au/social-media-automation): Most social automation saves the wrong hour: it schedules posts nobody was going to miss. Where the real time goes, which parts survive being handed to a machine, and which do not.

@@ -441,10 +441,18 @@ ever matters commercially — it is written carefully, not written by a solicito
 
 ## Positioning: `/services`, and the two blocks that leaked Meta everywhere
 
-**Positioning was decided on 2 December: the site sells the whole system, not Meta
-ads.** Josh runs five lines — media buying, ad creative, marketing automation, AI
-search optimisation, and email/CRM — and the homepage, hero and nav sold only the
-first. That is now fixed, and the fix has a shape worth keeping.
+**Positioning was decided on 2 December and sharpened on 3 December.** The site sells
+the whole system, not Meta ads — and the organising idea is **AI**, not a list of
+agency service lines. The first draft of `/services` listed five services the way a
+capabilities page does, which is the conventional taxonomy and buries the argument.
+Josh's framing, which the page now uses, is two categories: **the AI services a
+business needs now** (automation, agents, visibility in AI answers) and **the gaps in
+standard marketing services that AI closes** — an account read every morning instead
+of weekly, creative in market weekly instead of fortnightly, a written decision
+instead of a monthly deck. The second category is the larger half and is invisible if
+you treat AI as a new product to sell rather than as a different cost of doing the
+existing job. **The ads stay spoken about throughout** — they are the lead example of
+a standard job AI does better, not something the broadening demotes.
 
 **The two layers do different jobs and must not be confused.** The homepage, hero,
 nav and `/services` are the *positioning* layer: what a referral, a direct visit or
@@ -561,6 +569,43 @@ they sound like services this business offers:
 The lesson that produced this table: `/ecommerce-facebook-ads-agency` was built as the
 site's core positioning and the term is **20 searches a month**. Check volume before
 writing a page, not after.
+
+## The AI-services cluster, measured 3 December
+
+**This is the biggest demand found for this site, and it is not AI search.** The
+earlier scan treated "AI" as AI search only. Measured through the wider lens Josh
+asked for — AI services, plus the gaps in standard services that AI closes — the
+Australian numbers are:
+
+| Term | AU volume | Difficulty | CPC | Traffic potential |
+| --- | --- | --- | --- | --- |
+| ai agents | 2,600 | **79** | $4.00 | 1,300 |
+| **ai automation** | **1,700** | **18** | $4.00 | 450 |
+| ai consultant | 1,000 | 0 | $4.50 | 500 |
+| ai consulting | 700 | 1 | $6.00 | **40** |
+| ai agency | 700 | 0 | $3.50 | **30** |
+| ai marketing agency | 600 | 0 | $3.50 | 200 |
+| ai workflow automation | 450 | 56 | $4.50 | 250 |
+| ai automation agency | 450 | 46 | $5.00 | 80 |
+| marketing automation agency | 350 | 0 | $0.30 | 200 |
+| ai integration services | 150 | — | **$9.00** | — |
+
+The block at difficulty 0–18 is about **5,050 a month**, against **1,680 for the whole
+Meta-ads cluster this site was built around** and 2,550 for AI search. That is the
+case for the positioning change, and it is measured rather than argued.
+
+**Read the traffic-potential column before building anything from this table.**
+`ai agency` (700) and `ai consulting` (700) have traffic potential of **30 and 40** —
+high head volume with nothing behind it, so ranking first earns the head term and
+almost nothing else. Those belong inside a hub, not as their own pages. `ai agents` is
+the largest term here and **difficulty 79**, which is not winnable at DR 0.3; it is a
+page for after the disavow moves the needle, not a bet to take now.
+
+`/ai-automation` was built on this data: 1,700 a month at difficulty 18, more than
+twice `ai search optimisation`, and the adjacent terms above are handled from
+`/services` rather than given thin pages of their own. `/ai-marketing-agency` already
+existed and already holds a 600-a-month term at difficulty 0 — it is a real asset, not
+a leftover.
 
 ## Why Domain Rating is 0.3, and the disavow
 
@@ -760,7 +805,6 @@ from a session. Delete a line when it is done rather than letting this rot.
 | Confirm what `LEAD_TO` points at | Vercel › Settings › Environment Variables | Josh |
 | Check whether the disavow took | pull Domain Rating, referring domains and Search Console together, from about 1 January 2027 | either |
 | Sending key rotation | due about 1 March 2027; CI raises it, then update `KEY_ISSUED` in `tools/key-age.js` | either |
-| Distribution not decided | paid search, founder-time outbound, or neither | Josh |
 
 **Forge** was enabled on the domain on 1 December. Its CNAME verified; the receiving MX
 is the pending half. Sending works either way, so this is not urgent — but the domain
@@ -771,6 +815,7 @@ tracking CNAME is unverified, so Resend rewrites every link in outgoing mail thr
 host that does not resolve. The lead notification carries the applicant's website URL,
 which is exactly the link that gets mangled. Transactional mail does not need tracking.
 
-The last two are not tasks, they are decisions, and nothing else here substitutes for
-them: at ~27 impressions a day against a market of about 3,900 searches a month, no
-amount of site work produces leads on its own.
+**Distribution was decided on 3 December: purely SEO, to get to scale.** No paid
+search, no paid social for ourselves, no founder-time outbound. That makes demand the
+only constraint that matters, so every new page has to clear the volume bar before it
+is written, and the AI-services cluster below is where the volume now is.
