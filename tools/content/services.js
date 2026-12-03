@@ -2449,6 +2449,100 @@ const PAGES = [
       p: 'Four fields — your email, your site, what you spend and what you are asking about. We will tell you whether TikTok Shop is worth preparing for in your category, including when the honest answer is that it is not.',
     },
   },
+  {
+    /* Built 3 December 2026. The TikTok ads cluster in the top 30 matching
+       terms totals about 11,470 a month in Australia. This page targets the
+       WINNABLE band, not the head:
+
+         tiktok advertising        400  difficulty  7  CPC $14.00
+         tiktok ads agency         300  difficulty  0  CPC  $4.50
+         tiktok advertising agency 300  difficulty  0  CPC  $4.50
+         tiktok advertising au      70  difficulty  1
+         tiktok ads australia       70  difficulty  0
+         tiktok spark ads           90  difficulty  5
+         tiktok search ads          60  difficulty  3
+
+       About 1,290 a month at difficulty 0-7. "tiktok advertising" has the
+       highest commercial signal in the cluster.
+
+       DELIBERATELY NOT TARGETED: "tiktok ads" (6,100) and "tiktok ads manager"
+       (2,300) are both difficulty 34 and not winnable at DR 0.3. They are the
+       prize after the disavow moves, not now — same call as "ai agents".
+
+       There is also a city sub-cluster of roughly 800 a month (melbourne 150 +
+       90 + 90 + 70, adelaide 100 + 70, perth 70 + 60, brisbane 50, sydney 50).
+       Not built. Same warning as the ai-consulting cities: real differences or
+       nothing.
+
+       No invented statistics on this page. We have not run TikTok ads in
+       Australia at scale and the page does not imply we have — what it claims
+       is the mechanics of the channel and the US TikTok Shop experience, which
+       is true and is stated without figures. */
+    slug: 'tiktok-ads-agency',
+    title: 'TikTok Ads Agency in Australia | Sevenam',
+    description: 'What TikTok advertising actually requires that Meta does not, how the buying works, and what changes when TikTok Shop lands in Australia in the first half of 2027.',
+    eyebrow: 'TIKTOK ADS',
+    h1: 'TikTok Ads Agency',
+    lead: 'The buying is the easy half. TikTok is a creative-volume channel wearing an ad platform’s clothes, and the accounts that struggle are almost always starved of material rather than badly optimised.',
+    s1: {
+      h2: 'What is actually different from Meta.',
+      paras: [
+        'On Meta you can still buy your way to a result with a narrow audience and one good ad. On TikTok the creative is the targeting. Distribution is the algorithm’s decision about whether people watch, and it re-decides constantly, so an ad that works this fortnight is not a position you hold — it is a result you have to keep earning with new material.',
+        'The practical consequence is a production problem rather than a media-buying one. A TikTok account needs a materially higher rate of new creative than the same budget on Meta, it wants footage that looks like the feed rather than like a campaign, and creator-made material in Spark Ads usually outperforms anything produced to a brand standard. Agencies that run it like a Meta account with different logos tend to spend a month proving that.',
+      ],
+      items: [
+        'Creative volume is the constraint, not audience configuration.',
+        'Spark Ads run creator posts as ads, and usually beat brand-made film.',
+        'Production value works against you more often than it helps.',
+        'A winner decays faster than the Meta equivalent, so the pipeline matters more than the hero.',
+      ],
+    },
+    s2: {
+      h2: 'How we run it, and what TikTok Shop changes.',
+      paras: [
+        'The system is the one already described elsewhere on this site. The account is read overnight, the day’s decisions are written up before you are up, and you approve what runs. The account is yours, the creative files are yours, and nothing changes without a person saying so. What differs on TikTok is the weighting: more of the work is making things, and less of it is adjusting them.',
+        'The larger change is coming. TikTok Shop launches in Australia in the first half of 2027, and in markets where it already runs the ads and the storefront stop being separate decisions — the ad is the shelf. If you sell physical product, the useful work now is the slow part: whether your margin survives creator commission on top of media, and whether fulfilment copes with one video going unexpectedly well.',
+      ],
+      items: [
+        'Your ad account, your pixel, your creative library — permanently.',
+        'Decisions written up every morning, approved by you before anything moves.',
+        'Creative produced on a pipeline rather than a campaign cycle.',
+        'TikTok Shop lands in the first half of 2027 and merges the ads with the storefront.',
+      ],
+    },
+    faqs: [
+      {
+        q: 'How is TikTok advertising different from Facebook or Meta ads?',
+        a: 'The buying mechanics are similar enough to be familiar. The difference is where the work goes: Meta rewards configuration and iteration on a small number of assets, TikTok rewards a steady supply of new material that looks native to the feed. Budget that would go to audience testing on Meta goes to production here.',
+      },
+      {
+        q: 'Do I need to be posting on TikTok organically first?',
+        a: 'No, and a large follower count matters less than people expect, because distribution is decided per video rather than by your audience. What does help is having something to film — a product that demonstrates in a few seconds is worth more here than an established account with nothing to show.',
+      },
+      {
+        q: 'What are Spark Ads?',
+        a: 'Running a real creator post as an ad, with the creator’s handle and engagement attached, rather than uploading a brand-made file. It keeps the native look that the format rewards, and in most categories it outperforms the polished alternative, which is why creator relationships end up being part of the media plan.',
+      },
+      {
+        q: 'What does TikTok advertising cost?',
+        a: 'Media cost is whatever the auction charges, and it moves by category and season like any other. Our fee is priced to the work and quoted after we read the account, which is why there is no figure on this page. The number worth modelling before you start is production: a creative-volume channel costs more to feed than to buy.',
+      },
+      {
+        q: 'Should I wait for TikTok Shop before starting?',
+        a: 'If you sell physical product, the things worth doing now are the ones that take time anyway — working out whether your margin survives creator commission, and whether fulfilment survives a spike. Building listings against requirements TikTok has not published yet is not one of them, because no eligibility criteria or fee structure have been announced.',
+      },
+    ],
+    related: [
+      { href: '/tiktok-shop-australia', title: 'TikTok Shop Australia', note: 'What is confirmed for the first half of 2027, and what is not.' },
+      { href: '/ad-creative', title: 'Ad creative', note: 'The production pipeline this channel actually runs on.' },
+      { href: '/facebook-ads-agency', title: 'Facebook ads', note: 'The other half of most paid social budgets.' },
+      { href: '/services', title: 'Everything we run', note: 'The AI work, and the gaps it closes in the standard jobs.' },
+    ],
+    closing: {
+      h2: 'Start with whether you can feed it.',
+      p: 'Four fields — your email, your site, what you spend and what you are asking about. We will tell you whether TikTok is worth your budget in your category, including when the honest answer is that Meta is the better place for it.',
+    },
+  },
 ];
 
 /* The hero sub-lead defaults to SUPPORT, which describes the Meta install. That
@@ -2480,14 +2574,14 @@ const OWNERSHIP_BROAD = {
   ],
 };
 
-for (const slug of ['services', 'ai-automation', 'ai-consultant', 'tiktok-shop-australia', 'ai-search-optimisation', 'social-media-automation']) {
+for (const slug of ['services', 'ai-automation', 'ai-consultant', 'tiktok-shop-australia', 'tiktok-ads-agency', 'ai-search-optimisation', 'social-media-automation']) {
   const page = PAGES.find(x => x.slug === slug);
   if (!page) throw new Error('ownership override names a slug that does not exist: ' + slug);
   if (!page.ownership) page.ownership = OWNERSHIP_BROAD;
 }
 
 for (const [line, slugs] of [
-  [SUPPORT_BROAD, ['services', 'ai-automation', 'ai-consultant', 'tiktok-shop-australia', 'ai-search-optimisation', 'social-media-automation',
+  [SUPPORT_BROAD, ['services', 'ai-automation', 'ai-consultant', 'tiktok-shop-australia', 'tiktok-ads-agency', 'ai-search-optimisation', 'social-media-automation',
                    'digital-marketing-agency', 'digital-marketing-agency-sydney',
                    'digital-marketing-agency-melbourne', 'digital-marketing-agency-brisbane',
                    'digital-marketing-agency-perth', 'digital-marketing-agency-canberra']],
