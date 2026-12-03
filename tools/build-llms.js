@@ -33,7 +33,7 @@ const CONTEXT = [
 
 const GROUPS = [
   ['Start here', ['', 'system', 'install', 'pricing', 'apply']],
-  ['Services', ['services', 'ai-automation', 'marketing-automation', 'ai-search-optimisation', 'social-media-automation',
+  ['Services', ['services', 'ai-automation', 'ai-consultant', 'marketing-automation', 'ai-search-optimisation', 'social-media-automation',
                 'ad-creative', 'email-marketing-agency', 'facebook-ads-agency', 'meta-ads-agency',
                 'ecommerce-facebook-ads-agency', 'performance-marketing-agency']],
   ['Free tools', ['tools', 'agency-fee', 'creative-cost', 'meta-ad-library', 'what-is-roas']],

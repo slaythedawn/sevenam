@@ -601,6 +601,47 @@ almost nothing else. Those belong inside a hub, not as their own pages. `ai agen
 the largest term here and **difficulty 79**, which is not winnable at DR 0.3; it is a
 page for after the disavow moves the needle, not a bet to take now.
 
+### The `ai consult*` cluster is the biggest thing on this site
+
+Pulled 3 December from matching terms. The top 30 alone total about **8,900 a month**,
+which is larger than everything previously measured for this site put together:
+
+| Term | AU volume | Difficulty |
+| --- | --- | --- |
+| ai consultant | 1,000 | 0 |
+| ai consulting | 700 | 1 |
+| ai consulting services | 700 | 19 |
+| ai consulting firms sydney | 600 | — |
+| ai consulting australia | 450 | — |
+| ai consultant brisbane | 400 | 15 |
+| ai consulting firms brisbane | 400 | — |
+| ai strategy consulting | 400 | 0 |
+| ai consultant sydney | 350 | — |
+| ai consulting melbourne | 300 | — |
+
+`/ai-consultant` covers the head: *ai consultant*, *ai consulting*, *ai consulting
+services* and *ai strategy consulting*, about 2,800 between them. **The city terms
+underneath are roughly 3,500 a month and are not covered** — *ai consulting firms
+sydney* 600, *ai consulting australia* 450, *ai consultant brisbane* 400, *ai
+consulting firms brisbane* 400, *ai consultant sydney* 350, *ai consulting melbourne*
+300, *ai consulting sydney* 250, *ai consulting brisbane* 200, and more. That is the
+next build and it maps onto the `digital-marketing-agency-<city>` pattern already in
+`cities.js`. **Write them to real differences or do not write them** — the six market
+pages carry that warning for the same reason, and a city page that is the head page
+with a suburb swapped in is thin content that reads like it.
+
+**Many of those city rows have `difficulty: null`**, which means Ahrefs has no
+difficulty reading rather than that the term is easy. Treat the volumes as weaker
+evidence than the head terms, and check a couple directly before committing to five
+pages on the strength of them.
+
+**`/ai-consultant` is written as a boundary, deliberately.** *AI consultant* is
+dominated by enterprise transformation, governance and ML-engineering firms. The page
+says plainly what Sevenam does not do — governance and compliance frameworks, ML
+engineering, transformation programmes, data platforms — because claiming that scope
+is untrue and loses the lead at the first call anyway. Do not "strengthen" the page by
+softening that section; it is the differentiator, not a disclaimer.
+
 `/ai-automation` was built on this data: 1,700 a month at difficulty 18, more than
 twice `ai search optimisation`, and the adjacent terms above are handled from
 `/services` rather than given thin pages of their own. `/ai-marketing-agency` already

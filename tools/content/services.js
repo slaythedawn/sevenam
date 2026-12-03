@@ -2283,6 +2283,87 @@ const PAGES = [
       p: 'Four fields — your email, your site, what you spend and which line you are asking about. We read it and tell you whether there is an automation worth building, including when the answer is that there is not yet.',
     },
   },
+  {
+    /* Built 3 December. "ai consultant" is 1,000 a month in Australia at
+       difficulty 0 with traffic potential 500, and the surrounding cluster in
+       the top 30 matching terms totals about 8,900 — larger than everything
+       previously measured for this site combined. "ai consulting" (700) and
+       "ai consulting services" (700) are folded in here rather than given
+       pages of their own, because the first has traffic potential 40 and the
+       pair would cannibalise. The city terms underneath it — ai consulting
+       firms sydney 600, ai consultant brisbane 400, ai consulting australia
+       450 — are a separate build and are NOT covered by this page.
+
+       The page is deliberately written as a boundary. "AI consultant" is a
+       term dominated by enterprise transformation and governance firms, and
+       a marketing operator claiming that scope is both untrue and how you
+       lose the lead at the first call. Saying what we do not do is the
+       differentiator, not a disclaimer. */
+    slug: 'ai-consultant',
+    title: 'AI Consultant in Australia — Marketing and Growth | Sevenam',
+    description: 'What an AI consultant should actually do, what we take on, and the work we send elsewhere. Sydney-based, marketing and growth systems only — no transformation deck.',
+    eyebrow: 'AI CONSULTING',
+    h1: 'AI Consultant',
+    lead: 'Most AI consulting ends at a workshop and a slide deck. This is the other kind — find the two or three jobs in your business actually worth automating, build them, and say plainly which parts we do not do.',
+    s1: {
+      h2: 'What the work actually is.',
+      paras: [
+        'Nearly every business has the same problem with AI right now, and it is not access to models. It is that there are forty things that could in theory be automated, no way to tell which two are worth the money, and nobody with the time to find out. So it becomes a workshop, a list of opportunities ranked by a matrix, and a document nobody opens again. The consulting was delivered. Nothing changed.',
+        'The useful version is shorter and less impressive to present. Map what is already running, find the jobs where the volume is high and a wrong call is recoverable, and build those. The deliverable is something that runs on Monday, not a roadmap for the next two quarters, and the measure of it is whether anybody would notice if it were switched off.',
+      ],
+      items: [
+        'A map of what you run now — the systems, the data, and where it actually lives.',
+        'A short list of jobs worth automating, with the ones that are not worth it named.',
+        'The build, inside the tools you already own.',
+        'A handover, so this does not become a dependency on us.',
+      ],
+    },
+    s2: {
+      h2: 'What we do not do.',
+      paras: [
+        'This is marketing and growth systems consulting. Demand generation, ad accounts, the automation underneath them, how leads get handled once they arrive, and whether a business gets named when somebody asks an assistant who does this. That is the whole of it, and it is narrower than what most firms offering AI consulting will tell you they cover.',
+        'We do not run enterprise AI transformation programmes, write governance or compliance frameworks, do machine-learning engineering or model training, or build data platforms. Those are real disciplines with real specialists, and a marketing operator claiming them is exactly how a business ends up holding a strategy deck and nothing that runs. If that is what you need, say so and we will tell you rather than take the work.',
+      ],
+      items: [
+        'We do — marketing, demand, ad accounts, and the automation underneath them.',
+        'We do not — governance and compliance frameworks, or ML engineering.',
+        'We do not — enterprise transformation programmes or data-platform builds.',
+        'Sydney-based, working remotely, across Australia and beyond.',
+      ],
+    },
+    faqs: [
+      {
+        q: 'What does an AI consultant actually do?',
+        a: 'In this case: reads what you already run, decides which jobs are worth automating and which are not, builds the ones that are, and hands them over. The judgement about what not to build is most of the value, because the expensive mistake in this field is automating something that was not costing you anything.',
+      },
+      {
+        q: 'How is this different from hiring a developer?',
+        a: 'A developer builds what you specify. The hard part here is the specification — knowing which job is worth doing, what a good answer looks like, and where a model will quietly be wrong. If you already know exactly what you want built, a developer is cheaper and you should hire one.',
+      },
+      {
+        q: 'Do you do strategy, or just build things?',
+        a: 'Both, but the strategy is short and ends in something running. A map of what you have, a decision about what to do, and then the build. We do not sell a standalone strategy engagement that hands over a document, because that is the format most likely to produce nothing.',
+      },
+      {
+        q: 'Do you work with businesses outside Sydney?',
+        a: 'Yes. Sevenam is Sydney-based with no local office anywhere else, and the work is remote. Nothing about mapping systems and building automations requires being in the room, and we would rather say that than imply a presence in a city we are not in.',
+      },
+      {
+        q: 'What does it cost?',
+        a: 'It is scoped and quoted after we map what you run, because the work depends entirely on the state of the systems you already have. There is no figure on this page for the same reason there is none on the others — a tier would be a guess, and the guess would be wrong in both directions.',
+      },
+    ],
+    related: [
+      { href: '/ai-automation', title: 'AI automation', note: 'The build itself: agents with job specs, wired to your tools.' },
+      { href: '/marketing-automation', title: 'Marketing automation', note: 'The same work, scoped to the marketing stack specifically.' },
+      { href: '/ai-search-optimisation', title: 'AI search optimisation', note: 'Whether an assistant names you in the answer itself.' },
+      { href: '/services', title: 'Everything we run', note: 'The AI work, and the gaps it closes in the standard jobs.' },
+    ],
+    closing: {
+      h2: 'Start with a map, not a workshop.',
+      p: 'Four fields — your email, your site, what you spend and what you are asking about. We read it and tell you whether there is work here worth doing, including when the honest answer is that there is not, or that you need a different kind of specialist.',
+    },
+  },
 ];
 
 /* The hero sub-lead defaults to SUPPORT, which describes the Meta install. That
@@ -2314,14 +2395,14 @@ const OWNERSHIP_BROAD = {
   ],
 };
 
-for (const slug of ['services', 'ai-automation', 'ai-search-optimisation', 'social-media-automation']) {
+for (const slug of ['services', 'ai-automation', 'ai-consultant', 'ai-search-optimisation', 'social-media-automation']) {
   const page = PAGES.find(x => x.slug === slug);
   if (!page) throw new Error('ownership override names a slug that does not exist: ' + slug);
   if (!page.ownership) page.ownership = OWNERSHIP_BROAD;
 }
 
 for (const [line, slugs] of [
-  [SUPPORT_BROAD, ['services', 'ai-automation', 'ai-search-optimisation', 'social-media-automation',
+  [SUPPORT_BROAD, ['services', 'ai-automation', 'ai-consultant', 'ai-search-optimisation', 'social-media-automation',
                    'digital-marketing-agency', 'digital-marketing-agency-sydney',
                    'digital-marketing-agency-melbourne', 'digital-marketing-agency-brisbane',
                    'digital-marketing-agency-perth', 'digital-marketing-agency-canberra']],
