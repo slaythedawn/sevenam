@@ -592,6 +592,32 @@ The lesson that produced this table: `/ecommerce-facebook-ads-agency` was built 
 site's core positioning and the term is **20 searches a month**. Check volume before
 writing a page, not after.
 
+## Ahrefs difficulty is unreliable here. Check the SERP.
+
+**Measured 3 December, five checks, five misses — every one understated the real
+competition.** Difficulty is computed from the backlink profiles of the ranking pages,
+so a SERP with a map pack, a jobs board, a Reddit thread or a few low-DR local pages
+scores low even when the commercial positions are held by DR 90 brands. At DR 0.3 that
+distinction is the whole game.
+
+| Term | AU vol | Ahrefs difficulty | What is actually on the SERP |
+| --- | --- | --- | --- |
+| digital marketing agency | 6,700 | **1** | Google map pack, then Semrush DR 92, Sortlist DR 81, Reddit DR 95 |
+| seo agency | 7,300 | **19** | Every organic result DR 52–92 (StudioHawk 61, Clutch 91, Semrush 92) |
+| ai automation | 1,700 | **18** | Microsoft 96, AWS 96, Salesforce 92, Zapier 90, Make 90 — and the intent is definitional |
+| ai consultant | 1,000 | **0** | **Seek jobs DR 85 at position 2** — the dominant intent is job-seeking |
+| tiktok shop australia | 1,100 | **0** | TikTok owns 2/3/6/9, but **DR 31 and DR 21 hold positions 8 and 10** |
+
+**Run `serp-overview` before committing to any page.** Volume and difficulty pick the
+candidates; the SERP decides. The question is not "what is the difficulty score" but
+"is any domain near ours actually ranking, and is the intent commercial".
+
+**Two pages were built on 3 December before this rule existed, and both are weaker
+than they looked.** `/ai-automation` is competing with Microsoft and AWS on a
+definitional query. `/ai-consultant` sits on a term where Seek's job listings take
+position 2 — so the 1,000 a month is not 1,000 buyers. Neither is worth deleting;
+both are honest pages that will pick up long tail. Do not build more on that reasoning.
+
 ## The AI-services cluster, measured 3 December
 
 **This is the biggest demand found for this site, and it is not AI search.** The
