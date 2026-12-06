@@ -851,6 +851,54 @@ The US experience is claimed **without figures and without naming a client**, wh
 the standing rule: case studies are SRW, knest.ai and Online Model Academy only, and
 never a client's revenue. Do not "strengthen" the page by adding numbers to it.
 
+## Going global, and who the competitors actually are (6 December)
+
+Josh asked whether the positioning should be "an AI digital agency and consultancy",
+and who the major players are, without restricting to Australia. US volumes:
+
+| Term | US | Global | Difficulty | CPC | Traffic potential |
+| --- | --- | --- | --- | --- | --- |
+| ai consulting | 8,400 | 17,000 | 39 | $5.00 | **5,500** |
+| generative engine optimization | 7,100 | 26,000 | 71 | $10.00 | 1,100 |
+| **ai seo agency** | **4,100** | 11,000 | **22** | **$9.00** | **2,800** |
+| ai marketing agency | 3,500 | 9,100 | 24 | $6.00 | 400 |
+| ai automation agency | 3,300 | 10,000 | 18 | $3.50 | 300 |
+| ai agency | 2,700 | 12,000 | 56 | $6.00 | 500 |
+| ai consultancy | 1,000 | 4,600 | 32 | **$11.00** | 2,000 |
+| **ai digital agency** | **200** | 700 | 24 | $11.00 | 1,200 |
+
+**"AI digital agency" is not a term — 200 a month.** Do not build the positioning on
+that phrase. `ai consultancy` is 1,000 and `ai consulting` 8,400, so "consultancy" is
+the half of Josh's phrase that has demand.
+
+**`ai automation agency` is the wrong intent despite 3,300 a month.** The SERP is
+Reddit, YouTube, Quora, Instagram, LinkedIn and Skool — people asking *how to start*
+an AI automation agency, not how to hire one. Same contamination as `ai consultant`
+(Seek job ads) and `ai automation` (definitional). One exception worth noting:
+`theaiautomationagency.ai` ranks position 2 at **DR 4** with 818 traffic, on an
+exact-match domain.
+
+**`ai seo agency` is the best commercial term found anywhere in this account** —
+4,100 US, difficulty 22, $9 CPC, traffic potential 2,800, and the intent is genuinely
+"hire someone". `/ai-search-optimisation` already sits on the Australian half of it.
+
+**The competitors split into three groups, and only one of them competes for clients.**
+
+- **Gatekeepers — the listicles.** `yesoptimist.com` DR 61 (2,982 traffic),
+  `firstpagesage.com` DR 82, `spicymargarita.co` DR 55, `percepture.com` DR 42,
+  `goodish.agency` DR 36. Half the `ai seo agency` SERP is "best AI SEO agencies"
+  round-ups. **These are a distribution channel, not rivals** — being listed in them
+  is far more achievable than outranking them, and each is a link.
+- **Big US agencies.** Thrive DR 80, Coalition Technologies DR 74, Level Agency,
+  OuterBox. Full-service, large teams, nothing to be gained by meeting them head on.
+- **Specialists.** `dejan.ai` DR 72 is the closest genuine analogue and is Australian.
+  Worth studying rather than ignoring.
+
+**Going global is not obviously right at DR 0.3.** The Australian SERPs that a tiny
+domain can place in — `ai consultant brisbane` where a DR 0 page holds position 5 —
+have no US equivalent found so far; the US terms are DR 55–95 throughout. The small
+market is an advantage while authority is the constraint. Revisit after the disavow.
+
 ## Why Domain Rating is 0.3, and the disavow
 
 **Do not re-diagnose this from scratch.** `sevenam.com.au` has 417 referring domains
