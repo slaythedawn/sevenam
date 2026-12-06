@@ -2147,7 +2147,7 @@ const PAGES = [
     description: 'Two kinds of work: the AI services a business needs now, and the standard marketing jobs AI does better than the way they are done today. One system, with a person approving every change.',
     eyebrow: 'SERVICES',
     h1: 'What Sevenam Runs',
-    lead: 'Two kinds of work. The AI services a business needs now — automation, agents, visibility inside AI answers. And the standard marketing jobs AI simply does better than the way they are done today, media buying first among them.',
+    lead: 'Two kinds of work: the things that are too new for most agencies to have staffed for — TikTok Shop, AI search, the automation underneath your ads — and the standard marketing jobs AI now does better than the way they are usually done, media buying first among them.',
     s1: {
       h2: 'The gaps AI closes in work you already pay for.',
       paras: [
@@ -2387,7 +2387,7 @@ const PAGES = [
     description: 'TikTok Shop launches in Australia in the first half of 2027. What has actually been announced, what has not, and what the US launch taught about which sellers made money.',
     eyebrow: 'TIKTOK SHOP',
     h1: 'TikTok Shop Australia',
-    lead: 'Confirmed for the first half of 2027. No exact date, no seller eligibility rules and no fee structure yet — so here is what has genuinely been announced, and what the US launch suggests about the rest.',
+    lead: 'No — TikTok Shop is not live in Australia yet. It was announced on 1 December 2026 and confirmed for the first half of 2027, with no exact date, no seller eligibility rules and no fee structure published.',
     s1: {
       h2: 'What is actually confirmed.',
       paras: [
@@ -2418,8 +2418,20 @@ const PAGES = [
     },
     faqs: [
       {
-        q: 'When exactly does TikTok Shop launch in Australia?',
-        a: 'TikTok has said the first half of 2027 and has not given a date. Anybody quoting you a specific week is guessing. Some coverage has already shortened the window to the first quarter, which is not what was announced — worth knowing if you are timing stock against it.',
+        q: 'Is TikTok Shop available in Australia?',
+        a: 'Not yet. TikTok confirmed on 1 December 2026 that TikTok Shop is coming to Australia in the first half of 2027. Until it launches there is no Australian seller account to open, no local storefront, and no way to sell through the app here.',
+      },
+      {
+        q: 'When is TikTok Shop coming to Australia?',
+        a: 'The first half of 2027. TikTok has not given a date beyond that, so anybody quoting you a specific week is guessing. Some coverage has already shortened the window to the first quarter, which is not what was announced — worth knowing if you are timing stock against it.',
+      },
+      {
+        q: 'Why is TikTok Shop not in Australia yet?',
+        a: 'TikTok has not published a reason, and we are not going to invent one. What is observable is that TikTok Shop has opened market by market rather than everywhere at once, and Australia sits in a later wave. The announcement came with a window, not an explanation.',
+      },
+      {
+        q: 'How do I get TikTok Shop in Australia now?',
+        a: 'You cannot, and anything promising otherwise is worth treating carefully. Seller registration is not open here. What you can do before launch is the part that takes time anyway: check whether your margin survives creator commission on top of media, and whether fulfilment copes with one video going unexpectedly well.',
       },
       {
         q: 'What will it cost to sell on it?',

@@ -766,6 +766,17 @@ buyers.
   The page says so, and that is the point of publishing before launch — everyone else
   will guess, and guessing is what dates a page.
 
+**The page is written to own the availability question, not just the head term.**
+Measured 3 December, the "is it here yet" cluster is about **1,690 a month on its own,
+almost all at difficulty 0**, on top of `tiktok shop australia` at 1,100:
+*is tiktok shop available in australia* 500, *does australia have tiktok shop* 200,
+*is tiktok shop in australia* 150, *when is tiktok shop coming to australia* 150,
+*tiktok shop australia launch date* 100, *tiktok shop aus* 80, *how to access tiktok
+shop in australia* 70, *why is there no tiktok shop in australia* 40. The lead answers
+with the word **"No"** and the FAQ carries those phrasings verbatim, because that is
+what wins a featured snippet and what an assistant lifts. **Do not rewrite the lead
+into something more elegant that stops answering the question in its first word.**
+
 **This page has an expiry risk the others do not.** When TikTok confirms the date, the
 eligibility criteria or the commission rates, the page is wrong until it is updated. That
 is the cost of being early. Put it on the list to re-check when the launch lands.
