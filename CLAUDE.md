@@ -27,11 +27,14 @@ hard-coded API key. CI runs the same script.
 
 ## Two kinds of page — do not confuse them
 
-- **18 hand-authored pages** came from a Claude Design handoff bundle. Edit their HTML
-  directly: `index`, `apply`, `pricing`, `system`, `install`, `check`, `about`,
-  `learn`, `glossary`, `agency-fee`, `what-are-meta-ads`, `facebook-ads-agency`,
-  `ecommerce-facebook-ads-agency`, `ai-marketing-agency`, `facebook-ads-sydney`,
-  `facebook-ads-for-tradies`, `tools`, `creative-cost`.
+- **19 hand-authored pages** came from a Claude Design handoff bundle. Edit their HTML
+  directly: `index`, `paid-ads`, `apply`, `pricing`, `system`, `install`, `check`,
+  `about`, `learn`, `glossary`, `agency-fee`, `what-are-meta-ads`,
+  `facebook-ads-agency`, `ecommerce-facebook-ads-agency`, `ai-marketing-agency`,
+  `facebook-ads-sydney`, `facebook-ads-for-tradies`, `tools`, `creative-cost`.
+  `paid-ads` was **copied from `index.html` on 6 December** so the design could not
+  drift, then re-headed. The two still share most of their markup — a fix to one
+  usually belongs in the other.
 - **67 generated pages** (other cities, industries, head terms, guides, markets) are built from
   data in `tools/content/*.js`. **Editing their `.html` directly is wasted work** — the
   next `node tools/build-pages.js` overwrites it. Edit the content file, then rebuild.
@@ -507,6 +510,45 @@ scattered through the page objects, and an unknown slug in that list **throws**
 rather than being skipped. The 22 advertising pages keep the originals on purpose.
 **Add a non-advertising page and you must add it to those lists**, or it ships
 announcing that Sevenam installs Meta ads.
+
+## The homepage split, 6 December
+
+**Josh's call: the homepage was ~80% a Meta-ads argument with a services strip bolted
+on, and it did not speak to the range.** The ads story was also the best selling
+content on the site, so it was not deleted — it was moved.
+
+- **`/paid-ads` is the old homepage**, copied whole so the design is identical, with an
+  ads-specific hero, title, description, canonical and `og:` tags. It keeps the four
+  ads sections the homepage lost: *Stop losing a week to every bad ad set*, *You're
+  paying 2019 prices*, *Never wait a fortnight for an ad again*, *Where most brands
+  start*.
+- **The homepage now runs** hero → trust band → **Everything we run** → case studies →
+  six things → approval → closing. Services lead, proof follows. It dropped from
+  ~18,900px to ~8,200px on desktop.
+- **The headline is `Ads, automation, and getting found by AI.`** The previous one,
+  *"A growth marketing agency. The AI reads. You decide."*, was killed by Josh after
+  seeing it live — it did not work and it did not cover the range. The approval-card
+  visual stays, because the mechanic is worth showing even when it is not the headline.
+
+**Two things were found during the split and both are worth knowing.**
+
+**The `og:` tags were stale on every repositioning.** `og:title` still read *"Meta Ads
+for Ecommerce Brands — Media Buying + Creative"* long after `<title>` had changed three
+times, and `og:description` matched. **`check.js` does not compare `og:title` to
+`<title>`**, so nothing caught it. Change a title and change the `og:` pair by hand.
+
+**The fee vow survived three sweeps and was sitting on the homepage.** The trust band
+read *"Priced to the work, not your spend"* and *"Triple your budget and our invoice
+doesn't move."* That is exactly the "rather than your budget" clause CLAUDE.md says was
+cut from 30 places. Now *"Priced to the work"* and *"One fixed fee, agreed before
+anything starts."* Grep for `not your spend` and `invoice doesn` as well as the usual
+phrasings.
+
+**Content automation was added on 6 December as positioning, not as a page.** It is a
+card on the homepage and an item on `/services`, pointing at
+`/social-media-automation`. **Do not build `/content-automation`** — the table above
+records it at 80 a month with **traffic potential 0**, and `content marketing
+automation` at 60 with 10. It is a service worth naming and a page worth nothing.
 
 ## Icons and social cards
 
