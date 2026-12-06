@@ -899,6 +899,56 @@ domain can place in — `ai consultant brisbane` where a DR 0 page holds positio
 have no US equivalent found so far; the US terms are DR 55–95 throughout. The small
 market is an advantage while authority is the constraint. Revisit after the disavow.
 
+## Which market, measured 6 December: Singapore and the UK beat Australia
+
+`ai seo agency` by country, with the lowest Domain Rating actually holding a top-ten
+position in each:
+
+| Market | Volume | Lowest DR in the top 10 | Read |
+| --- | --- | --- | --- |
+| US | 4,100 | DR 42 at position 9 | **walled** — Thrive 80, Coalition 74, Reddit 95 |
+| **GB** | **2,100** | **DR 0 at position 2** | open — `aiseoagency.uk`, 483 traffic |
+| **SG** | **700** | **DR 8 at position 1** | **wide open** — DR 19 at 4, DR 27 at 6 and 8 |
+| AU | 700 | city-level only | open at `ai consultant brisbane` (DR 0 at 5) |
+| IN | 700 | not checked | |
+| CA | 450 | not checked | |
+| MY | 400 | not checked | |
+| **NZ** | **250** | **DR 9 at position 10** | open — DR 19 at 4 |
+
+**Singapore matches Australia on volume and is the most open SERP found anywhere in
+this account**, and `/performance-marketing-agency-singapore` and
+`/marketing-automation-singapore` already exist. The UK is three times Australia and
+also open. **The US is the one market to stay out of for now.**
+
+**Exact-match domains are doing the work in the open markets.** `aiseoagency.uk` (DR 0)
+and `aiseoagency.sg` (DR 8) hold positions 2 and 1. That is a real observation, not a
+recommendation — note it before concluding that content alone earned those positions.
+
+### International brands coming to Australia
+
+Josh's angle, and the demand is real but not where the words suggest. **Market-entry
+phrasings are zero**: `market entry australia` 0, `entering the australian market` 0,
+`australia market entry strategy` 0, `expand to australia` 40. Do not write those pages.
+
+**The inbound buyer searches "<service> agency australia" instead, and a large share of
+that volume is foreign:**
+
+| Term | AU | US | NZ | GB | SG |
+| --- | --- | --- | --- | --- | --- |
+| digital marketing agency australia | 1,800 | **300** | 150 | 100 | 50 |
+| **ecommerce agency australia** | **30** | **70** | **80** | **40** | — |
+
+`ecommerce agency australia` is searched **more from outside Australia than inside it**
+— roughly 80% foreign. About 600 a month reaches `digital marketing agency australia`
+from overseas. That is a genuinely qualified audience: a US brand hiring an Australian
+agency is a larger client than a local SME.
+
+**But those SERPs are not winnable yet.** `ecommerce agency australia` runs DR 40 at
+position 1, then Semrush 92, Pattern 74, DigitalAgencyNetwork 76, Sortlist 81. **The way
+in is the directories themselves, not outranking them** — which is the same conclusion
+as the AI-SEO listicles and the government AI directory. In every market checked, the
+path for a DR 0.3 domain is being listed where the rankings already are.
+
 ## Why Domain Rating is 0.3, and the disavow
 
 **Do not re-diagnose this from scratch.** `sevenam.com.au` has 417 referring domains
