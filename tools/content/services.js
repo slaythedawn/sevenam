@@ -2555,6 +2555,98 @@ const PAGES = [
       p: 'Four fields — your email, your site, what you spend and what you are asking about. We will tell you whether TikTok is worth your budget in your category, including when the honest answer is that Meta is the better place for it.',
     },
   },
+  {
+    /* Built 6 December as a SINGLE TEST, not the start of a city set. Read this
+       before adding Melbourne, Brisbane or the rest.
+
+       The ai-consult* city cluster looked like ~3,500/mo. Under SERP checks most
+       of it does not stand up:
+         ai consulting firms sydney  600  -> Ahrefs returns NO SERP data at all
+         ai consultant sydney        350  -> NO SERP data
+         ai consultant melbourne     150  -> NO SERP data
+         ai consultant brisbane      400  -> real SERP, and it is the useful one
+       A control on Brisbane proved serp-overview works, so the empty results mean
+       Ahrefs has no observation of those SERPs — the volumes are modelled, not
+       measured. Do not treat them as evidence.
+
+       What the Brisbane SERP DOES show is the one genuinely encouraging thing
+       found in this whole account: **a DR 0 page ranks at position 5**
+       (ttsolutions.com.au), DR 7 at 9, DR 21 at 10. Every national term checked
+       was walled off by DR 50-96. City-level AI consulting is the only place a
+       domain our size places at all.
+
+       But top-10 there earns 3-11 visits a month. So this is a cheap test of
+       whether the pattern holds for us, not a traffic play. Sydney was chosen
+       because Sevenam is actually here, which is the only thing that makes a
+       city page something other than the head page with a suburb swapped in —
+       the exact thing CLAUDE.md warns about for the six market pages.
+
+       IF this places, build the others. If it does not, we spent one page. */
+    slug: 'ai-consultant-sydney',
+    title: 'AI Consultant in Sydney | Sevenam',
+    description: 'A Sydney-based AI consultant for marketing and growth systems. What we take on, what we send elsewhere, and why being in the city matters less than people expect.',
+    eyebrow: 'AI CONSULTING',
+    h1: 'AI Consultant, Sydney',
+    lead: 'We are actually in Sydney, which matters less than you would think — and we would rather say that than pretend a postcode is the reason to hire anyone.',
+    s1: {
+      h2: 'What Sydney actually changes.',
+      paras: [
+        'Almost nothing about this work requires being in the room. Mapping what you run, deciding which jobs are worth automating, and building them happens against systems rather than in meetings, and the one genuinely useful in-person session — the workshop where somebody senior walks you through how the business really operates rather than how the org chart says it does — is a half day, once.',
+        'What being here does change is small and worth naming honestly: same timezone, so a decision does not wait overnight; the half day is easy to arrange; and we have seen enough Sydney businesses to know what the local stack usually looks like. That is the whole list. Anyone selling a Sydney postcode as the differentiator is selling the wrong thing.',
+      ],
+      items: [
+        'Same timezone, so the morning decisions land in your morning.',
+        'The one workshop worth doing in person is easy to arrange.',
+        'Everything after it is remote, because it runs against systems.',
+        'We work with businesses outside Sydney on exactly the same terms.',
+      ],
+    },
+    s2: {
+      h2: 'What we do not do, in Sydney or anywhere.',
+      paras: [
+        'Sydney has a deep bench of enterprise AI consulting — the large firms, the systems integrators, the governance and risk practices. That is a different discipline from this one and they are better at it than we would be. We work on marketing and growth systems: demand generation, ad accounts, the automation underneath them, how leads get handled, and whether a business gets named when somebody asks an assistant who does this.',
+        'We do not run enterprise AI transformation programmes, write governance or compliance frameworks, do machine-learning engineering, or build data platforms. If that is what you need, the firms two blocks away genuinely are the right call, and we would rather say so on this page than discover it on a call.',
+      ],
+      items: [
+        'We do — marketing, demand, ad accounts, the automation underneath them.',
+        'We do not — governance frameworks, ML engineering, data platforms.',
+        'We do not — enterprise transformation programmes.',
+        'No account-manager layer: you deal with the person doing the work.',
+      ],
+    },
+    faqs: [
+      {
+        q: 'Do I need an AI consultant who is based in Sydney?',
+        a: 'Probably not, and it is worth being clear about why. The work runs against your systems rather than in a room, so location affects the timezone and one workshop, not the quality of the build. We happen to be here, which is convenient; it is not the reason to pick anyone.',
+      },
+      {
+        q: 'What does an AI consultant actually do?',
+        a: 'Reads what you already run, decides which jobs are worth automating and which are not, builds the ones that are, and hands them over. The judgement about what not to build is most of the value, because the expensive mistake is automating something that was not costing you anything.',
+      },
+      {
+        q: 'How are you different from the big Sydney consulting firms?',
+        a: 'Narrower, and we say so. They run enterprise transformation, governance and risk, and large integration programmes. We work on marketing and growth systems only. If your question is about AI governance or a data platform, they are the right call and we will tell you that.',
+      },
+      {
+        q: 'Do you work with businesses outside Sydney?',
+        a: 'Yes, on the same terms. Sevenam is Sydney-based with no office anywhere else, and the work is remote. We would rather state that plainly than imply a presence in a city we are not in.',
+      },
+      {
+        q: 'What does it cost?',
+        a: 'It is scoped and quoted after we map what you run, because the work depends entirely on the state of the systems you already have. There is no figure on this page for the same reason there is none on the others.',
+      },
+    ],
+    related: [
+      { href: '/ai-consultant', title: 'AI consulting', note: 'The same work, without the city in front of it.' },
+      { href: '/ai-automation', title: 'AI automation', note: 'The build itself: agents with job specs, wired to your tools.' },
+      { href: '/marketing-automation', title: 'Marketing automation', note: 'Scoped to the marketing stack specifically.' },
+      { href: '/services', title: 'Everything we run', note: 'The AI work, and the gaps it closes in the standard jobs.' },
+    ],
+    closing: {
+      h2: 'Start with a map, not a meeting.',
+      p: 'Four fields — your email, your site, what you spend and what you are asking about. We read it and tell you whether there is work here worth doing, including when the answer is that you want a different kind of specialist.',
+    },
+  },
 ];
 
 /* The hero sub-lead defaults to SUPPORT, which describes the Meta install. That
@@ -2586,14 +2678,14 @@ const OWNERSHIP_BROAD = {
   ],
 };
 
-for (const slug of ['services', 'ai-automation', 'ai-consultant', 'tiktok-shop-australia', 'tiktok-ads-agency', 'ai-search-optimisation', 'social-media-automation']) {
+for (const slug of ['services', 'ai-automation', 'ai-consultant', 'ai-consultant-sydney', 'tiktok-shop-australia', 'tiktok-ads-agency', 'ai-search-optimisation', 'social-media-automation']) {
   const page = PAGES.find(x => x.slug === slug);
   if (!page) throw new Error('ownership override names a slug that does not exist: ' + slug);
   if (!page.ownership) page.ownership = OWNERSHIP_BROAD;
 }
 
 for (const [line, slugs] of [
-  [SUPPORT_BROAD, ['services', 'ai-automation', 'ai-consultant', 'tiktok-shop-australia', 'tiktok-ads-agency', 'ai-search-optimisation', 'social-media-automation',
+  [SUPPORT_BROAD, ['services', 'ai-automation', 'ai-consultant', 'ai-consultant-sydney', 'tiktok-shop-australia', 'tiktok-ads-agency', 'ai-search-optimisation', 'social-media-automation',
                    'digital-marketing-agency', 'digital-marketing-agency-sydney',
                    'digital-marketing-agency-melbourne', 'digital-marketing-agency-brisbane',
                    'digital-marketing-agency-perth', 'digital-marketing-agency-canberra']],

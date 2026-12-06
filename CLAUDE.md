@@ -678,10 +678,25 @@ next build and it maps onto the `digital-marketing-agency-<city>` pattern alread
 pages carry that warning for the same reason, and a city page that is the head page
 with a suburb swapped in is thin content that reads like it.
 
-**Many of those city rows have `difficulty: null`**, which means Ahrefs has no
-difficulty reading rather than that the term is easy. Treat the volumes as weaker
-evidence than the head terms, and check a couple directly before committing to five
-pages on the strength of them.
+**Most of that city cluster does not survive a SERP check, tested 6 December.**
+`serp-overview` returns **nothing at all** for `ai consulting firms sydney` (600),
+`ai consultant sydney` (350), `ai consultant melbourne` (150) and
+`tiktok ads agency melbourne` (150). A control on `ai consultant brisbane` returned a
+full SERP, so the tool works — Ahrefs simply has **no observation of those SERPs**,
+which makes those volumes modelled rather than measured. **Do not build on them.**
+
+**The Brisbane SERP is the single most encouraging thing found in this account.**
+`ttsolutions.com.au` at **DR 0 ranks position 5**; DR 7 holds 9 and DR 21 holds 10.
+Every national term checked was walled off by DR 50–96. **City-level AI consulting is
+the only SERP where a domain this size places at all.** Note the ceiling though: those
+top-ten pages earn 3–11 visits a month, and Seek's job listings still take position 4,
+so the job-intent contamination persists locally.
+
+**`/ai-consultant-sydney` is one test, not the start of a city set.** Sydney was picked
+because Sevenam is actually here, which is the only thing that stops a city page being
+the head page with a suburb swapped in. If it places, build the others. If it does not,
+one page was spent instead of ten. **Do not add Melbourne, Brisbane or Perth before
+that question is answered.**
 
 **`/ai-consultant` is written as a boundary, deliberately.** *AI consultant* is
 dominated by enterprise transformation, governance and ML-engineering firms. The page
