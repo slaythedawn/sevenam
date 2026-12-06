@@ -608,6 +608,15 @@ distinction is the whole game.
 | ai consultant | 1,000 | **0** | **Seek jobs DR 85 at position 2** — the dominant intent is job-seeking |
 | tiktok shop australia | 1,100 | **0** | TikTok owns 2/3/6/9, but **DR 31 and DR 21 hold positions 8 and 10** |
 
+**When Ahrefs has no SERP, use WebSearch instead.** Tested 6 December on
+`ai consultant sydney`, where `serp-overview` returns nothing: a plain web search
+returned the real result set — Clutch, the government AI directory, Twine, 13labs,
+softwarehouse.au, sandlabs, flowtivity, and a wall of Seek/Indeed/Deloitte job ads
+confirming the job-intent problem. Grade the domains it returns with
+`batch-analysis` (DR, refdomains, org_traffic) and you have the same picture
+`serp-overview` would have given. Caveat: WebSearch is US-based, so localisation can
+differ from what an Australian actually sees.
+
 **Run `serp-overview` before committing to any page.** Volume and difficulty pick the
 candidates; the SERP decides. The question is not "what is the difficulty score" but
 "is any domain near ours actually ranking, and is the intent commercial".
@@ -855,6 +864,39 @@ lifts, the 85 pages already built start being judged on merit. If it does not mo
 all, the problem is deeper than the blast and the domain's history becomes a fair
 question.
 
+## Backlinks: what the numbers actually say, measured 6 December
+
+**There are no broken backlinks to reclaim.** `site-explorer-broken-backlinks` returns
+**zero**. The legacy redirects already in `vercel.json` (`/sevenam.htm`,
+`/index.dc.html`, `/cgi-sys/*`, `/blog/*`) appear to have captured the café-era URLs
+already, so that opportunity is spent. Do not go looking for it again.
+
+**This comparison is the clearest proof that the problem is link quality, not volume:**
+
+| Domain | DR | Referring domains | Organic traffic |
+| --- | --- | --- | --- |
+| softwarehouse.au | 37 | 557 | 511 |
+| **sandlabs.com.au** | **25** | **418** | 270 |
+| 13labs.au | 28 | 152 | 402 |
+| ttsolutions.com.au | 11 | 629 | 33 |
+| **sevenam.com.au** | **0.3** | **411** | **0** |
+
+`sandlabs.com.au` has **essentially the same number of referring domains as we do**
+— 418 against 411 — and **DR 25 against 0.3**. `13labs.au` reaches DR 28 on only 152
+domains. Volume is not the gap. 250 of our 411 are the September spam blast and most
+of the rest are café-era. **Chasing more links is the wrong instinct; a handful of
+real ones is the whole job.**
+
+**The highest-value single link available is free.** The **National AI Centre's AI
+Directory** at `aidirectory.industry.gov.au` is **DR 85** and takes nominations at
+`/organisation-nomination`. It needs an ABN and an organisation that supports AI
+adoption, deployment or development in Australia, which Sevenam plainly does. Listing
+is reviewed, not automatic, and they may edit the copy. A DR 85 `.gov.au` link is
+worth more than every page built this week.
+
+Then, in order: **Clutch** (DR 91) and **Twine** (DR 74) both rank on terms we cannot
+win, so a listing captures a little of that traffic as well as the link.
+
 ## Design
 
 `DESIGN.md` is the playbook — the type scale with its paired leading and tracking,
@@ -1008,6 +1050,7 @@ from a session. Delete a line when it is done rather than letting this rot.
 | `/marketing-automation` images missing | drop `img/automation-whiteboard-a1.jpg` and `img/automation-workshop-a1.jpg` in, then rebuild | Josh |
 | Confirm what `LEAD_TO` points at | Vercel › Settings › Environment Variables | Josh |
 | Check whether the disavow took | pull Domain Rating, referring domains and Search Console together, from about 1 January 2027 (uploaded 3 Dec) | either |
+| Nominate for the National AI Centre AI Directory | `aidirectory.industry.gov.au/organisation-nomination` — DR 85 `.gov.au`, needs the ABN, reviewed not automatic | Josh |
 | Sending key rotation | due about 1 March 2027; CI raises it, then update `KEY_ISSUED` in `tools/key-age.js` | either |
 
 **Forge** was enabled on the domain on 1 December. Its CNAME verified; the receiving MX
