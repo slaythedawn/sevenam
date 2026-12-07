@@ -675,6 +675,20 @@ they sound like services this business offers:
 | social media ai tools | 30 | Difficulty 79. |
 | ai growth agency | 0 | |
 | brand visibility in ai | 0 | |
+| organic social media agency | 60 | Measured 7 December. |
+| organic social media marketing | 100 | Difficulty 3, but traffic potential 100. |
+| organic social media | 150 | Difficulty 1, traffic potential 100. |
+
+**Organic social is named, not built, decided 7 December.** Josh asked for it as
+a service and the measurement puts it with content automation and training: the
+"organic" phrasings total about 310 a month with traffic potential around 100,
+and the terms with real volume are walled, `social media management` 1,700 at
+difficulty 48 and `social media agency` 1,500 at 58. `social media scheduling`
+is the one odd number, 150 a month with **traffic potential 4,000**, but the
+intent is someone looking for a scheduling tool, which is not a visitor this
+business can sell to. So it is named on the homepage card, in the AI work list
+on `/services`, and in the lead of `/social-media-automation`, which keeps its
+own `social media automation` target (150 a month, traffic potential 1,200).
 
 The lesson that produced this table: `/ecommerce-facebook-ads-agency` was built as the
 site's core positioning and the term is **20 searches a month**. Check volume before

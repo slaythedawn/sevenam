@@ -2094,7 +2094,7 @@ const PAGES = [
     title: 'Social Media Automation That Does Not Sound Automated | Sevenam',
     description: 'Most social automation saves the wrong hour: it schedules posts nobody was going to miss. Where the real time goes, which parts survive being handed to a machine, and which do not.',
     eyebrow: 'AUTOMATION', h1: 'Social Media Automation',
-    lead: 'Scheduling was never the expensive part. The expensive part is deciding what is worth posting, and that is the part most tools leave alone.',
+    lead: 'Organic social, not the ads. Scheduling was never the expensive part. The expensive part is deciding what is worth posting, and that is the part most tools leave alone.',
     s1: {
       h2: 'The hour most tools save is the cheap one.',
       paras: [
@@ -2172,7 +2172,7 @@ const PAGES = [
       items: [
         'AI automation: agents with real job specs, wired to the CRM and the tools you already run.',
         'AI search optimisation: being named in the answer, not only ranked in the list.',
-        'Social media automation: publishing and reporting without the daily handling.',
+        'Organic social automation: the posting, the replies and the reporting, without the daily handling.',
         'AI inside the ad account: the overnight read that writes the morning decisions.',
       'AI training: the workshop that maps your work, then your team running it without us.',
       ],
