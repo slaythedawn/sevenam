@@ -717,7 +717,7 @@ Australian numbers are:
 | ai workflow automation | 450 | 56 | $4.50 | 250 |
 | ai automation agency | 450 | 46 | $5.00 | 80 |
 | marketing automation agency | 350 | 0 | $0.30 | 200 |
-| ai integration services | 150 |: | **$9.00** |: |
+| ai integration services | 150 | | **$9.00** | |
 
 The block at difficulty 0–18 is about **5,050 a month**, against **1,680 for the whole
 Meta-ads cluster this site was built around** and 2,550 for AI search. That is the
@@ -740,13 +740,13 @@ which is larger than everything previously measured for this site put together:
 | ai consultant | 1,000 | 0 |
 | ai consulting | 700 | 1 |
 | ai consulting services | 700 | 19 |
-| ai consulting firms sydney | 600 |, |
-| ai consulting australia | 450 |, |
+| ai consulting firms sydney | 600 | |
+| ai consulting australia | 450 | |
 | ai consultant brisbane | 400 | 15 |
-| ai consulting firms brisbane | 400 |, |
+| ai consulting firms brisbane | 400 | |
 | ai strategy consulting | 400 | 0 |
-| ai consultant sydney | 350 |, |
-| ai consulting melbourne | 300 |: |
+| ai consultant sydney | 350 | |
+| ai consulting melbourne | 300 | |
 
 `/ai-consultant` covers the head: *ai consultant*, *ai consulting*, *ai consulting
 services* and *ai strategy consulting*, about 2,800 between them. **The city terms
@@ -985,7 +985,7 @@ that volume is foreign:**
 | Term | AU | US | NZ | GB | SG |
 | --- | --- | --- | --- | --- | --- |
 | digital marketing agency australia | 1,800 | **300** | 150 | 100 | 50 |
-| **ecommerce agency australia** | **30** | **70** | **80** | **40** |: |
+| **ecommerce agency australia** | **30** | **70** | **80** | **40** | |
 
 `ecommerce agency australia` is searched **more from outside Australia than inside it**
 : roughly 80% foreign. About 600 a month reaches `digital marketing agency australia`
@@ -1248,9 +1248,9 @@ above DR 39**.
 | 3 | aivy.com.au | 27 | 346 | 72 |
 | 4 | ailabaustralia.com | 32 | 1,362 | 12 |
 | 7 | hyphn.com.au | **12** | **0** | 6 |
-| 8 | lightningventures.com.au | **16** | **1** |: |
-| 9 | authenticai.com.au | 39 | **0** |: |
-| 10 | braive.com.au | **3** | **1** |: |
+| 8 | lightningventures.com.au | **16** | **1** | |
+| 9 | authenticai.com.au | 39 | **0** | |
+| 10 | braive.com.au | **3** | **1** | |
 
 DR 3 with one backlink holds position 10 and DR 12 with none holds position 7. That is
 **more open than the Brisbane AI-consulting SERP**, which was the previous best found.
@@ -1288,10 +1288,10 @@ the round-up SERPs are not walled:
 
 | Term | US vol | Difficulty | CPC | Traffic potential |
 | --- | --- | --- | --- | --- |
-| **best ai seo agencies** | **900** | **0** | **$19** |: |
+| **best ai seo agencies** | **900** | **0** | **$19** | |
 | top ai consulting firms | 500 | 12 | $7 | **3,700** |
 | best ai consulting firms | 400 | 8 | $5 | **4,100** |
-| best ai marketing agencies | 80 | 0 |, |, |
+| best ai marketing agencies | 80 | 0 | | |
 
 On `best ai seo agencies`, **searchforgedigital.com holds position 10 at DR 3 with zero
 backlinks**; usamaskhan.com holds 3 at DR 20 with five; qoulomb.com holds 5 at DR 34
