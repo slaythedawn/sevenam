@@ -131,15 +131,35 @@ on a wide screen.
 
 ### Section rhythm
 
-| Step | Use |
-|---|---|
-| `72px 32px` | Compact band, related links |
-| `88px 32px` | Pills, secondary strip |
-| `96px 32px` | Table section, tool strip |
-| `112px 32px` | **The default.** Standard prose section |
-| `130px 32px` | Closing CTA only |
+Five steps, and every one is responsive. The maximum is the desktop value;
+the minimum is about half of it.
+
+| Step | Phone | Desktop | Use |
+|---|---|---|---|
+| `clamp(36px, 5.8vw, 72px)` | 36px | 72px | Compact band, related links |
+| `clamp(44px, 7vw, 88px)` | 44px | 88px | Pills, secondary strip |
+| `clamp(48px, 7.7vw, 96px)` | 48px | 96px | Table section, tool strip |
+| `clamp(56px, 9vw, 112px)` | 56px | 112px | **The default.** Standard prose section |
+| `clamp(65px, 10.4vw, 130px)` | 65px | 130px | Closing CTA only |
 
 Horizontal padding is always `32px`. Max content width is always `1240px`.
+
+**Why these are clamps.** The vertical steps were once fixed pixels, and the
+code had drifted to eleven of them: 88, 96, 100, 104, 110, 112, 120, 128, 130,
+132 and 140. Worse than the drift, a fixed step is a desktop number served to a
+phone. At 390px a section carrying `112px` sat under a card that already had
+`40px` of its own, so every section on the homepage ended in 125 to 160px of
+dead space below its last line, 731px of a 12,263px page. The clamps leave
+desktop untouched and take the phone to roughly half, which removed 308px.
+
+This is **not** the blanket mobile padding that was tried and reverted before.
+That one set `padding: 80px` on all four sides and made the page *longer*,
+because most sections deliberately carry `padding-top: 0` so a stacked run does
+not double up. These ramps change the value, never which sides are padded, so
+a section that opens flush against the one above it still does.
+
+`tools/check-design.js` fails the build on a fixed vertical section padding of
+64px or more, and on any clamp not in this table.
 
 ### Radius
 

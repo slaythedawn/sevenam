@@ -25,6 +25,16 @@ const CLAMPS = [
   'clamp(18px, 2vw, 24px)',     // lead
 ];
 
+/* Section rhythm, DESIGN.md. Maximum is the documented desktop step; the
+   minimum is about half, so a phone is not padded to a desktop number. */
+const SECTION_PADS = [
+  'clamp(36px, 5.8vw, 72px)',    // compact band, related links
+  'clamp(44px, 7vw, 88px)',      // pills, secondary strip
+  'clamp(48px, 7.7vw, 96px)',    // table section, tool strip
+  'clamp(56px, 9vw, 112px)',     // the default, standard prose section
+  'clamp(65px, 10.4vw, 130px)',  // closing CTA only
+];
+
 const TRACKING = ['0', '0.04em', '0.06em', '0.08em', '0.1em', '0.12em', '0.14em',
   '-0.01em', '-0.015em', '-0.02em', '-0.025em', '-0.03em', '-0.035em'];
 
@@ -61,6 +71,26 @@ function checkDesignInner(file, html, fail) {
   }
   for (const [, c] of html.matchAll(/font-size: (clamp\([^)]*\))/g)) {
     if (!CLAMPS.includes(c)) fail(file, `off-scale ${c}: off the display ramp set in DESIGN.md`);
+  }
+  /* Section rhythm. The code had drifted to eleven vertical values (88, 96,
+     100, 104, 110, 112, 120, 128, 130, 132, 140) against the five steps
+     DESIGN.md documents, and because every one was a desktop number applied at
+     every width, a 390px phone carried 112px of padding under a card that
+     already had 40px of its own: 125-160px of dead space below the last line
+     of every section. Each step is now a clamp whose maximum is the documented
+     desktop value, so desktop is unchanged and the phone gets about half.
+     A value under 64px is a card or nav internal, not section rhythm. */
+  for (const [, v] of html.matchAll(/padding: ([^;"']*?) 32px(?:[^;"']*?)?(?=[;"'])/g)) {
+    for (const m of v.matchAll(/clamp\([^)]*\)|\d+px/g)) {
+      const t = m[0];
+      if (t.startsWith('clamp')) {
+        if (!SECTION_PADS.includes(t)) {
+          fail(file, `off-scale section padding ${t}: see Section rhythm in DESIGN.md`);
+        }
+      } else if (Number(t.replace('px', '')) >= 64) {
+        fail(file, `fixed section padding ${t}: use the responsive step from DESIGN.md`);
+      }
+    }
   }
   for (const [, t] of html.matchAll(/letter-spacing: (-?[\d.]+em)/g)) {
     if (!TRACKING.includes(t)) fail(file, `off-scale letter-spacing ${t}: see DESIGN.md`);

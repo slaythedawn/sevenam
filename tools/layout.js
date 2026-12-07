@@ -71,7 +71,7 @@ const AUDIT_LINE = 'Four fields, and no call booked yet. We read what you send a
 function hero(p) {
   const trust = (p.trust || ['No retainer', 'No lock-in', 'Priced to the work'])
     .map(t => '<span>' + esc(t) + '</span>').join('<span>·</span>');
-  return `<section style="background: ${INK}; color: rgb(247, 247, 245); padding: 110px 32px 120px;">
+  return `<section style="background: ${INK}; color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px clamp(56px, 9vw, 112px);">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; color: ${VOLT};">${esc(p.eyebrow)}</span>
       <h1 style="margin: 26px 0px 0px; max-width: 22ch; font-size: clamp(40px, 6vw, 84px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.04; color: rgb(255, 255, 255); text-wrap: balance;">${esc(p.h1)}</h1>
@@ -102,8 +102,8 @@ function prose(s) {
       </div>`
     : '';
   const style = dark
-    ? `background: ${INK}; color: rgb(247, 247, 245); padding: 112px 32px;`
-    : `border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: 112px 32px;`;
+    ? `background: ${INK}; color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px;`
+    : `border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: clamp(56px, 9vw, 112px) 32px;`;
   return `<section style="${style}">
     <div style="max-width: 1240px; margin: 0px auto;"${s.fold ? ' data-fold=""' : ''}>
       <h2 style="margin: 0px; max-width: 24ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">${esc(s.h2)}</h2>
@@ -182,8 +182,8 @@ function statement(s) {
           </div>`).join('\n          ');
 
   const style = dark
-    ? `background: ${INK}; color: rgb(247, 247, 245); padding: 112px 32px;`
-    : `border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: 112px 32px;`;
+    ? `background: ${INK}; color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px;`
+    : `border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: clamp(56px, 9vw, 112px) 32px;`;
 
   return `<section style="${style}">
     <div style="max-width: 1240px; margin: 0px auto;">
@@ -224,8 +224,8 @@ function spec(s) {
           </div>`).join('\n          ');
 
   const style = dark
-    ? `background: ${INK}; color: rgb(247, 247, 245); padding: 112px 32px;`
-    : `border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: 112px 32px;`;
+    ? `background: ${INK}; color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px;`
+    : `border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: clamp(56px, 9vw, 112px) 32px;`;
 
   return `<section style="${style}">
     <div style="max-width: 1240px; margin: 0px auto;">
@@ -273,8 +273,8 @@ function columns(s) {
     : '';
 
   const style = dark
-    ? `background: ${INK}; color: rgb(247, 247, 245); padding: 112px 32px;`
-    : `border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: 112px 32px;`;
+    ? `background: ${INK}; color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px;`
+    : `border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: clamp(56px, 9vw, 112px) 32px;`;
 
   return `<section style="${style}">
     <div style="max-width: 1240px; margin: 0px auto; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 28px 64px; align-items: start;"${s.fold ? ' data-fold=""' : ''}>
@@ -357,7 +357,7 @@ function qualifier(q) {
           </ul>
         </div>`;
   }
-  return `<section style="padding: 112px 32px; background: ${PAPER}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
+  return `<section style="padding: clamp(56px, 9vw, 112px) 32px; background: ${PAPER}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${PAPER_TEXT};">${esc(q.label)}</span>
       <h2 style="margin: 20px 0px 0px; max-width: 24ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">${esc(q.h2)}</h2>
@@ -395,7 +395,7 @@ function phases(ph) {
           </div>
         </div>`;
   }).join('\n        ');
-  return `<section style="padding: 0px 32px 112px; background: ${PAPER};">
+  return `<section style="padding: 0px 32px clamp(56px, 9vw, 112px); background: ${PAPER};">
     <div data-panel="" style="max-width: 1240px; margin: 0px auto; background: ${INK}; color: rgb(247, 247, 245); border-radius: 6px; padding: clamp(40px, 5vw, 88px);">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${VOLT};">${esc(ph.label)}</span>
       <h2 style="margin: 26px 0px 0px; max-width: 22ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; color: rgb(255, 255, 255);">${esc(ph.h2)}</h2>
@@ -411,7 +411,7 @@ function phases(ph) {
 function figure(f) {
   if (!f || !f.src) return '';
   if (!fs.existsSync(path.join(ROOT, f.src.replace(/^\//, '')))) return '';
-  return `<section style="padding: 0px 32px 112px; background: ${PAPER}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
+  return `<section style="padding: 0px 32px clamp(56px, 9vw, 112px); background: ${PAPER}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <figure data-reveal="" style="margin: 0px;">
         <img loading="lazy" decoding="async" src="${esc(f.src)}" alt="${esc(f.alt)}" style="display: block; width: 100%; height: auto; border: 1px solid ${HAIRLINE_LIGHT}; border-radius: 6px;">
@@ -436,7 +436,7 @@ function explainer(e) {
         </span>
         <span style="margin-top: auto; padding-top: 14px; border-top: 1px solid ${HAIRLINE_LIGHT}; font-size: 13px; line-height: 1.6; color: ${PAPER_TEXT};">${esc(c.gain)}</span>
       </div>`).join('\n      ');
-  return `<section style="padding: 112px 32px; background: ${PAPER}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
+  return `<section style="padding: clamp(56px, 9vw, 112px) 32px; background: ${PAPER}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${PAPER_TEXT};">${esc(e.label)}</span>
       <h2 style="margin: 20px 0px 0px; max-width: 24ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">${esc(e.h2)}</h2>
@@ -458,7 +458,7 @@ function accordion(a) {
           </button>
           <p data-faq-answer="" style="margin: 16px 0px 0px; max-width: 66ch; font-size: 16px; line-height: 1.7; color: ${INK_TEXT};">${esc(it.a)}</p>
         </div>`).join('\n        ');
-  return `<section style="padding: 112px 32px; background: ${INK}; color: rgb(247, 247, 245); border-bottom: 1px solid ${HAIRLINE_DARK};">
+  return `<section style="padding: clamp(56px, 9vw, 112px) 32px; background: ${INK}; color: rgb(247, 247, 245); border-bottom: 1px solid ${HAIRLINE_DARK};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${VOLT};">${esc(a.label)}</span>
       <h2 style="margin: 20px 0px 0px; max-width: 24ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">${esc(a.h2)}</h2>
@@ -476,7 +476,7 @@ function faqSection(faqs, heading) {
           <h3 style="margin: 0px 0px 12px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">${esc(f.q)}</h3>
           <p style="margin: 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: ${PAPER_TEXT};">${esc(f.a)}</p>
         </div>`).join('\n        ');
-  return `<section style="padding: 112px 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
+  return `<section style="padding: clamp(56px, 9vw, 112px) 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <h2 style="margin: 0px 0px 40px; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">${esc(heading || 'Questions people actually ask.')}</h2>
       <div style="display: flex; flex-direction: column; max-width: 840px;">
@@ -516,7 +516,7 @@ function dataTable(t) {
   const note = t.note
     ? `<p style="margin: 20px 0px 0px; max-width: 78ch; font-size: 14px; line-height: 1.65; color: ${PAPER_TEXT};">${esc(t.note)}</p>`
     : '';
-  return `<section style="border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: 96px 32px;">
+  return `<section style="border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: clamp(48px, 7.7vw, 96px) 32px;">
     <div style="max-width: 1240px; margin: 0px auto;">
       <h2 style="margin: 0px 0px 14px; max-width: 26ch; font-size: clamp(26px, 3vw, 40px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1;">${esc(t.h2)}</h2>
       ${t.lead ? `<p style="margin: 0px 0px 34px; max-width: 70ch; font-size: 17px; line-height: 1.7; color: ${PAPER_TEXT};">${esc(t.lead)}</p>` : ''}
@@ -553,7 +553,7 @@ function sources(sr) {
       : esc(it.name);
     return `<div style="border-top: 1px solid ${HAIRLINE_LIGHT}; padding: 14px 0px; font-size: 14px; line-height: 1.6; color: ${PAPER_TEXT};">${link}: ${esc(it.note)}</div>`;
   }).join('\n        ');
-  return `<section style="padding: 72px 32px; background: ${PAPER};">
+  return `<section style="padding: clamp(36px, 5.8vw, 72px) 32px; background: ${PAPER};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${PAPER_TEXT};">Sources</span>
       <p style="margin: 16px 0px 0px; max-width: 78ch; font-size: 14px; line-height: 1.7; color: ${PAPER_TEXT};">${esc(sr.method)}</p>
@@ -569,7 +569,7 @@ function pills(label, links) {
   if (!links || !links.length) return '';
   const items = links.map(l =>
     `<a href="${esc(l.href)}" class="scp2" style="border: 1px solid ${HAIRLINE_LIGHT}; background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">${esc(l.label)}</a>`).join('\n          ');
-  return `<section style="padding: 88px 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
+  return `<section style="padding: clamp(44px, 7vw, 88px) 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto; display: flex; flex-direction: column; gap: 36px;">
       <div style="display: flex; flex-direction: column; gap: 14px;">
         <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: ${PAPER_TEXT};">${esc(label)}</span>
@@ -585,7 +585,7 @@ function related(cards) {
   if (!cards || !cards.length) return '';
   const items = cards.map(c =>
     `<a href="${esc(c.href)}" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid ${HAIRLINE_LIGHT}; border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">${esc(c.title)}</span><span style="font-size: 15px; line-height: 1.6; color: ${PAPER_TEXT};">${esc(c.note)}</span></a>`).join('\n        ');
-  return `<section style="padding: 96px 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
+  return `<section style="padding: clamp(48px, 7.7vw, 96px) 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: ${PAPER_TEXT};">Keep reading</span>
       <div style="margin-top: 24px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px;">
@@ -596,7 +596,7 @@ function related(cards) {
 }
 
 function closing(c) {
-  return `<section style="background: ${INK}; color: rgb(247, 247, 245); padding: 130px 32px;">
+  return `<section style="background: ${INK}; color: rgb(247, 247, 245); padding: clamp(65px, 10.4vw, 130px) 32px;">
     <div style="max-width: 1240px; margin: 0px auto; display: flex; flex-direction: column; align-items: flex-start; gap: 30px;">
       <span style="background: ${VOLT}; color: ${INK}; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; padding: 5px 9px; border-radius: 3px;">07:00</span>
       <h2 style="margin: 0px; max-width: 18ch; font-size: clamp(38px, 5.4vw, 74px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.05;">${esc(c.h2)}</h2>
@@ -687,7 +687,7 @@ function gallery(g) {
   const tiles = g.images.map(im =>
     `<img loading="lazy" decoding="async" src="${esc(im.src)}" alt="${esc(im.alt)}" data-reveal="" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px;">`
   ).join('\n          ');
-  return `<section style="background: rgb(247, 247, 245); padding: 72px 32px 8px;">
+  return `<section style="background: rgb(247, 247, 245); padding: clamp(36px, 5.8vw, 72px) 32px 8px;">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(85, 85, 79);">${esc(g.label)}</span>
       <div style="margin-top: 20px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 14px;">
@@ -727,7 +727,7 @@ function gantt(g) {
         </div>`;
   }
   const rows = g.rows.map(track).join('\n        ');
-  return `<section style="padding: 96px 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
+  return `<section style="padding: clamp(48px, 7.7vw, 96px) 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${PAPER_TEXT};">${esc(g.label)}</span>
       <h2 style="margin: 16px 0px 34px; max-width: 22ch; font-size: clamp(26px, 3vw, 40px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1;">${esc(g.h2)}</h2>
@@ -749,7 +749,7 @@ function steps(st) {
           <h3 style="margin: 10px 0px 6px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">${esc(it.t)}</h3>
           <p style="margin: 0px; font-size: 15px; line-height: 1.6; color: ${PAPER_TEXT};">${esc(it.p)}</p>
         </div>`).join('\n        ');
-  return `<section style="background: rgb(255, 255, 255); padding: 96px 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
+  return `<section style="background: rgb(255, 255, 255); padding: clamp(48px, 7.7vw, 96px) 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${PAPER_TEXT};">${esc(st.label)}</span>
       <h2 style="margin: 16px 0px 40px; max-width: 22ch; font-size: clamp(26px, 3vw, 40px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1;">${esc(st.h2)}</h2>
@@ -790,7 +790,7 @@ function walkthrough(w) {
             </span>
           </div>`).join('\n          ');
 
-  return `<section style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: 104px 32px; border-bottom: 1px solid ${HAIRLINE_DARK};">
+  return `<section style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px; border-bottom: 1px solid ${HAIRLINE_DARK};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${VOLT};">${esc(w.label)}</span>
       <h2 style="margin: 18px 0px 0px; max-width: 20ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1;">${esc(w.h2)}</h2>
@@ -945,7 +945,7 @@ function roasCalc(rc) {
             <span data-rout="${o.key}Note" style="display: block; margin-top: 6px; font-size: 14px; line-height: 1.6; color: rgb(181, 181, 173);">${esc(r[o.key + 'Note'])}</span>
           </div>`;
 
-  return `<section id="${esc(rc.id)}-calculator" data-calc="${esc(rc.id)}" style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: 104px 32px; border-bottom: 1px solid ${HAIRLINE_DARK};">
+  return `<section id="${esc(rc.id)}-calculator" data-calc="${esc(rc.id)}" style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px; border-bottom: 1px solid ${HAIRLINE_DARK};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${VOLT};">${esc(rc.label)}</span>
       <h2 style="margin: 18px 0px 0px; max-width: 20ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1;">${esc(rc.h2)}</h2>
@@ -1001,7 +1001,7 @@ function systemMap(m) {
   /* The gate sits inside the same grid at 1 / -1 rather than after it, so it
      reads as one bar under all three tracks, which is the actual claim, and
      survives the track count changing under auto-fit. */
-  return `<section style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: 104px 32px; border-bottom: 1px solid ${HAIRLINE_DARK};">
+  return `<section style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px; border-bottom: 1px solid ${HAIRLINE_DARK};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${VOLT};">${esc(m.label)}</span>
       <h2 style="margin: 18px 0px 0px; max-width: 18ch; font-size: clamp(34px, 4.6vw, 64px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.05;">${esc(m.h2)}</h2>
@@ -1032,7 +1032,7 @@ function toolstrip(t) {
           </div>
           <p style="margin: 9px 0px 0px; font-size: 14px; line-height: 1.55; color: ${PAPER_TEXT};">${esc(tool.role)}</p>
         </div>`).join('\n        ');
-  return `<section style="padding: 88px 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
+  return `<section style="padding: clamp(44px, 7vw, 88px) 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${PAPER_TEXT};">${esc(t.label)}</span>
       <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px;">
@@ -1049,7 +1049,7 @@ function toolstrip(t) {
    callForm render exactly as before. */
 function callForm(c) {
   if (!c) return '';
-  return `<section id="pricing-call" style="padding: 112px 32px; background: rgb(10, 10, 10); color: rgb(247, 247, 245); border-bottom: 1px solid ${HAIRLINE_DARK};">
+  return `<section id="pricing-call" style="padding: clamp(56px, 9vw, 112px) 32px; background: rgb(10, 10, 10); color: rgb(247, 247, 245); border-bottom: 1px solid ${HAIRLINE_DARK};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${VOLT};">${esc(c.label)}</span>
       <h2 style="margin: 20px 0px 0px; max-width: 20ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1;">${esc(c.h2)}</h2>
