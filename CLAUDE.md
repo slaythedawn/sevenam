@@ -1035,11 +1035,22 @@ of the rest are café-era. **Chasing more links is the wrong instinct; a handful
 real ones is the whole job.**
 
 **The highest-value single link available is free.** The **National AI Centre's AI
-Directory** at `aidirectory.industry.gov.au` is **DR 85** and takes nominations at
-`/organisation-nomination`. It needs an ABN and an organisation that supports AI
-adoption, deployment or development in Australia, which Sevenam plainly does. Listing
-is reviewed, not automatic, and they may edit the copy. A DR 85 `.gov.au` link is
-worth more than every page built this week.
+Directory** at `aidirectory.industry.gov.au` is **DR 85**. It needs an ABN and an
+organisation that supports AI adoption, deployment or development in Australia, which
+Sevenam plainly does. Listing is reviewed, not automatic, and they may edit the copy.
+A DR 85 `.gov.au` link is worth more than every page built this week.
+
+**Checked 7 December: Sevenam is not listed** (`/organisation/sevenam` and
+`/organisation/sevenam-pty-ltd` both 404), and the directory is real — 103 pages of
+organisations. **The nomination URL recorded here before was `/organisation-nomination`
+and it now 404s.** The directory's own `/contact` 308-redirects to
+`https://www.ai.gov.au/about/connect-us`, so that is where the route moved.
+
+**`www.ai.gov.au` cannot be reached from this container**, even with the host on the
+environment allowlist: curl gets an empty reply, HTTP/1.1 and a browser user agent make
+no difference, and headless Chromium gets `502 upstream request failed` from the egress
+proxy. A subagent's own fetch tool could not resolve it either. So the form has to be
+opened by hand — do not burn another approval adding hosts for this.
 
 Then, in order: **Clutch** (DR 91) and **Twine** (DR 74) both rank on terms we cannot
 win, so a listing captures a little of that traffic as well as the link.
@@ -1197,7 +1208,7 @@ from a session. Delete a line when it is done rather than letting this rot.
 | `/marketing-automation` whiteboard image | workshop image shipped 6 Dec; `figure` still has no chosen image. Pick one and a session can fetch and commit it | either |
 | Confirm what `LEAD_TO` points at | Vercel › Settings › Environment Variables | Josh |
 | Check whether the disavow took | pull Domain Rating, referring domains and Search Console together, from about 1 January 2027 (uploaded 3 Dec) | either |
-| Nominate for the National AI Centre AI Directory | `aidirectory.industry.gov.au/organisation-nomination` — DR 85 `.gov.au`, needs the ABN, reviewed not automatic | Josh |
+| Nominate for the National AI Centre AI Directory | `www.ai.gov.au/about/connect-us` (the old `/organisation-nomination` 404s) — DR 85 `.gov.au`, needs the ABN, reviewed not automatic. Draft copy written 7 Dec, in the session log | Josh |
 | Sending key rotation | due about 1 March 2027; CI raises it, then update `KEY_ISSUED` in `tools/key-age.js` | either |
 
 **Forge** was enabled on the domain on 1 December. Its CNAME verified; the receiving MX
