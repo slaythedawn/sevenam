@@ -34,7 +34,7 @@
     .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
       padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
       border-radius:4px;white-space:pre-wrap;pointer-events:none}
-    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts: keep both
        in sync until dc-runtime regains a build step. */
     @media print {
       @page { margin: 0.5cm; }
@@ -72,7 +72,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sevenam.com.au/#org","name":"Sevenam","url":"https://sevenam.com.au","description":"Sevenam builds growth systems with AI and technology — Meta advertising installed on businesses' own ad accounts, the creative that feeds it, and marketing automation across the wider business.","founder":{"@type":"Person","name":"Josh Peacock","jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/josh-peacock-b36b6b20/"]},"areaServed":"AU","address":{"@type":"PostalAddress","addressLocality":"Sydney","addressRegion":"NSW","addressCountry":"AU"}},{"@type":"Article","url":"https://sevenam.com.au/what-are-meta-ads","name":"What Are Meta Ads? A Plain-English Explanation (2026) | Sevenam","headline":"What Are Meta Ads? A Plain-English Explanation (2026) | Sevenam","description":"Meta ads explained without jargon: what they are, how the auction and delivery models work, what campaigns, ad sets and ads do, what things cost, and how to tell whether yours are working.","isPartOf":{"@id":"https://sevenam.com.au/#org"},"author":{"@id":"https://sevenam.com.au/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are Meta ads in simple terms?","acceptedAnswer":{"@type":"Answer","text":"Paid ads bought through one system that shows them across Facebook, Instagram, Messenger and Audience Network. You give Meta an objective, a budget and creative; its models decide who sees what."}},{"@type":"Question","name":"Are Meta ads and Facebook ads the same thing?","acceptedAnswer":{"@type":"Answer","text":"Functionally yes. Meta is the company; Facebook and Instagram are placements inside the same ad system and the same auction."}},{"@type":"Question","name":"Do I need a Business Manager?","acceptedAnswer":{"@type":"Answer","text":"Yes, and it should be registered to your business rather than an agency's. It owns the ad account, pixel and pages — everything you're paying to build."}},{"@type":"Question","name":"What's a good ROAS?","acceptedAnswer":{"@type":"Answer","text":"There isn't a universal number, because it depends on margin and repeat purchase. Judge cost per outcome against what a customer is worth to you, and sanity-check against blended revenue."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sevenam.com.au/"},{"@type":"ListItem","position":2,"name":"Learn","item":"https://sevenam.com.au/learn"},{"@type":"ListItem","position":3,"name":"What are Meta ads?","item":"https://sevenam.com.au/what-are-meta-ads"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sevenam.com.au/#org","name":"Sevenam","url":"https://sevenam.com.au","description":"Sevenam builds growth systems with AI and technology: Meta advertising installed on businesses' own ad accounts, the creative that feeds it, and marketing automation across the wider business.","founder":{"@type":"Person","name":"Josh Peacock","jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/josh-peacock-b36b6b20/"]},"areaServed":"AU","address":{"@type":"PostalAddress","addressLocality":"Sydney","addressRegion":"NSW","addressCountry":"AU"}},{"@type":"Article","url":"https://sevenam.com.au/what-are-meta-ads","name":"What Are Meta Ads? A Plain-English Explanation (2026) | Sevenam","headline":"What Are Meta Ads? A Plain-English Explanation (2026) | Sevenam","description":"Meta ads explained without jargon: what they are, how the auction and delivery models work, what campaigns, ad sets and ads do, what things cost, and how to tell whether yours are working.","isPartOf":{"@id":"https://sevenam.com.au/#org"},"author":{"@id":"https://sevenam.com.au/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are Meta ads in simple terms?","acceptedAnswer":{"@type":"Answer","text":"Paid ads bought through one system that shows them across Facebook, Instagram, Messenger and Audience Network. You give Meta an objective, a budget and creative; its models decide who sees what."}},{"@type":"Question","name":"Are Meta ads and Facebook ads the same thing?","acceptedAnswer":{"@type":"Answer","text":"Functionally yes. Meta is the company; Facebook and Instagram are placements inside the same ad system and the same auction."}},{"@type":"Question","name":"Do I need a Business Manager?","acceptedAnswer":{"@type":"Answer","text":"Yes, and it should be registered to your business rather than an agency's. It owns the ad account, pixel and pages: everything you're paying to build."}},{"@type":"Question","name":"What's a good ROAS?","acceptedAnswer":{"@type":"Answer","text":"There isn't a universal number, because it depends on margin and repeat purchase. Judge cost per outcome against what a customer is worth to you, and sanity-check against blended revenue."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sevenam.com.au/"},{"@type":"ListItem","position":2,"name":"Learn","item":"https://sevenam.com.au/learn"},{"@type":"ListItem","position":3,"name":"What are Meta ads?","item":"https://sevenam.com.au/what-are-meta-ads"}]}]}</script>
 <style>
   html, body { margin:0; padding:0; }
   body { font-family:'Inter Tight', -apple-system, system-ui, sans-serif; background:#F7F7F5; color:#0A0A0A; -webkit-font-smoothing:antialiased; }
@@ -125,7 +125,7 @@ header[style*="position: sticky"] [data-nav-bar] {
   padding: 9px 10px 9px 22px !important;
   border-radius: 999px;
   /* Near-solid. At .72 the pill went muddy grey over Paper sections and the nav
-     links lost contrast — a translucent dark fill only works when what is behind
+     links lost contrast: a translucent dark fill only works when what is behind
      it is reliably dark, and half these pages open on Paper. */
   background: rgba(10, 10, 10, 0.92);
   backdrop-filter: blur(20px) saturate(160%);
@@ -141,7 +141,7 @@ header[style*="position: sticky"] [data-nav-bar] {
 main > section:first-of-type { padding-top: 128px !important; }
 
 /* On a phone the nav wraps to more than one line, so a fixed header of unknown
-   height cannot be cleared by a fixed padding — the h1 ended up underneath it on
+   height cannot be cleared by a fixed padding: the h1 ended up underneath it on
    several pages. Below the wrap it goes back to sticky and in flow, which pushes
    content down by exactly its own height whatever that turns out to be. The
    floating capsule is a desktop flourish.
@@ -149,7 +149,7 @@ main > section:first-of-type { padding-top: 128px !important; }
    This breakpoint must match the one in the page stylesheet that sends
    [data-nav-links] to its own full-width row, and the min-width in setupNav().
    All three are 939px, because 940 is the first width where the EIGHT links,
-   the logo and the button fit on one line — measured after the Automation tab
+   the logo and the button fit on one line: measured after the Automation tab
    was added, which pushed it up from 830.
 
    It used to say 640 here and 780 there, and the gap between them was a fixed
@@ -171,12 +171,12 @@ main > section:first-of-type { padding-top: 128px !important; }
     gap: 8px 12px !important;
   }
   /* Not zero. The floating capsule needed 128px taken back; an in-flow bar needs
-     none of it — but taking all of it away left 2px between the nav and the
+     none of it, but taking all of it away left 2px between the nav and the
      eyebrow on every page, which read as the header sitting on the content. */
   main > section:first-of-type { padding-top: 44px !important; }
 
   /* The page stylesheet sends the links to their own full-width row, which put
-     the logo, the button and the links on three separate lines — 156px of
+     the logo, the button and the links on three separate lines: 156px of
      sticky nav, 18% of a phone viewport, held there for the whole scroll. The
      links scroll horizontally anyway, so they do not need the full width: they
      take the remaining space on the button's line instead and the bar comes
@@ -184,11 +184,11 @@ main > section:first-of-type { padding-top: 128px !important; }
   /* Tried and reverted: a blanket "padding: 80px" on every section made the
      homepage LONGER, 18,856px to 19,176px. Most sections are deliberately set to
      padding-top: 0 so a stacked run does not double up, and a blanket rule put
-     80px back on every one of them. Section padding is 6.5% of this page — the
+     80px back on every one of them. Section padding is 6.5% of this page: the
      height is the content, and the only real lever is showing less of it. */
 
   /* The hamburger. Everything here is scoped to [data-nav-ready], which only
-     setupNav() sets — so with JS off none of it applies and the links stay the
+     setupNav() sets, so with JS off none of it applies and the links stay the
      scrolling row below, rather than hiding behind a button that cannot open. */
   [data-nav-toggle] { display: inline-flex !important; color: #F7F7F5 !important; }
   /* space-between across three items pushed the logo into the middle-right once
@@ -246,7 +246,7 @@ main > section:first-of-type { padding-top: 128px !important; }
    it may, and a track that cannot shrink pushes the whole grid past its
    container. Chromium resolved the case-study strip to one column on a phone;
    Safari widened the layout viewport instead and rendered two columns with the
-   second sliced off the screen — cards side by side, the right one wrapping one
+   second sliced off the screen: cards side by side, the right one wrapping one
    word per line.
 
    min-width: 0 on grid children is the fix for that class of bug in every
@@ -254,7 +254,7 @@ main > section:first-of-type { padding-top: 128px !important; }
 main [style*="display: grid"] > * { min-width: 0; }
 
 /* The other half of it. auto-fit can resolve to a single track on a narrow
-   screen, and a "grid-column: span 2" child then demands a second one — which
+   screen, and a "grid-column: span 2" child then demands a second one, which
    the engine invents. index.html already neutralised the span below 720px;
    moving it here extends the same guard to all 71 pages and up to the width
    where a second column is genuinely wanted. */
@@ -276,7 +276,7 @@ main [style*="display: grid"] > * { min-width: 0; }
    column could honestly fit, name one column outright. The substring
    "minmax(min(" hits exactly the ~100 card grids and none of the small stat
    grids, which are written minmax(180px, 1fr) and are meant to sit two-up on
-   a phone — forcing those to one column is what made the page taller last
+   a phone: forcing those to one column is what made the page taller last
    time.
 
    Two thresholds because the floors differ: a 280px-and-up card needs
@@ -291,7 +291,7 @@ main [style*="display: grid"] > * { min-width: 0; }
 /* ============================================================ atmosphere ==
    Ink sections become floating panels rather than full-bleed bands: inset from
    the page edge with a large radius, over a Volt mesh. Glass needs something
-   behind it to refract, and a flat #0A0A0A gives it nothing — this is what makes
+   behind it to refract, and a flat #0A0A0A gives it nothing: this is what makes
    the tiles read as glass rather than as grey rectangles.
 
    The hero keeps its full bleed; only the sections below float. */
@@ -316,7 +316,7 @@ main > section[style*="background: rgb(10, 10, 10)"]:has(+ section[style*="backg
 }
 
 /* The footer is full-bleed Ink and sits outside main, so a floating last section
-   left a 24px notch either side of it — visible on 63 of 68 pages. The last Ink
+   left a 24px notch either side of it: visible on 63 of 68 pages. The last Ink
    section merges into the footer instead: full width, with the shoulder rounded
    where it rises out of a Paper section above. Closing CTA and footer then read
    as one dark base rather than a panel dropped onto a bar. */
@@ -357,7 +357,7 @@ main section[style*="background: rgb(10, 10, 10)"]::after {
    saturating blur, and a wide shadow so the tile sits above the panel. */
 [style*="border: 1px solid rgb(35, 35, 32)"][style*="border-radius"] {
   /* background-IMAGE, never the shorthand. The shorthand replaces the fill, and
-     several cards set their own — the homepage quote is background: rgb(22,22,19)
+     several cards set their own: the homepage quote is background: rgb(22,22,19)
      with #F7F7F5 text, so replacing it turned white text onto a near-white card.
      A sheen layered over whatever colour the element already has works on every
      surface. !important is still needed: the inline "background" shorthand sets
@@ -377,7 +377,7 @@ main section[style*="background: rgb(10, 10, 10)"]::after {
               border-color 0.3s ease;
 }
 /* Movement means clickable. A lift is a promise that something happens on click,
-   and 49 of the 107 cards on this site are not links at all — hovering one and
+   and 49 of the 107 cards on this site are not links at all: hovering one and
    getting a lift is a false affordance.
 
    So the lift belongs to cards that ARE an <a>, where the whole surface is the
@@ -437,7 +437,7 @@ a[style*="background: rgb(255, 255, 255)"]:hover {
 }
 
 /* ============================================================== actions ===
-   Pill geometry on buttons — the other half of what makes 4px corners read as
+   Pill geometry on buttons: the other half of what makes 4px corners read as
    dated. Volt CTAs bloom rather than cast grey. */
 a[style*="background: rgb(216, 255, 0)"],
 a[style*="border: 1px solid rgb(85, 85, 79)"],
@@ -490,7 +490,7 @@ a[style*="border-radius: 100px"]:hover { box-shadow: 0 8px 22px -8px rgba(10, 10
 
 /* ====================================================== legible muted text ==
    #55554F is the "body on paper" token. On Paper it is 7.2:1; on Ink it is
-   2.64:1, which is illegible and fails AA outright — and it had leaked onto
+   2.64:1, which is illegible and fails AA outright, and it had leaked onto
    dark surfaces on all 68 pages, most visibly in the footer and inside the
    dark cards. The page HTML is inline styles with no classes, so the colour
    cannot be corrected per element without knowing which surface each one
@@ -520,7 +520,7 @@ a[style*="border-radius: 100px"]:hover { box-shadow: 0 8px 22px -8px rgba(10, 10
 
 /* Same problem one layer out. A control whose outline is the only thing marking
    it as a control needs 3:1 against its surface (WCAG 1.4.11), and #55554F on
-   Ink is 2.64:1 — so the secondary button on every dark hero had an edge you
+   Ink is 2.64:1, so the secondary button on every dark hero had an edge you
    could not reliably see. On Paper the same value is 7:1 and stays put. Card
    hairlines are deliberately not included: a card with its own fill is not
    identified by its border, and decoration is exempt. */
@@ -538,7 +538,7 @@ button[style*="border: 1px solid rgb(85, 85, 79)"] { border-color: var(--sv-cont
 
 /* The secondary hero button specifically. The custom property above resolves off
    the nearest ancestor that declares a background, and a hero that paints itself
-   with an image declares none — so it kept the Paper value on a dark hero. Light
+   with an image declares none, so it kept the Paper value on a dark hero. Light
    text on that outline is only ever used on Ink, so the pair identifies the
    surface where an ancestor walk cannot. */
 a[style*="border: 1px solid rgb(85, 85, 79)"][style*="color: rgb(247, 247, 245)"],
@@ -547,13 +547,13 @@ a[style*="border: 1px solid rgb(85, 85, 79)"][style*="color: rgb(255, 255, 255)"
 }
 
 /* Nothing sets a placeholder colour, so every field fell back to Chromium's own
-   #757575 — 4.3:1 on Ink and 3.9:1 on the raised surface, both under AA. The
+   #757575: 4.3:1 on Ink and 3.9:1 on the raised surface, both under AA. The
    forms are the whole conversion path; the hint text in them has to be readable. */
 input::placeholder, textarea::placeholder { color: #B5B5AD; opacity: 1; }
 
 /* The fee calculator's percentage/retainer toggle. The active tab is filled
    Volt and unmistakable; the inactive one is transparent with muted text, so
-   its outline is the only thing saying it is a control — and the glass rule
+   its outline is the only thing saying it is a control, and the glass rule
    above was repainting that edge to rgba(255,255,255,0.17), 1.58:1 on Ink.
    Keyed on aria-pressed, which site.js already maintains. */
 button[data-tab][aria-pressed="false"] { border-color: #6B6B63 !important; }
@@ -590,9 +590,9 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
       <span style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; color: rgb(216, 255, 0);">GUIDE · THE BASICS</span>
       <h1 style="margin: 26px 0px 0px; max-width: 22ch; font-size: clamp(40px, 6vw, 84px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.04; color: rgb(255, 255, 255); text-wrap: balance;">What are Meta ads?</h1>
       <p style="margin: 32px 0px 0px; max-width: 60ch; font-size: 21px; font-weight: 500; line-height: 1.5; letter-spacing: -0.01em; color: rgb(247, 247, 245);">Paid placements bought through one system that serves Facebook, Instagram, Messenger and Audience Network.</p>
-      <p style="margin: 24px 0px 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(181, 181, 173);">You choose an outcome and a budget, supply creative, and Meta's models decide which people see which ad. That last part is the whole modern story — you no longer buy audiences, you supply creative and rules and the platform does the matching.</p>
+      <p style="margin: 24px 0px 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(181, 181, 173);">You choose an outcome and a budget, supply creative, and Meta's models decide which people see which ad. That last part is the whole modern story: you no longer buy audiences, you supply creative and rules and the platform does the matching.</p>
       <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 44px;">
-        <a href="/apply" class="scp0" style="background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 16px; font-weight: 600; padding: 16px 26px; border-radius: 4px;">Get started</a><p style="flex: 1 0 100%; margin: 6px 0px 0px; max-width: 58ch; font-size: 15px; line-height: 1.65; color: rgb(85, 85, 79);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit — offered at our discretion and in limited numbers.</p>
+        <a href="/apply" class="scp0" style="background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 16px; font-weight: 600; padding: 16px 26px; border-radius: 4px;">Get started</a><p style="flex: 1 0 100%; margin: 6px 0px 0px; max-width: 58ch; font-size: 15px; line-height: 1.65; color: rgb(85, 85, 79);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit: offered at our discretion and in limited numbers.</p>
         <a href="/system" class="scp1" style="border: 1px solid rgb(85, 85, 79); color: rgb(247, 247, 245); font-size: 16px; font-weight: 600; padding: 15px 26px; border-radius: 4px;">See how it works</a>
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 32px; font-size: 14px; font-weight: 500; color: rgb(181, 181, 173);"><span>No retainer</span><span>·</span><span>No lock-in</span><span>·</span><span>Priced to the work</span></div>
@@ -603,14 +603,14 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
     <div style="max-width: 1240px; margin: 0px auto;">
       <h2 style="margin: 0px; max-width: 24ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">The parts, in the order you'll meet them.</h2>
       <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">An account holds everything. Inside it, a campaign sets the objective and the budget; an ad set governs delivery and any targeting constraints; an ad is the creative itself. Three levels, and most confusion comes from arguing about the wrong one.</p>
-      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Above that sits your Business Manager — the container that owns the ad account, pages and pixel. It should always be yours, not an agency's, because it's where every asset you're paying to build actually lives.</p>
+      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Above that sits your Business Manager: the container that owns the ad account, pages and pixel. It should always be yours, not an agency's, because it's where every asset you're paying to build actually lives.</p>
       <div style="margin-top: 36px; display: flex; flex-direction: column; max-width: 840px;">
-        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Objective</strong> — the outcome you want optimised: purchases, leads, calls. Pick the real outcome, not clicks.</div>
-        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Campaign</strong> — objective and budget.</div>
-        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Ad set</strong> — delivery, placements, any audience constraints.</div>
-        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Ad</strong> — the video, image or carousel a person actually sees.</div>
-        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Pixel and Conversions API</strong> — how results are reported back to Meta so it can optimise.</div>
-        <div style="border-top: 1px solid rgb(227, 227, 221); border-bottom: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Business Manager</strong> — the container that owns all of it. Keep it in your name.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Objective</strong>: the outcome you want optimised: purchases, leads, calls. Pick the real outcome, not clicks.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Campaign</strong>: objective and budget.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Ad set</strong>: delivery, placements, any audience constraints.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Ad</strong>: the video, image or carousel a person actually sees.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Pixel and Conversions API</strong>: how results are reported back to Meta so it can optimise.</div>
+        <div style="border-top: 1px solid rgb(227, 227, 221); border-bottom: 1px solid rgb(227, 227, 221); padding: 20px 0px; font-size: 17px; line-height: 1.6;"><strong>Business Manager</strong>: the container that owns all of it. Keep it in your name.</div>
       </div>
     </div>
   </section>
@@ -628,7 +628,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
   <section style="border-bottom: 1px solid rgb(227, 227, 221); padding: 112px 32px;">
     <div style="max-width: 1240px; margin: 0px auto;">
       <h2 style="margin: 0px; max-width: 24ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">What they cost, and what to measure.</h2>
-      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Cost per thousand impressions is set by competition, not a rate card, and Australian CPMs run above the US. Manage cost per outcome instead — per purchase, per qualified lead, per booked job — because expensive clicks with cheap purchases is a good result.</p>
+      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Cost per thousand impressions is set by competition, not a rate card, and Australian CPMs run above the US. Manage cost per outcome instead, per purchase, per qualified lead, per booked job, because expensive clicks with cheap purchases is a good result.</p>
       <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Be careful with <a href="/what-is-roas" style="border-bottom: 1px solid currentColor;">ROAS</a>: it's the platform reporting on itself, inside its own attribution window. Change the window and the number changes with no change to reality. Blended revenue over total spend (MER) is harder to fool.</p>
       <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">A fuller breakdown of Australian costs, fees and GST is in the cost guide.</p>
 
@@ -647,7 +647,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
   <section style="border-bottom: 1px solid rgb(227, 227, 221); padding: 112px 32px;">
     <div style="max-width: 1240px; margin: 0px auto;">
       <h2 style="margin: 0px; max-width: 26ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">Where Meta ads actually appear.</h2>
-      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">One buy, many surfaces. You rarely pick these by hand any more — Meta distributes across whichever placement is cheapest for the outcome you asked for, which is why one creative needs to survive several shapes.</p>
+      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">One buy, many surfaces. You rarely pick these by hand any more: Meta distributes across whichever placement is cheapest for the outcome you asked for, which is why one creative needs to survive several shapes.</p>
       <div style="margin-top: 40px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(330px, 100%), 1fr)); gap: 1px; background: rgb(227, 227, 221); border: 1px solid rgb(227, 227, 221); border-radius: 6px; overflow: hidden;">
         <div style="background: rgb(255, 255, 255); padding: 30px 26px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em; min-height: 44px;">Facebook feed</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">Still the volume engine for most Australian accounts, and the most forgiving of longer copy.</span></div>
         <div style="background: rgb(255, 255, 255); padding: 30px 26px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em; min-height: 44px;">Instagram feed and Explore</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">Where brand-led statics and product photography tend to do their best work.</span></div>
@@ -685,14 +685,14 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
           <span style="font-size: 16px; line-height: 1.65; color: rgb(181, 181, 173);">Legitimate for large brands with a reach mandate. If you're under $100k a month in spend, it's usually a way to look busy.</span>
         </div>
       </div>
-      <p style="margin: 32px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(181, 181, 173);">Automation sits on top of all of this — <a href="/meta-advantage-plus" class="scp2" style="color: rgb(216, 255, 0); border-bottom: 1px solid rgb(85, 85, 79);">what Advantage+ actually does</a> and where it takes control away from you.</p>
+      <p style="margin: 32px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(181, 181, 173);">Automation sits on top of all of this: <a href="/meta-advantage-plus" class="scp2" style="color: rgb(216, 255, 0); border-bottom: 1px solid rgb(85, 85, 79);">what Advantage+ actually does</a> and where it takes control away from you.</p>
     </div>
   </section>
 
   <section style="border-bottom: 1px solid rgb(227, 227, 221); padding: 112px 32px;">
     <div style="max-width: 1240px; margin: 0px auto;">
       <h2 style="margin: 0px; max-width: 26ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">Why creative is now the whole game.</h2>
-      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">When targeting was manual, the lever was audiences. It isn't any more. The models find the buyer if you give them enough distinct ads to test — so the constraint moved from who you target to how much new work you can put in front of them, and how fast you act on the results.</p>
+      <p style="margin: 28px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">When targeting was manual, the lever was audiences. It isn't any more. The models find the buyer if you give them enough distinct ads to test, so the constraint moved from who you target to how much new work you can put in front of them, and how fast you act on the results.</p>
       <div style="margin-top: 40px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 20px;">
         <div style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 10px;">
           <span style="font-size: 34px; font-weight: 600; letter-spacing: -0.035em; font-variant-numeric: tabular-nums;">3–5</span>
@@ -725,7 +725,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
         </div>
         <div style="border-top: 1px solid rgb(227, 227, 221); padding: 26px 0px;">
           <h3 style="margin: 0px 0px 12px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">Do I need a Business Manager?</h3>
-          <p style="margin: 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Yes, and it should be registered to your business rather than an agency's. It owns the ad account, pixel and pages — everything you're paying to build.</p>
+          <p style="margin: 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Yes, and it should be registered to your business rather than an agency's. It owns the ad account, pixel and pages: everything you're paying to build.</p>
         </div>
         <div style="border-top: 1px solid rgb(227, 227, 221); border-bottom: 1px solid rgb(227, 227, 221); padding: 26px 0px;">
           <h3 style="margin: 0px 0px 12px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">What's a good ROAS?</h3>
@@ -796,8 +796,8 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
     <div style="max-width: 1240px; margin: 0px auto; display: flex; flex-direction: column; align-items: flex-start; gap: 30px;">
       <span style="background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 13px; font-weight: 600; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; padding: 5px 9px; border-radius: 3px;">07:00</span>
       <h2 style="margin: 0px; max-width: 18ch; font-size: clamp(38px, 5.4vw, 74px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.05;">Want yours read by someone who does this daily?</h2>
-      <p style="margin: 0px; max-width: 56ch; font-size: 19px; line-height: 1.65; color: rgb(181, 181, 173);">Fifteen minutes with Josh, no pitch. You'll leave knowing the two or three things costing you the most right now — and what it would take to fix them.</p>
-      <a href="/apply" class="scp0" style="background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 17px; font-weight: 600; padding: 18px 30px; border-radius: 4px;">Get started</a><p style="flex: 1 0 100%; margin: 6px 0px 0px; max-width: 58ch; font-size: 15px; line-height: 1.65; color: rgb(85, 85, 79);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit — offered at our discretion and in limited numbers.</p>
+      <p style="margin: 0px; max-width: 56ch; font-size: 19px; line-height: 1.65; color: rgb(181, 181, 173);">Fifteen minutes with Josh, no pitch. You'll leave knowing the two or three things costing you the most right now, and what it would take to fix them.</p>
+      <a href="/apply" class="scp0" style="background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 17px; font-weight: 600; padding: 18px 30px; border-radius: 4px;">Get started</a><p style="flex: 1 0 100%; margin: 6px 0px 0px; max-width: 58ch; font-size: 15px; line-height: 1.65; color: rgb(85, 85, 79);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit: offered at our discretion and in limited numbers.</p>
         <a href="/apply" class="scp6" style="color: rgb(216, 255, 0); font-size: 16px; font-weight: 600; border-bottom: 1px solid rgb(85, 85, 79);">Four fields, twenty seconds →</a>
     </div>
   </section></main><div class="sc-host"><footer style="background: rgb(10, 10, 10); color: rgb(181, 181, 173); padding: 64px 32px 40px;">
@@ -864,7 +864,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
       <span>Growth systems built with AI and technology. Ours runs at seven.</span>
     </div>
   </div></footer></div></div>
-<script src="/site.js?v=2223e5ad" defer></script>
+<script src="/site.js?v=32d58b93" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

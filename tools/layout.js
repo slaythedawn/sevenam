@@ -21,7 +21,7 @@ function siteJsSrc() {
   return `/${SITE_JS}?v=${hash}`;
 }
 
-/* Matches the tag with or without a version stamp — do not add the closing
+/* Matches the tag with or without a version stamp: do not add the closing
    quote back, or lifting the shell silently breaks every generated page. */
 const SITE_JS_TAG = '<script src="/site.js';
 
@@ -64,9 +64,9 @@ const SHELL = shell();
    and "at our discretion, in limited numbers" keep it an invitation to be
    assessed rather than an offer to supply. It is the same discretion the audit
    table on /marketing-automation is written to preserve. Do not soften it to
-   "get your free audit" — that is a promise, and Josh has to be free to say no
+   "get your free audit": that is a promise, and Josh has to be free to say no
    to an account he does not want. */
-const AUDIT_LINE = 'Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit — offered at our discretion and in limited numbers.';
+const AUDIT_LINE = 'Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit: offered at our discretion and in limited numbers.';
 
 function hero(p) {
   const trust = (p.trust || ['No retainer', 'No lock-in', 'Priced to the work'])
@@ -127,15 +127,15 @@ function prose(s) {
    done by theme.js rewriting grid-template-columns, and an item pinned with
    grid-row: 1 / -1 would then sit on top of the heading rather than under it.
 
-   Auto-flow also keeps the direct children of [data-fold] in reading order —
-   h2, p, p, list — which is what setupFolds() in site.js counts on when it
+   Auto-flow also keeps the direct children of [data-fold] in reading order:
+   h2, p, p, list, which is what setupFolds() in site.js counts on when it
    keeps the first two and folds the rest on a phone. Wrapping the prose in a
    column div would leave that element with two children, slice(2) would come
    back empty, and every fold on the page would silently stop working.
 
    380px is the track minimum because 1240px of container fits three tracks of
    anything under 371px, and a two-child grid with three tracks leaves a dead
-   column — the same bug the overview grid had at 260px. */
+   column: the same bug the overview grid had at 260px. */
 function columns(s) {
   const dark = s.tone === 'ink';
   const rule = dark ? HAIRLINE_DARK : HAIRLINE_LIGHT;
@@ -187,36 +187,36 @@ function columns(s) {
    with, which is what marketing automation even is.
 
    These two blocks fix the density rather than the word count. The copy is
-   load-bearing for search, so none of it is deleted — the explainer puts a
+   load-bearing for search, so none of it is deleted: the explainer puts a
    concrete before/after in front of it, and the accordion folds the detail
    behind headings a person can scan in ten seconds.
 
    The accordion reuses the FAQ hooks on purpose. setupFaq() in site.js already
    scopes open/close by parentElement so several accordions can share the hooks
-   without fighting, which means this needs no new JavaScript at all — and with
+   without fighting, which means this needs no new JavaScript at all, and with
    JS off every answer is simply visible, the same graceful failure the FAQ has. */
 /* An image the page renders only once the file is actually in the repo.
 
    The whiteboard render for /marketing-automation was generated but the CDN it
    lives on is blocked from the build container, so the file cannot be fetched
-   here — Josh has to drop it into img/ himself. Rather than ship a reference to
+   here: Josh has to drop it into img/ himself. Rather than ship a reference to
    a file that is not there (check.js fails a missing asset, and a broken image
    renders as a grey box, which is worse than none) this checks the filesystem at
    build time and renders nothing until the file exists. Add the file, rebuild,
    and the figure appears with no code change.
 
-   img/* is served immutable for a year, so a replacement needs a new filename —
+   img/* is served immutable for a year, so a replacement needs a new filename:
    the same reason the two homepage images carry a content hash. */
 /* The engagement drawn as a process rather than listed as one.
 
-   The deliverables were seven numbered cards in a flat grid — accurate, and
+   The deliverables were seven numbered cards in a flat grid: accurate, and
    read as a dump. A bespoke service that never shows its shape is asking for
    trust it has not earned yet, so this puts the same content on a timeline:
    four phases, each with its duration, each carrying the things that actually
    change hands in it.
 
-   Built in the homepage's hub language deliberately — a dark panel on paper,
-   volt eyebrows, hairline nodes — because that diagram is the one part of the
+   Built in the homepage's hub language deliberately, a dark panel on paper,
+   volt eyebrows, hairline nodes, because that diagram is the one part of the
    site people say they understood immediately, and a second visual vocabulary
    on the same site would be a worse answer than reusing the one that works.
 
@@ -226,7 +226,7 @@ function columns(s) {
    drawing, nothing to break when the text length changes. */
 /* The audit offer as a designed block rather than a six-row table.
 
-   Everything here was already on the page — it was a `wrap: true` dataTable,
+   Everything here was already on the page: it was a `wrap: true` dataTable,
    which is the right tool for a comparison of figures and the wrong one for an
    offer somebody has to decide about. Same sentences, arranged so the two
    things a reader actually wants are the two things they see: what it covers,
@@ -403,7 +403,7 @@ function dataTable(t) {
   /* One inline link, not a button. The audit block describes something free and
      gave no way to ask for it, which is the same dead end /pricing's cards had
      before they got their own pills. A text link removes it without adding a
-     mid-page CTA block — the rule that block was deleted from 34 pages for. */
+     mid-page CTA block: the rule that block was deleted from 34 pages for. */
   const cta = t.cta
     ? `<p style="margin: 18px 0px 0px;"><a href="${esc(t.cta.href)}" style="font-size: 16px; font-weight: 600; color: ${INK}; border-bottom: 2px solid ${VOLT};">${esc(t.cta.label)}</a></p>`
     : '';
@@ -435,7 +435,7 @@ function dataTable(t) {
 
    This is the one builder that emits an anchor from content, so `href` is
    whitelisted to http(s) and the label is still escaped. Everything is
-   rel="noopener nofollow" except sources marked `credit: true` — an audit we
+   rel="noopener nofollow" except sources marked `credit: true`: an audit we
    quote by name is worth a real link, a competitor is not. */
 function sources(sr) {
   if (!sr) return '';
@@ -445,7 +445,7 @@ function sources(sr) {
     const link = safe
       ? `<a href="${esc(safe)}" target="_blank" rel="${rel}" class="scp4" style="color: ${PAPER_TEXT}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">${esc(it.name)}</a>`
       : esc(it.name);
-    return `<div style="border-top: 1px solid ${HAIRLINE_LIGHT}; padding: 14px 0px; font-size: 14px; line-height: 1.6; color: ${PAPER_TEXT};">${link} \u2014 ${esc(it.note)}</div>`;
+    return `<div style="border-top: 1px solid ${HAIRLINE_LIGHT}; padding: 14px 0px; font-size: 14px; line-height: 1.6; color: ${PAPER_TEXT};">${link}: ${esc(it.note)}</div>`;
   }).join('\n        ');
   return `<section style="padding: 72px 32px; background: ${PAPER};">
     <div style="max-width: 1240px; margin: 0px auto;">
@@ -509,7 +509,7 @@ const ORG = {
   "@id": ORIGIN + "/#org",
   "name": "Sevenam",
   "url": ORIGIN,
-  "description": "Sevenam builds growth systems with AI and technology — Meta advertising installed on businesses' own ad accounts, the creative that feeds it, and marketing automation across the wider business.",
+  "description": "Sevenam builds growth systems with AI and technology: Meta advertising installed on businesses' own ad accounts, the creative that feeds it, and marketing automation across the wider business.",
   /* Named so Google can tie the company to the person behind it. There is no
      Sevenam company page on LinkedIn yet; when there is, its URL belongs on the
      Organization as sameAs, alongside this. */
@@ -655,7 +655,7 @@ function steps(st) {
 }
 
 /* A how-to page that never shows the thing, and never links to it, is a dead
-   end — /meta-ad-library explained what the Ad Library is worth and then left
+   end: /meta-ad-library explained what the Ad Library is worth and then left
    the reader to go and find it. This renders the actual steps beside a labelled
    diagram of the three controls that matter, and every step carries a real
    prefilled link, so the page ends with the reader inside the tool rather than
@@ -730,7 +730,7 @@ function walkthrough(w) {
    The figures below are the JS defaults, computed here at build time, so the
    page is correct before site.js runs and stays correct if it never does. Change
    a default in setupRoas() and you must change it here too. */
-/* Three pages now carry a calculator and the markup is the same every time —
+/* Three pages now carry a calculator and the markup is the same every time:
    sliders on the left, derived figures on the right. Only the arithmetic
    differs, so that is the only thing each page supplies. COMPUTE is keyed by
    `id` and is mirrored by a function of the same name in site.js: the server
@@ -764,7 +764,7 @@ const COMPUTE = {
 
   /* Cost per result, from the two rates that sit between an impression and a
      sale. The page's argument is that CPM benchmarks are close to useless; this
-     is that argument you can move — a fifth of a point of CTR beats a two-dollar
+     is that argument you can move: a fifth of a point of CTR beats a two-dollar
      CPM saving, every time. */
   cpr(d) {
     const cpm = d.cpm / 10;            // slider carries tenths of a dollar
@@ -794,7 +794,7 @@ const COMPUTE = {
   },
 
   /* The retainer, split. The page's whole ask is "get it broken into paid,
-     creative and organic" — this is what the answer looks like once you have it,
+     creative and organic": this is what the answer looks like once you have it,
      and the effective rate is the number that usually ends the conversation. */
   retainer(d) {
     const paidShare = d.paid / 100;
@@ -810,7 +810,7 @@ const COMPUTE = {
       effective: effective.toFixed(1) + '%',
       effectiveNote: `${MONEY(paidMonthly)} a month to manage ${MONEY(d.spend)} of media is the same as a ${effective.toFixed(1)}% fee, whatever the invoice calls it.`,
       paid: MONEY(paidMonthly * 12),
-      paidNote: 'A year on the paid line — the only part with a clean revenue trace.',
+      paidNote: 'A year on the paid line: the only part with a clean revenue trace.',
       rest: MONEY(restMonthly * 12),
       restNote: 'A year on content, scheduling and community. Judge this on brand goals, not on sales it did not make.',
     };
@@ -860,7 +860,7 @@ function roasCalc(rc) {
 
 /* A page selling a system that nobody can see needs a picture of it. The
    automation pillar was 1,100 words of prose and no diagram, which is a hard
-   thing to convert on — the whole proposition is "these parts connect", and a
+   thing to convert on: the whole proposition is "these parts connect", and a
    paragraph is the worst medium for that claim.
 
    Drawn from our own tokens rather than assembled from vendor logos. Two
@@ -893,7 +893,7 @@ function systemMap(m) {
   };
 
   /* The gate sits inside the same grid at 1 / -1 rather than after it, so it
-     reads as one bar under all three tracks — which is the actual claim — and
+     reads as one bar under all three tracks, which is the actual claim, and
      survives the track count changing under auto-fit. */
   return `<section style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: 104px 32px; border-bottom: 1px solid ${HAIRLINE_DARK};">
     <div style="max-width: 1240px; margin: 0px auto;">
@@ -948,12 +948,12 @@ function callForm(c) {
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${VOLT};">${esc(c.label)}</span>
       <h2 style="margin: 20px 0px 0px; max-width: 20ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1;">${esc(c.h2)}</h2>
       <p style="margin: 22px 0px 0px; max-width: 58ch; font-size: 17px; line-height: 1.65; color: ${INK_TEXT};">${esc(c.p)}</p>
-      <div id="pricing-call-root" data-call-form style="margin-top: 40px; max-width: 560px;"><noscript><p style="margin: 0px; max-width: 52ch; font-size: 17px; line-height: 1.7; color: ${INK_TEXT};">This form needs JavaScript. <a href="/apply" style="color: ${VOLT}; border-bottom: 1px solid rgb(85, 85, 79);">Use the application instead</a> — it takes a couple of minutes and reaches the same inbox.</p></noscript></div>
+      <div id="pricing-call-root" data-call-form style="margin-top: 40px; max-width: 560px;"><noscript><p style="margin: 0px; max-width: 52ch; font-size: 17px; line-height: 1.7; color: ${INK_TEXT};">This form needs JavaScript. <a href="/apply" style="color: ${VOLT}; border-bottom: 1px solid rgb(85, 85, 79);">Use the application instead</a>: it takes a couple of minutes and reaches the same inbox.</p></noscript></div>
     </div>
   </section>`;
 }
 
-/* Twenty pages named a thing and offered no route to it — Advantage+ with no
+/* Twenty pages named a thing and offered no route to it: Advantage+ with no
    link to /meta-advantage-plus, ROAS with no link to /what-is-roas, NDIS, the
    Ad Library. Each one was a small dead end for a reader who wanted the next
    thing, and a wasted internal link for a site with no authority to spare.
@@ -963,7 +963,7 @@ function callForm(c) {
    markup as text.
 
    The scanner never rewrites a tag. It walks the string, copies every tag
-   through untouched, and only ever substitutes inside the text between tags —
+   through untouched, and only ever substitutes inside the text between tags:
    so it cannot land a closing </div> in the wrong place, which is the failure
    a regex tag-walk has produced twice on this repo. Anchors, headings and
    script/style bodies are skipped by depth counters: a link inside a link is
@@ -1036,7 +1036,7 @@ function page(p) {
   /* How many sections render above phases() rather than below it. Only the
      automation pillar sets it: systemMap and phases are both ink, and stacked
      they read as one long dark run with a notch cut in it. Defaults to 0, so
-     slice(0, 0) is empty and slice(0) is everything — the order every other
+     slice(0, 0) is empty and slice(0) is everything: the order every other
      page already had. */
   const cut = p.sectionsSplit || 0;
   const main = [
@@ -1044,19 +1044,19 @@ function page(p) {
     /* The explainer answers "what is this" and the diagram shows the shape of
        it, so both belong above the prose rather than after it. systemMap used
        to render below the tables, which put the one picture on the page after
-       two long sections and an audit table — buried, and the reason the page
+       two long sections and an audit table: buried, and the reason the page
        read as a wall of copy. Only /marketing-automation sets either key, so
        nothing else moves. */
     explainer(p.explainer),
     /* The offer is the reason the page exists, and it was rendering below two
-       prose sections and a diagram — about four screens down on a phone. A page
+       prose sections and a diagram, about four screens down on a phone. A page
        that has to sell a bespoke service puts the qualifying step near the top
        or it does not get one. Only /marketing-automation sets qualifier. */
     qualifier(p.qualifier),
     gallery(p.gallery),
     systemMap(p.systemMap),
     figure(p.figure),
-    /* "What you actually get" belongs above the prose, not after it — a bespoke
+    /* "What you actually get" belongs above the prose, not after it: a bespoke
        service that never lists its deliverables reads as vague. Only the
        automation pillar sets phases and workshopFigure. */
     ...secs.slice(0, cut).map(renderSection),
@@ -1096,7 +1096,7 @@ function page(p) {
 <meta property="og:image" content="${ORIGIN}/og/${esc(p.path.replace(/^\//, '') || 'index')}.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${esc(p.h1)} — Sevenam">
+<meta property="og:image:alt" content="${esc(p.h1)}: Sevenam">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">

@@ -4,7 +4,7 @@
      node tools/key-age.js
 
    Nothing expires a Resend API key, so a key stays valid until someone
-   decides otherwise — which in practice means never, and a key that has been
+   decides otherwise, which in practice means never, and a key that has been
    pasted around for a year is a key nobody can account for.
 
    This is a date held in the repository, not a lookup: the probe that runs
@@ -17,7 +17,7 @@
    the new value into Vercel.
 
    Exits 1 once the key is older than MAX_AGE_DAYS, which is what makes CI
-   raise it. A warning inside a passing run would never be seen — GitHub only
+   raise it. A warning inside a passing run would never be seen: GitHub only
    mails on failure. */
 
 /* Issued from the Resend dashboard on this date and pasted straight into

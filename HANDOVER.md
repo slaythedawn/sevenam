@@ -16,7 +16,7 @@ session reads automatically. This file is the human-facing version.
 ## How it deploys
 
 Any commit to `main` is live in about a minute. **There is no staging environment
-and no build step** — the HTML in the repository is exactly what visitors get.
+and no build step**: the HTML in the repository is exactly what visitors get.
 
 > **The Vercel project's Framework Preset is set to Next.js.** This site has no
 > `package.json`, so any deploy honouring that preset runs `next build`, finds no
@@ -44,7 +44,7 @@ The hand-authored sixteen: home, `apply`, `pricing`, `system`, `install`, `check
 
 `tools/layout.js` lifts the nav, footer and stylesheet out of
 `facebook-ads-sydney.html` at build time, so generated pages cannot drift from the
-design — but breaking that one file breaks all 35.
+design, but breaking that one file breaks all 35.
 
 ## Making a change
 
@@ -54,7 +54,7 @@ design — but breaking that one file breaks all 35.
 3. **Run the checks:** `node tools/check.js`. No dependencies, about a second. Fails on
    broken links, missing images, a sitemap that disagrees with reality, unparseable or
    unmatched schema, duplicate titles, and a `framework` that is no longer `null`.
-4. **Look at what a headless check cannot see** — only if you changed `site.js`: the hero
+4. **Look at what a headless check cannot see**: only if you changed `site.js`: the hero
    clock running 06:57 → 07:00 and completing the approve sequence, the FAQ opening and
    closing, the calculator recalculating and switching modes, and the quiz reaching all
    six verdicts while refusing an empty form.
@@ -76,7 +76,7 @@ design — but breaking that one file breaks all 35.
 | Guides | 13 |
 
 City and industry pages deliberately argue different points rather than swapping a
-place name — near-duplicate location pages are a ranking liability.
+place name: near-duplicate location pages are a ranking liability.
 
 ## Interactive parts
 
@@ -97,7 +97,7 @@ The 07:00 header band *is* real local time, showing for five minutes after 7am;
 append `?seven` to any URL to force it.
 
 The quiz asks five qualifying questions plus contact details and returns one of six
-verdicts. Two of them, `tooSmall` and `playbook`, decline the sale on purpose — the
+verdicts. Two of them, `tooSmall` and `playbook`, decline the sale on purpose: the
 page's promise of a straight answer depends on them staying reachable.
 
 > **The verdict routing is order-sensitive.** Two verdicts once shared a key and sent
@@ -124,7 +124,7 @@ None of these throw an error.
 From the brief, and load-bearing rather than stylistic.
 
 - Copy on the money pages is written against search terms. **Do not rewrite it for tone.**
-- Never state a precise time for the overnight run — "Before you're up", never "02:00".
+- Never state a precise time for the overnight run: "Before you're up", never "02:00".
 - No pricing on the homepage, and none in any CTA button label.
 - Two figures are published: the Install at **$19,500** and creative at **$750 a concept**.
   Everything else is quoted in writing after the account is read. Market rates on the cost
@@ -145,8 +145,8 @@ Volt hover `#CCFF00` · Paper `#F7F7F5` · Hairline light `#E3E3DD` · Body on i
 `#C9C9C2` · Muted on ink `#B5B5AD` · Body on paper `#55554F`.
 
 One typeface throughout: Inter Tight, 400–700. **Every container caps at 1240px**, on the
-homepage and inner pages alike — they used to differ by 20px, which made the content jump
-sideways on every nav click. `#9A9A92` is legal on ink only — it fails AA on white, so use
+homepage and inner pages alike: they used to differ by 20px, which made the content jump
+sideways on every nav click. `#9A9A92` is legal on ink only: it fails AA on white, so use
 `#55554F` for labels on light and nothing lighter than `#6B6B63` for fine print. All
 animation must be disabled under `prefers-reduced-motion: reduce`.
 
@@ -157,7 +157,7 @@ var LEAD_ENDPOINT = "/api/lead";   // the only lead setting in site.js
 ```
 
 Applications POST there. `api/lead.js` emails them via Resend to whichever address
-`LEAD_TO` names in the Vercel project. No recipient is hard-coded in either file —
+`LEAD_TO` names in the Vercel project. No recipient is hard-coded in either file:
 this repository is public. A failed POST shows "Try again" rather than opening a mail
 client.
 
@@ -165,9 +165,9 @@ The site publishes no email address anywhere: `sevenam.com.au` has no MX record,
 any address on the domain bounces. Contact routes through `/apply` only.
 
 `LEAD_ENDPOINT` is more reliable, because the `mailto:` depends on the visitor having a
-mail client configured. When set, answers POST server-side as form-encoded —
+mail client configured. When set, answers POST server-side as form-encoded:
 deliberately, to keep it a simple CORS request that skips the preflight most webhook
-hosts reject — and fall back to the `mailto:` if the request fails.
+hosts reject, and fall back to the `mailto:` if the request fails.
 
 ## Outstanding
 
@@ -185,8 +185,8 @@ hosts reject — and fall back to the `mailto:` if the request fails.
 
 **Blocked**
 
-Claude cannot push to this repository. Cloud sessions send no git credentials at all —
-verified against a second repository, so it is not specific to this one — which is why
+Claude cannot push to this repository. Cloud sessions send no git credentials at all:
+verified against a second repository, so it is not specific to this one, which is why
 changes have been delivered as files for manual upload. Per Anthropic's documentation,
 cloud session access comes from the GitHub authorization on the Claude account, not from
 GitHub App repository selection; reconnecting GitHub when starting a session at
@@ -196,7 +196,7 @@ claude.ai/code is the documented fix.
 
 The site began as a Claude Design handoff bundle: 16 HTML prototypes running on a
 bespoke React-based runtime never meant to ship. Each page was rendered headlessly with
-timers frozen, captured as static HTML, and the runtime stripped — then its behaviour was
+timers frozen, captured as static HTML, and the runtime stripped, then its behaviour was
 reimplemented in dependency-free JavaScript.
 
 Four defects in the source material were fixed rather than shipped:

@@ -6,21 +6,21 @@
    this fails the build on anything off it.
 
    The lists below must match the tables in DESIGN.md. Adding a value here
-   without adding it there is how the drift starts again — change both, in the
+   without adding it there is how the drift starts again: change both, in the
    same commit. */
 
-/* 15 steps. 18, 22, 24, 27 and 32 were collapsed onto their neighbours — each
+/* 15 steps. 18, 22, 24, 27 and 32 were collapsed onto their neighbours: each
    had under 40 uses against thousands, and a 1-2px step is drift, not a
    decision. */
 const SIZES = [11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 23, 26, 30, 34, 40];
 
 const CLAMPS = [
-  'clamp(40px, 6vw, 84px)',     // display-xl — hero h1
-  'clamp(38px, 5.4vw, 74px)',   // display    — closing h2
+  'clamp(40px, 6vw, 84px)',     // display-xl: hero h1
+  'clamp(38px, 5.4vw, 74px)',   // display   : closing h2
   'clamp(34px, 4.6vw, 64px)',   // section-xl
   'clamp(32px, 4vw, 56px)',     // section-lg
-  'clamp(30px, 3.6vw, 50px)',   // section    — the default h2
-  'clamp(26px, 3vw, 40px)',     // section-sm — table h2
+  'clamp(30px, 3.6vw, 50px)',   // section   , the default h2
+  'clamp(26px, 3vw, 40px)',     // section-sm, table h2
   'clamp(24px, 2.6vw, 34px)',   // section-xs
   'clamp(18px, 2vw, 24px)',     // lead
 ];
@@ -50,28 +50,28 @@ function checkDesign(file, html, fullHtml) {
 }
 
 function checkDesignInner(file, html, fail) {
-  /* The injected theme block IS the system — it defines the elevation and glass
+  /* The injected theme block IS the system: it defines the elevation and glass
      layer that DESIGN.md documents, so checking it against the scale would have
      it fail its own rules. Everything outside it is still policed. */
   html = html.replace(/<style id="sv-theme">[\s\S]*?<\/style>/, '');
   for (const [, px] of html.matchAll(/font-size: (\d+)px/g)) {
     if (!SIZES.includes(Number(px))) {
-      fail(file, `off-scale font-size ${px}px — see DESIGN.md`);
+      fail(file, `off-scale font-size ${px}px: see DESIGN.md`);
     }
   }
   for (const [, c] of html.matchAll(/font-size: (clamp\([^)]*\))/g)) {
-    if (!CLAMPS.includes(c)) fail(file, `off-scale ${c} — off the display ramp set in DESIGN.md`);
+    if (!CLAMPS.includes(c)) fail(file, `off-scale ${c}: off the display ramp set in DESIGN.md`);
   }
   for (const [, t] of html.matchAll(/letter-spacing: (-?[\d.]+em)/g)) {
-    if (!TRACKING.includes(t)) fail(file, `off-scale letter-spacing ${t} — see DESIGN.md`);
+    if (!TRACKING.includes(t)) fail(file, `off-scale letter-spacing ${t}: see DESIGN.md`);
   }
   for (const [, px] of html.matchAll(/border-radius: (\d+)px/g)) {
-    if (!RADII.includes(Number(px))) fail(file, `off-scale border-radius ${px}px — see DESIGN.md`);
+    if (!RADII.includes(Number(px))) fail(file, `off-scale border-radius ${px}px: see DESIGN.md`);
   }
   /* No elevation. Blur is what makes a shadow read as height, and one lifted
      surface makes every flat one beside it look unfinished.
 
-     A zero-blur spread is a ring, not a shadow — it is how the Volt halo on the
+     A zero-blur spread is a ring, not a shadow: it is how the Volt halo on the
      7px status dot is drawn, and there is no other way to paint an outline that
      does not affect layout. Allowed; blurred shadows are not. */
   for (const [, shadow] of html.matchAll(/box-shadow: ([^;"]*)/g)) {
@@ -79,11 +79,11 @@ function checkDesignInner(file, html, fail) {
     const lengths = shadow.match(/-?[\d.]+px/g) || [];
     const blur = lengths.length >= 3 ? parseFloat(lengths[2]) : 0;
     if (blur > 0) {
-      fail(file, `box-shadow with ${blur}px blur — the system has no elevation (DESIGN.md)`);
+      fail(file, `box-shadow with ${blur}px blur: the system has no elevation (DESIGN.md)`);
     }
   }
   for (const [, c] of html.matchAll(/(?:^|[^-])color: (rgb\([^)]*\))/g)) {
-    if (!COLOURS.has(c)) fail(file, `off-palette colour ${c} — not in the DESIGN.md palette`);
+    if (!COLOURS.has(c)) fail(file, `off-palette colour ${c}, not in the DESIGN.md palette`);
   }
 }
 

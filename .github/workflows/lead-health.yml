@@ -10,7 +10,7 @@
 # the public endpoint and reads the status code.
 #
 # Schedule, not push: on push this would send a test enquiry on every single
-# deploy. Mondays 22:23 UTC is 09:23 Tuesday in Sydney through AEDT — near
+# deploy. Mondays 22:23 UTC is 09:23 Tuesday in Sydney through AEDT: near
 # enough for a weekly check, and off the hour because GitHub delays scheduled
 # runs that pile up on the hour.
 
@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      # No dependencies to install — tools/probe-lead.js is plain Node.
+      # No dependencies to install: tools/probe-lead.js is plain Node.
       - run: node tools/probe-lead.js
 
   # Separate job on purpose. A rotation reminder is not an outage, and mixing

@@ -1,13 +1,13 @@
 # sevenam
 
-Marketing site for **Sevenam** — a growth systems and technology company selling
+Marketing site for **Sevenam**: a growth systems and technology company selling
 Meta advertising systems to Australian ecommerce brands. Sydney, working nationally.
 
 Production: https://sevenam.com.au (Vercel, deployed from this repository)
 
 ## What this is
 
-A dependency-free static site. No build step, no framework, no package install —
+A dependency-free static site. No build step, no framework, no package install:
 Vercel serves these files directly. Every page ships its content in the HTML;
 `site.js` only adds behaviour on top.
 
@@ -49,7 +49,7 @@ robots.txt
 ## The tools/ directory
 
 16 of these pages came out of the Claude Design handoff bundle and are
-hand-authored static HTML — **`tools/` never touches them.** The other 35 (cities,
+hand-authored static HTML: **`tools/` never touches them.** The other 35 (cities,
 industries, head terms, guides) are generated from content data so they stay
 structurally identical to the designed templates:
 
@@ -64,20 +64,20 @@ lost on the next build. `tools/layout.js` lifts the nav, footer and stylesheet
 from `facebook-ads-sydney.html` at build time, so the generated pages cannot
 drift away from the design.
 
-`tools/fix-pricing-faq.js` is a one-off repair, already applied and idempotent —
+`tools/fix-pricing-faq.js` is a one-off repair, already applied and idempotent:
 see "Fixes applied" below.
 
 ## Conversion flow
 
 Every CTA routes to `/apply`. That page runs five qualifying questions plus a
-details step, then shows one of six verdicts — two of which (`tooSmall`,
+details step, then shows one of six verdicts: two of which (`tooSmall`,
 `playbook`) decline the sale on purpose. There is deliberately **no direct
 calendar booking anywhere**: qualify and capture first, then Josh replies with a
 time to talk.
 
 Verdict routing is order-sensitive and covered by the checks below. Two verdicts
 sharing a key previously routed the smallest accounts to the most expensive
-option — if you edit `verdict()` in `site.js`, re-run the verification.
+option, if you edit `verdict()` in `site.js`, re-run the verification.
 
 ### Lead delivery
 
@@ -89,7 +89,7 @@ var LEAD_ENDPOINT = "/api/lead";
 
 A finished application POSTs there. `api/lead.js` emails it on via Resend, to
 whichever address `LEAD_TO` names in the Vercel project. **No recipient is
-hard-coded** — this repository is public, so an address in either file would be
+hard-coded**: this repository is public, so an address in either file would be
 an address on display.
 
 Delivery needs both `RESEND_API_KEY` and `LEAD_TO` set for Production. With
@@ -99,7 +99,7 @@ submission did not go through, rather than claiming it did.
 `LEAD_ENDPOINT` is the more reliable path, because it does not depend on the
 visitor having a mail client configured. Point it at a Zapier/Make catch hook or
 a CRM endpoint and the answers are posted server-side on submit. The POST is
-`application/x-www-form-urlencoded` on purpose — that keeps it a "simple" CORS
+`application/x-www-form-urlencoded` on purpose: that keeps it a "simple" CORS
 request so the browser skips the preflight most webhook hosts reject. If the
 request fails, the page falls back to `mailto:` rather than stranding a lead.
 
@@ -107,7 +107,7 @@ request fails, the page falls back to `mailto:` rather than stranding a lead.
 
 Content is plain HTML with inline styles, matching the design system in the
 handoff bundle (Ink `#0A0A0A`, Volt `#D8FF00`, Paper `#F7F7F5`, Inter Tight).
-Behaviour hooks are `data-` attributes — `data-reveal`, `data-faq-item`,
+Behaviour hooks are `data-` attributes: `data-reveal`, `data-faq-item`,
 `data-clock`, `data-ad-drift`, `data-out`, `data-field`. Keep them when editing
 markup or the behaviour detaches silently.
 
@@ -117,7 +117,7 @@ Content rules that are load-bearing:
 - No pricing on the homepage; no pricing in any CTA button label.
 - Case studies: SRW, knest.ai, Online Model Academy only. Never a client's revenue.
 - Exactly one hero CTA and one closing CTA per SEO page.
-- Copy on the money pages is written against search terms — don't rewrite it for tone.
+- Copy on the money pages is written against search terms: don't rewrite it for tone.
 
 ## Fixes applied during the build
 
@@ -126,7 +126,7 @@ Worth knowing about, because each one was a defect in the source material:
 - **Collapsed FAQ answers were absent from the DOM.** The homepage accordion
   rendered only the open item, so the `FAQPage` schema claimed content the page
   never served. All answers now ship in the HTML and collapse client-side.
-- **`/pricing` declared four FAQ entries it never displayed** — the prototype had
+- **`/pricing` declared four FAQ entries it never displayed**: the prototype had
   the schema but no markup for it. `tools/fix-pricing-faq.js` rendered the
   schema's own Q&As as a visible section. Structured data must reflect visible
   content; it is worth re-checking if you edit that page.
@@ -136,12 +136,12 @@ Worth knowing about, because each one was a defect in the source material:
 - **The fee calculator defaulted to 12% with a floor of 0%.** It now defaults to
   20% and will not go below 10%, matching the range Australian agencies actually
   charge. If you change the default, update the figures baked into
-  `agency-fee.html` too — they are what a visitor sees before JS runs.
+  `agency-fee.html` too: they are what a visitor sees before JS runs.
 
 ## Still to do
 
 The campaign stills and background art in `img/` are AI-generated placeholders
-from the design bundle — replace them with real campaign creative before launch.
+from the design bundle: replace them with real campaign creative before launch.
 `img/josh-portrait.webp` is the real founder portrait and is already in place.
 
 ## Verifying changes

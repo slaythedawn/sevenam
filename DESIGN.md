@@ -1,4 +1,4 @@
-# Sevenam — Design System
+# Sevenam: Design System
 
 > Instrument panel at first light.
 
@@ -6,11 +6,11 @@
 detail, and the two alternate down the page. One accent, used only where a
 decision is being asked for.
 
-This file is the reference for anything designed for Sevenam — a page, a
+This file is the reference for anything designed for Sevenam: a page, a
 section, an email, a social card. It describes the system that already exists,
 measured from the 68 pages in this repository, so it can be applied
 consistently rather than reinvented. `tools/check-design.js` runs inside `check.js` and **fails the build** on
-anything off the scale — sizes, ramps, tracking, radii, palette and elevation.
+anything off the scale: sizes, ramps, tracking, radii, palette and elevation.
 
 The single rule behind everything below: **type tightens as it grows.** Tracking
 goes more negative and leading compresses as size increases. That is what makes
@@ -19,7 +19,7 @@ reason the site looks designed rather than assembled.
 
 ---
 
-## Tokens — Colour
+## Tokens: Colour
 
 Twelve values. Nothing else is legal, and `check-design.js` fails the build on a
 thirteenth.
@@ -55,7 +55,7 @@ The two muted greys are surface-dependent, so the theme layer resolves them
 through inherited custom properties rather than by hand: `--sv-muted` is
 `#55554F` on Paper and `#B5B5AD` on Ink, `--sv-faint` is `#6B6B63` on Paper and
 `#9A9A92` on Ink. A custom property inherits, so the *nearest* ancestor that
-sets a background decides — a white card inside an ink section resolves light
+sets a background decides: a white card inside an ink section resolves light
 and a dark card inside a paper section resolves dark, which a descendant
 selector cannot do. Write `#55554F` in the markup as before; the layer corrects
 it wherever the surface says otherwise.
@@ -70,13 +70,13 @@ fold, one of them is wrong.
 
 ---
 
-## Tokens — Typography
+## Tokens: Typography
 
 **Inter Tight.** One family, weights 400/500/600. No second typeface, no mono.
 
 ### The scale
 
-Each step pairs a size with its leading and tracking. They are not independent —
+Each step pairs a size with its leading and tracking. They are not independent:
 picking a size means taking its pair.
 
 | Role | Size | Leading | Tracking | Where |
@@ -97,7 +97,7 @@ picking a size means taking its pair.
 
 `11 · 12 · 13 · 14 · 15 · 16 · 17 · 19 · 20 · 21 · 23 · 26 · 30 · 34 · 40`
 
-Fifteen steps. 18, 22, 24, 27 and 32 were collapsed onto their neighbours — each
+Fifteen steps. 18, 22, 24, 27 and 32 were collapsed onto their neighbours: each
 had under 40 uses against thousands, and a 1–2px step is drift, not a decision.
 
 ### Display ramps
@@ -116,7 +116,7 @@ Eight, down from thirty. Pick by role; do not invent a ninth.
 | lead | `clamp(18px, 2vw, 24px)` | Oversized lead paragraph |
 
 **Weight discipline.** 600 for headings and buttons, 500 for lead and labels, 400
-for body. Never 700 — Inter Tight at 600 is already dense, and 700 at display
+for body. Never 700: Inter Tight at 600 is already dense, and 700 at display
 size reads as shouting.
 
 **Measure.** Prose caps at `62ch`. Lists and table notes cap at `78ch`. A
@@ -125,7 +125,7 @@ on a wide screen.
 
 ---
 
-## Tokens — Spacing and shape
+## Tokens: Spacing and shape
 
 **Base unit: 8px.** Everything is a multiple, with 4px permitted for micro-gaps.
 
@@ -145,12 +145,12 @@ Horizontal padding is always `32px`. Max content width is always `1240px`.
 
 | Value | Use |
 |---|---|
-| `2px` | Micro-elements 4px tall or less — progress bar fills |
+| `2px` | Micro-elements 4px tall or less: progress bar fills |
 | `3px` | Small inline chips |
 | `4px` | **The default.** Buttons, inputs, cards, images |
 | `6px` | Larger panels and gallery tiles |
 | `8px` | Calculator blocks and the largest surfaces |
-| `100px` | Pills only — related-link chips, trust badges |
+| `100px` | Pills only: related-link chips, trust badges |
 
 Small radii are correct on small objects. A 3px-tall bar with a 4px radius
 renders as a lozenge. Match the radius to the height.
@@ -159,7 +159,7 @@ renders as a lozenge. Match the radius to the height.
 
 Elevation is carried entirely by `tools/theme.js`, injected into every page as
 one `<style id="sv-theme">` block. The pages have no classes, so it hooks on
-attribute-substring selectors against their inline styles — which is also why it
+attribute-substring selectors against their inline styles, which is also why it
 lives in one file rather than across 68. It is additive: delete the block and the
 site renders flat and correct.
 
@@ -167,7 +167,7 @@ site renders flat and correct.
 transparent, and the inner row becomes a near-solid dark pill that blurs what is
 behind it, so it reads over the hero image and over Paper sections alike. It is
 `fixed` rather than `sticky` because a transparent sticky header stays in flow
-and lets the page background show above the hero — the pill then floats over a
+and lets the page background show above the hero: the pill then floats over a
 white strip. The fill is `rgba(10,10,10,.92)`, near-solid: at `.72` it went muddy
 grey over Paper and the links lost contrast.
 
@@ -177,13 +177,13 @@ padding, and the `h1` ended up underneath it.
 
 **Ink sections float.** Below the hero, every dark band is inset 24px from the
 page edge with a 36px radius, over a Volt mesh painted in a `::before`, plus a
-fine grain in an `::after` — a flat gradient across a large dark panel bands on
+fine grain in an `::after`: a flat gradient across a large dark panel bands on
 cheap screens and reads as digital; noise breaks the ramp and gives it material.
 
 **A run of adjacent Ink sections is one panel.** Three sections in a row each
 rounding separately makes the internal seams look like a rendering bug, so the
 inside edges square and only the outer corners round. The hero is full bleed, and
-anything continuing straight out of it stays full bleed too — a full-width band
+anything continuing straight out of it stays full bleed too: a full-width band
 flowing into an inset panel is the same defect in reverse. The mesh
 matters more than it looks: glass needs something behind it to refract, and a
 flat `#0A0A0A` gives it nothing. Full bleed returns below 640px, where there is
@@ -196,7 +196,7 @@ a bigger visual change than any amount of shadow. Cards also take
 
 **Glass, on Ink.** Cards on a dark ground take a gradient fill, a blurred
 backdrop and a 1px inset highlight along the top edge. The highlight does more
-work than the blur — it is what gives the tile a front surface.
+work than the blur: it is what gives the tile a front surface.
 
 ```
 background: linear-gradient(160deg, rgba(255,255,255,.13), rgba(255,255,255,.04) 55%);
@@ -208,7 +208,7 @@ box-shadow: inset 0 1px 0 rgba(255,255,255,.24),
 ```
 
 These alphas are deliberately high. A first pass at .055 over near-black was
-invisible on a real screen — on a dark ground, restraint reads as nothing at
+invisible on a real screen, on a dark ground, restraint reads as nothing at
 all.
 
 **Depth, on Paper.** Two shadows, never one: a 1px contact shadow to keep the
@@ -223,7 +223,7 @@ box-shadow: 0 2px 4px rgba(10,10,10,.05), 0 18px 44px -18px rgba(10,10,10,.24);
 `::before`, so a dark band reads as lit rather than as fill.
 
 **Movement means clickable.** A lift is a promise that a click does something, so
-it belongs only to cards that are themselves an `<a>` — where the whole surface is
+it belongs only to cards that are themselves an `<a>`: where the whole surface is
 the target. Of 107 cards on this site, 49 are not links at all; those get an
 acknowledgement without a promise, brightening their edge and sheen with no
 movement and no pointer cursor. If a static card ought to lead somewhere, the fix
@@ -231,7 +231,7 @@ is to make it a link, not to give it a lift.
 
 **Hover.** Link cards lift 4px and their border warms toward Volt. The Volt CTA takes
 a coloured bloom rather than a grey shadow, which would go muddy under a
-saturated fill. Pills take a shadow only — a moving pill nudges its neighbours in
+saturated fill. Pills take a shadow only: a moving pill nudges its neighbours in
 a wrapped row.
 
 **Under `prefers-reduced-motion: reduce` the surfaces keep their depth and lose
@@ -239,10 +239,10 @@ every transform and transition.** The glass is a look, not an animation.
 
 Outside that block: separation comes from the Ink/Paper alternation and from
 hairline borders, never from ad-hoc height. This is the fastest way to tell a Sevenam
-section from a generic SaaS section — if you are reaching for a shadow, you want
+section from a generic SaaS section, if you are reaching for a shadow, you want
 a hairline or a tone change instead.
 
-Inline `box-shadow` in page markup is still a bug — elevation belongs in the
+Inline `box-shadow` in page markup is still a bug: elevation belongs in the
 theme layer, so it stays consistent. The one exception is a **zero-blur spread**,
 which is a ring rather than a shadow: `0 0 0 3px rgba(216, 255, 0, 0.22)` draws
 the Volt halo on the 7px status dot, and it is the only way to paint an outline
@@ -258,7 +258,7 @@ that does not affect layout.
 | 1 | Ink | `#0A0A0A` | Argument sections, hero, closing |
 | 2 | Ink raised | `#161613` | Inputs and fills sitting on Ink |
 
-Sections alternate Paper and Ink down the page. Two Ink sections never touch —
+Sections alternate Paper and Ink down the page. Two Ink sections never touch:
 if the builder produces that, insert a Paper section or merge them.
 
 ---
@@ -283,7 +283,7 @@ sideways. Source note under it at 14px.
 button plus one Volt text link with a `#55554F` underline.
 
 **Form field.** `#161613` fill, `#232320` border, `4px` radius, `15px 16px`
-padding, 17px text. Error text in Volt, never red — the palette has no red, and
+padding, 17px text. Error text in Volt, never red: the palette has no red, and
 introducing one to signal an error is how a second accent gets in.
 
 ---
@@ -303,12 +303,12 @@ introducing one to signal an error is how a second accent gets in.
 - Don't hand-roll elevation in a page's inline styles. Depth comes from `tools/theme.js` so every surface lifts the same amount; a one-off shadow is what makes the rest look unfinished.
 - Don't invent a ninth display ramp. Eight cover 30px to 84px.
 - Don't use weight 700.
-- Don't put `#9A9A92` or `#8A8A82` on Paper as body text — 2.64:1 and 3.24:1 both fail AA. Use `#6B6B63` or darker.
+- Don't put `#9A9A92` or `#8A8A82` on Paper as body text: 2.64:1 and 3.24:1 both fail AA. Use `#6B6B63` or darker.
 - Don't use Volt as a background wash or for body text.
 - Don't introduce a second accent, including a red for errors.
 - Don't let a paragraph run the full 1240px column.
 - Don't add a mid-page CTA. One hero CTA, one closing CTA.
-- Don't style with `data-` attributes — they are behaviour hooks and removing one detaches a feature silently.
+- Don't style with `data-` attributes: they are behaviour hooks and removing one detaches a feature silently.
 
 ---
 
@@ -316,29 +316,29 @@ introducing one to signal an error is how a second accent gets in.
 
 The four products on `/pricing` are one component with two modes, because the two
 jobs are different. Above 900px the job is **comparison**: four equal columns,
-everything visible, headings on one line and footers on another — the last child
+everything visible, headings on one line and footers on another: the last child
 of each takes `margin-top: auto` so the links land together, which is most of
 what makes a row of cards read as a set of plans rather than four unrelated
 boxes. Below 900px the job is **getting past it**: four tall cards were 3,634px
 of one section, so they collapse to an accordion with one open at a time.
 
-On desktop each card is clipped to 132px of its spec list — enough for the first
-two rows — with a **See more** pinned to the bottom of every card so the four
+On desktop each card is clipped to 132px of its spec list, enough for the first
+two rows, with a **See more** pinned to the bottom of every card so the four
 controls sit on one line. Fully expanded the cards were 787px, which is more than
 anyone reads before deciding which column they are in; collapsed they are 520px.
 Expanding is **all four together** on desktop, from one shared state. Expanding a
 single column padded the other three out to match it and made a comparison you
-could only read one column of at a time. On a phone they stay independent — that
+could only read one column of at a time. On a phone they stay independent: that
 is an accordion, and opening all four is the height problem again.
 
-The clip fades rather than cutting — a hard edge reads as a bug. The fade colour
+The clip fades rather than cutting: a hard edge reads as a bug. The fade colour
 comes from the card's **computed** background, not its inline style: one card has
 a black border on a white fill, and matching `rgb(10,10,10)` in the style string
 called it dark and faded it to black across white.
 
 Both structures come from one pass over the DOM in `setupProducts()`; the mode is
-a `matchMedia` switch, not a rebuild. On desktop the header is not a button —
-`tabindex="-1"`, default cursor, clicks ignored — because a tier that collapses
+a `matchMedia` switch, not a rebuild. On desktop the header is not a button:
+`tabindex="-1"`, default cursor, clicks ignored, because a tier that collapses
 when you click its title is a surprise, not a feature.
 
 No prices, so there is no price row. The tier is sold on scope, and the link out
@@ -349,9 +349,9 @@ of each card is what carries someone to the call.
 1. Pick the closest existing component above and copy its values.
 2. If a size is not on the scale, use the nearest one that is.
 3. Run `node tools/build-pages.js && node tools/check.js` before committing.
-4. It fails on off-scale values. That is the point — it is cheaper to argue with
+4. It fails on off-scale values. That is the point: it is cheaper to argue with
    the check than to find the twenty-first font size two years from now.
 
 The scale is deliberately short. If something genuinely needs a value that is
-not here, add it to this file in the same commit — an undocumented value is how
+not here, add it to this file in the same commit: an undocumented value is how
 20 font sizes happened in the first place.

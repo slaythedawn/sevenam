@@ -1,4 +1,4 @@
-/* Sevenam — site behaviour.
+/* Sevenam: site behaviour.
    Ported from the Claude Design prototypes (dc-runtime) to dependency-free JS.
    Every page ships its content in the HTML; this file only adds behaviour. */
 (function () {
@@ -32,7 +32,7 @@
   /* --------------------------------------------------------------- nav */
 
   /* On a phone the links were a horizontally scrolling row sharing a line with
-     the button — legible, but a scroll strip is a poor way to show seven
+     the button: legible, but a scroll strip is a poor way to show seven
      destinations, and the last one was always half off the edge. This collapses
      them behind a hamburger on the left.
 
@@ -57,7 +57,7 @@
       "background:none; border:0; border-radius:6px; cursor:pointer; color:inherit;" +
       "align-items:center; justify-content:center; flex-shrink:0;";
     /* Three bars that become a cross. aria-hidden because the button already
-       carries a label — a screen reader should not read three empty spans. */
+       carries a label: a screen reader should not read three empty spans. */
     btn.innerHTML =
       '<span aria-hidden="true" style="position:relative; display:block; width:20px; height:14px;">' +
       ["top:0", "top:6px", "top:12px"].map(function (pos, i) {
@@ -221,7 +221,7 @@
         band.style.cssText = "background:" + VOLT + "; color:#0A0A0A; padding:9px 32px; text-align:center;" +
           "font-size:13px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase;" +
           (reduced ? "" : "animation:chipIn 0.5s " + EASE + " both;");
-        band.textContent = "07:00 — today's decisions are ready";
+        band.textContent = "07:00: today's decisions are ready";
         header.appendChild(band);
       } else if (!on && band) {
         band.remove();
@@ -248,7 +248,7 @@
 
     /* Snapshot inline style for everything the sequence touches, and text only
        for the leaves whose text it rewrites. Restoring textContent on a element
-       that has children would destroy them — the card and the rows are
+       that has children would destroy them: the card and the rows are
        containers, so they get their style back and nothing else. */
     var snap = [];
     function collect() {
@@ -498,7 +498,7 @@
       set("doubled", isPct ? fmt(annual * 2) : fmt(annual));
       set("doubledNote", isPct
         ? fmt(annual) + " more a year, for the same work"
-        : "Unchanged on paper — until the retainer is renegotiated");
+        : "Unchanged on paper, until the retainer is renegotiated");
       set("threeYear", fmt(annual * 3));
     }
 
@@ -565,11 +565,11 @@
       set("days", days + (days === 1 ? " day" : " days"));
 
       /* The point of the tool. Fatigue is answered with volume, and volume on
-         this cost base is what stops people — so the number is worth seeing. */
+         this cost base is what stops people, so the number is worth seeing. */
       set("note", concepts >= 20
         ? "At this volume the production line is the business. Worth knowing what each concept costs before deciding how many you can run."
         : "Doubling to " + (concepts * 2) + " concepts a month costs " + fmt(monthly * 12) +
-          " more a year on these numbers — which is usually the real reason creative volume stays where it is.");
+          " more a year on these numbers, which is usually the real reason creative volume stays where it is.");
     }
 
     function bind(el, key) {
@@ -592,7 +592,7 @@
 
   /* The four products on /pricing were four tall cards side by side: 3,634px of
      one section on a phone, and a page 13 screens deep. They are now a stacked
-     accordion — eyebrow, name and one-line summary always visible, the detail
+     accordion: eyebrow, name and one-line summary always visible, the detail
      behind a toggle, one open at a time.
 
      Built here rather than in the markup because the cards are hand-authored and
@@ -602,7 +602,7 @@
   /* The four products on /pricing behave differently by width, because the two
      jobs are different. On a phone four tall cards were 3,634px of one section
      and a page 13 screens deep, so they collapse to an accordion. On a desktop
-     the job is comparison — four equal tiers side by side, everything visible,
+     the job is comparison: four equal tiers side by side, everything visible,
      footers on the same line, the way anyone reads a set of plans.
 
      Both structures come out of one pass over the existing DOM, and the mode is
@@ -616,7 +616,7 @@
      "See more" pinned to the bottom of every card so the four controls sit on
      one line. Fully expanded they were 787px tall, which is more than anyone
      reads before deciding which column they are in. Expanding is per card and
-     does not close the others — that is the whole point of a comparison.
+     does not close the others: that is the whole point of a comparison.
 
      Below 900px the job is getting past it: four cards were 3,634px of one
      section, so the header becomes the toggle and one opens at a time.
@@ -643,7 +643,7 @@
 
       /* Read the painted background, not the style string. Card four has a black
          BORDER on a white fill, so matching rgb(10,10,10) anywhere in the inline
-         style called it dark and faded it to black over white — a hard grey band
+         style called it dark and faded it to black over white: a hard grey band
          across the card. */
       var face = getComputedStyle(card).backgroundColor;
       var rgb = (face.match(/\d+/g) || [255, 255, 255]).map(Number);
@@ -655,7 +655,7 @@
       var head = document.createElement("button");
       head.type = "button";
       /* color:inherit is load-bearing. A <button> does not inherit colour from
-         its parent — the UA sheet gives it buttontext, i.e. black — so anything
+         its parent: the UA sheet gives it buttontext, i.e. black, so anything
          moved into this head that carries no colour of its own renders black on
          a black card. That is exactly how the $5,000 on the dark tier shipped
          invisible at 1.06:1. */
@@ -731,7 +731,7 @@
 
     /* One state for all four on desktop. Expanding a single column left the
        other three padded out to match it, and made a comparison you could only
-       read one column of at a time. On a phone they stay independent — that is
+       read one column of at a time. On a phone they stay independent: that is
        an accordion, and opening all four is the height problem again. */
     var shared = false;
 
@@ -740,7 +740,7 @@
       list.style.display = stacked ? "flex" : "grid";
       list.style.flexDirection = stacked ? "column" : "";
       list.style.gridTemplateColumns = stacked ? "" : "repeat(4, minmax(0, 1fr))";
-      /* stretch. start left the collapsed row ragged — 380/380/388/380 — and the
+      /* stretch. start left the collapsed row ragged, 380/380/388/380, and the
          four See more controls off one line, which breaks the default view. That
          view matters more than the dead space in the other three cards when one
          is expanded, which is a deliberate act and reads as a spacious card
@@ -760,7 +760,7 @@
           p.head.removeAttribute("tabindex");
           p.head.setAttribute("aria-expanded", p.open ? "true" : "false");
         } else {
-          /* The cut is at the end of the summary, before the spec list starts —
+          /* The cut is at the end of the summary, before the spec list starts:
              a card showing two of four spec rows is still too tall to scan, and
              half a list reads as truncation rather than a summary. */
           p.clip.style.height = shared ? p.panel.scrollHeight + "px" : "0px";
@@ -778,8 +778,8 @@
 
       /* Summaries wrap to three, four or five lines, so without this the spec
          list starts at a different height in every card and the row stops
-         reading as a set. Equalising the header block puts the boundary — and
-         the first spec row under it — on one line across all four. Desktop only:
+         reading as a set. Equalising the header block puts the boundary, and
+         the first spec row under it, on one line across all four. Desktop only:
          stacked, it would just be dead space. */
       parts.forEach(function (p) {
         p.head.style.minHeight = "0px";
@@ -788,7 +788,7 @@
       if (!stacked) {
         /* Equalising the header as a whole only lines up its bottom edge. The
            lines inside still drifted, because "The daily decisions." is one line
-           where the other three headings are two — so that card's price sat 45px
+           where the other three headings are two, so that card's price sat 45px
            above its neighbours, and the subtitle and summary under it followed.
            The four cards share a row structure (eyebrow, heading, price,
            qualifier, summary), so each row is levelled against the tallest of
@@ -808,7 +808,7 @@
 
         /* getBoundingClientRect, not offsetHeight: offsetHeight rounds to whole
            pixels, which left one card's spec list starting 4px below the other
-           three — visible as a broken line across the row. */
+           three: visible as a broken line across the row. */
         var tallest = 0;
         parts.forEach(function (p) {
           tallest = Math.max(tallest, p.head.getBoundingClientRect().height);
@@ -816,7 +816,7 @@
         parts.forEach(function (p) { p.head.style.minHeight = tallest.toFixed(2) + "px"; });
 
         /* Equal headers get the boundary onto one line, but the first spec row
-           still landed a few pixels low in one card — the rows sit inside a
+           still landed a few pixels low in one card: the rows sit inside a
            wrapper whose own box differs slightly per card. Rather than chase it
            through the nesting, measure where each first row actually lands and
            pad the short ones down to match. Measured, so it holds at any width
@@ -838,7 +838,7 @@
 
     parts.forEach(function (p) {
       /* On a phone the header is the toggle and one opens at a time. On desktop
-         the header is inert and each card expands on its own — closing a
+         the header is inert and each card expands on its own: closing a
          neighbour would defeat the comparison. */
       p.head.addEventListener("click", function () {
         if (!STACK.matches) return;
@@ -859,7 +859,7 @@
 
   /* Twenty terms in one flat list and no way to reach one without scanning the
      lot. The field is built here rather than in the HTML so the page without JS
-     is exactly what it always was — a complete, readable list — instead of a
+     is exactly what it always was, a complete, readable list, instead of a
      search box that does nothing.
 
      Matching is on the whole row, term and definition together: somebody who
@@ -933,7 +933,7 @@
      the page is correct before this file lands, and this recomputes on input.
 
      The two copies are kept honest by a test that loads each page with
-     JavaScript disabled and diffs every output against the scripted render — if
+     JavaScript disabled and diffs every output against the scripted render, if
      they ever drift, that fails rather than shipping two different answers.
 
      Nothing leaves the browser. It is arithmetic on three sliders. */
@@ -1008,7 +1008,7 @@
           " of media is the same as a " + effective.toFixed(1) +
           "% fee, whatever the invoice calls it.",
         paid: money(paidMonthly * 12),
-        paidNote: "A year on the paid line — the only part with a clean revenue trace.",
+        paidNote: "A year on the paid line: the only part with a clean revenue trace.",
         rest: money(restMonthly * 12),
         restNote: "A year on content, scheduling and community. Judge this on brand goals, " +
           "not on sales it did not make."
@@ -1112,7 +1112,7 @@
         '<p style="margin:16px 0 0; max-width:62ch; font-size:14px; line-height:1.65; color:#B5B5AD;">' +
         (ready
           ? "Opens Meta in a new tab, filtered to ads running now."
-          : "Type a business name to build the link. It opens Meta — nothing is sent to us.") +
+          : "Type a business name to build the link. It opens Meta: nothing is sent to us.") +
         '</p>';
       qa("[data-adlib]", root).forEach(function (el) {
         el.addEventListener("input", function () { S[el.dataset.adlib] = el.value; sync(); });
@@ -1133,7 +1133,7 @@
       var note = q("p", root);
       if (note) note.textContent = ready
         ? "Opens Meta in a new tab, filtered to ads running now."
-        : "Type a business name to build the link. It opens Meta — nothing is sent to us.";
+        : "Type a business name to build the link. It opens Meta: nothing is sent to us.";
     }
 
     render();
@@ -1144,7 +1144,7 @@
   /* The five-question quiz at /apply is the considered door. This is the quick
      one: email, website, budget, and which product they're after. Four fields
      on one screen, no steps, no progress bar. It exists because the numbers are
-     published now — somebody who has read the price and wants a time should not
+     published now: somebody who has read the price and wants a time should not
      have to answer five questions to ask for one.
 
      Same endpoint, same honeypot, same first-touch as the long form, so a lead
@@ -1154,10 +1154,10 @@
 
     var SPENDS = ["Under $3,000", "$3,000 – $10,000", "$10,000 – $30,000",
       "$30,000 – $100,000", "Over $100,000"];
-    var WANTS = ["Not sure yet — talk it through", "The setup",
+    var WANTS = ["Not sure yet: talk it through", "The setup",
       "The daily decisions", "Creative packages",
       "Custom, end to end", "Marketing automation, quoted",
-      "The free systems audit — see if I qualify"];
+      "The free systems audit: see if I qualify"];
 
     /* The one decision that changes what we are actually selling: hand it over,
        or be built the thing and taught to run it. It opens the form as two
@@ -1194,7 +1194,7 @@
     }
 
     /* Buttons, not inputs. A <button> does not inherit color, so each one sets
-       its own — and the outline is the only thing marking an unselected card,
+       its own, and the outline is the only thing marking an unselected card,
        so it carries the same #6B6B63 the inputs use rather than a hairline. */
     function choice() {
       return '<div style="margin-bottom:22px;">' +
@@ -1224,7 +1224,7 @@
     function render() {
       if (S.sent) {
         root.innerHTML = '<p style="margin:0; max-width:52ch; font-size:19px; line-height:1.6; color:#F7F7F5;">' +
-          'Thanks — that’s with us. Josh reads these himself and will come back to you ' +
+          'Thanks: that’s with us. Josh reads these himself and will come back to you ' +
           'within a business day with a time.</p>';
         return;
       }
@@ -1252,10 +1252,10 @@
         '<p style="margin:16px 0 0; max-width:56ch; font-size:14px; line-height:1.6; color:' +
         (S.tried && !ok ? "#D8FF00" : S.failed ? "#FF6B5A" : "#B5B5AD") + ';">' +
         (S.tried && !ok
-          ? "That email doesn’t look quite right — it’s the only way we can get back to you."
+          ? "That email doesn’t look quite right: it’s the only way we can get back to you."
           : S.failed
             ? "That didn’t send. Give it another go in a moment."
-            : "One reply, from a person — Josh, usually within a business day.") +
+            : "One reply, from a person: Josh, usually within a business day.") +
         '</p>';
       wire();
     }
@@ -1338,7 +1338,7 @@
           ? document.referrer : "",
         utm: utm
       }));
-    } catch (e) { /* storage unavailable — the lead still sends without it */ }
+    } catch (e) { /* storage unavailable: the lead still sends without it */ }
   }
 
   function firstTouch() {

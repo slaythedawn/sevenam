@@ -34,7 +34,7 @@
     .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
       padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
       border-radius:4px;white-space:pre-wrap;pointer-events:none}
-    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts: keep both
        in sync until dc-runtime regains a build step. */
     @media print {
       @page { margin: 0.5cm; }
@@ -51,9 +51,9 @@
   </style>
 <style>x-dc{display:none!important}</style>
 <style>html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sevenam.com.au/#org","name":"Sevenam","url":"https://sevenam.com.au","description":"Sevenam builds growth systems with AI and technology — Meta advertising installed on businesses' own ad accounts, the creative that feeds it, and marketing automation across the wider business.","founder":{"@type":"Person","name":"Josh Peacock","jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/josh-peacock-b36b6b20/"]},"areaServed":"AU","address":{"@type":"PostalAddress","addressLocality":"Sydney","addressRegion":"NSW","addressCountry":"AU"}},{"@type":"AboutPage","url":"https://sevenam.com.au/about","name":"About Sevenam","isPartOf":{"@id":"https://sevenam.com.au/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sevenam.com.au/"},{"@type":"ListItem","position":2,"name":"About","item":"https://sevenam.com.au/about"}]}]}</script>
-<title>About Sevenam — Growth Systems, Built With AI | Sevenam</title>
-<meta name="description" content="Sevenam is a growth systems company in Sydney, run by Josh — fifteen years inside ecommerce ad accounts and the systems around them. Meta advertising, creative and marketing automation, and why we build it this way.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sevenam.com.au/#org","name":"Sevenam","url":"https://sevenam.com.au","description":"Sevenam builds growth systems with AI and technology: Meta advertising installed on businesses' own ad accounts, the creative that feeds it, and marketing automation across the wider business.","founder":{"@type":"Person","name":"Josh Peacock","jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/josh-peacock-b36b6b20/"]},"areaServed":"AU","address":{"@type":"PostalAddress","addressLocality":"Sydney","addressRegion":"NSW","addressCountry":"AU"}},{"@type":"AboutPage","url":"https://sevenam.com.au/about","name":"About Sevenam","isPartOf":{"@id":"https://sevenam.com.au/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sevenam.com.au/"},{"@type":"ListItem","position":2,"name":"About","item":"https://sevenam.com.au/about"}]}]}</script>
+<title>About Sevenam: Growth Systems, Built With AI | Sevenam</title>
+<meta name="description" content="Sevenam is a growth systems company in Sydney, run by Josh: fifteen years inside ecommerce ad accounts and the systems around them. Meta advertising, creative and marketing automation, and why we build it this way.">
 <link rel="canonical" href="https://sevenam.com.au/about">
 <meta name="robots" content="index,follow">
 <meta property="og:title" content="About Sevenam">
@@ -123,7 +123,7 @@ header[style*="position: sticky"] [data-nav-bar] {
   padding: 9px 10px 9px 22px !important;
   border-radius: 999px;
   /* Near-solid. At .72 the pill went muddy grey over Paper sections and the nav
-     links lost contrast — a translucent dark fill only works when what is behind
+     links lost contrast: a translucent dark fill only works when what is behind
      it is reliably dark, and half these pages open on Paper. */
   background: rgba(10, 10, 10, 0.92);
   backdrop-filter: blur(20px) saturate(160%);
@@ -139,7 +139,7 @@ header[style*="position: sticky"] [data-nav-bar] {
 main > section:first-of-type { padding-top: 128px !important; }
 
 /* On a phone the nav wraps to more than one line, so a fixed header of unknown
-   height cannot be cleared by a fixed padding — the h1 ended up underneath it on
+   height cannot be cleared by a fixed padding: the h1 ended up underneath it on
    several pages. Below the wrap it goes back to sticky and in flow, which pushes
    content down by exactly its own height whatever that turns out to be. The
    floating capsule is a desktop flourish.
@@ -147,7 +147,7 @@ main > section:first-of-type { padding-top: 128px !important; }
    This breakpoint must match the one in the page stylesheet that sends
    [data-nav-links] to its own full-width row, and the min-width in setupNav().
    All three are 939px, because 940 is the first width where the EIGHT links,
-   the logo and the button fit on one line — measured after the Automation tab
+   the logo and the button fit on one line: measured after the Automation tab
    was added, which pushed it up from 830.
 
    It used to say 640 here and 780 there, and the gap between them was a fixed
@@ -169,12 +169,12 @@ main > section:first-of-type { padding-top: 128px !important; }
     gap: 8px 12px !important;
   }
   /* Not zero. The floating capsule needed 128px taken back; an in-flow bar needs
-     none of it — but taking all of it away left 2px between the nav and the
+     none of it, but taking all of it away left 2px between the nav and the
      eyebrow on every page, which read as the header sitting on the content. */
   main > section:first-of-type { padding-top: 44px !important; }
 
   /* The page stylesheet sends the links to their own full-width row, which put
-     the logo, the button and the links on three separate lines — 156px of
+     the logo, the button and the links on three separate lines: 156px of
      sticky nav, 18% of a phone viewport, held there for the whole scroll. The
      links scroll horizontally anyway, so they do not need the full width: they
      take the remaining space on the button's line instead and the bar comes
@@ -182,11 +182,11 @@ main > section:first-of-type { padding-top: 128px !important; }
   /* Tried and reverted: a blanket "padding: 80px" on every section made the
      homepage LONGER, 18,856px to 19,176px. Most sections are deliberately set to
      padding-top: 0 so a stacked run does not double up, and a blanket rule put
-     80px back on every one of them. Section padding is 6.5% of this page — the
+     80px back on every one of them. Section padding is 6.5% of this page: the
      height is the content, and the only real lever is showing less of it. */
 
   /* The hamburger. Everything here is scoped to [data-nav-ready], which only
-     setupNav() sets — so with JS off none of it applies and the links stay the
+     setupNav() sets, so with JS off none of it applies and the links stay the
      scrolling row below, rather than hiding behind a button that cannot open. */
   [data-nav-toggle] { display: inline-flex !important; color: #F7F7F5 !important; }
   /* space-between across three items pushed the logo into the middle-right once
@@ -244,7 +244,7 @@ main > section:first-of-type { padding-top: 128px !important; }
    it may, and a track that cannot shrink pushes the whole grid past its
    container. Chromium resolved the case-study strip to one column on a phone;
    Safari widened the layout viewport instead and rendered two columns with the
-   second sliced off the screen — cards side by side, the right one wrapping one
+   second sliced off the screen: cards side by side, the right one wrapping one
    word per line.
 
    min-width: 0 on grid children is the fix for that class of bug in every
@@ -252,7 +252,7 @@ main > section:first-of-type { padding-top: 128px !important; }
 main [style*="display: grid"] > * { min-width: 0; }
 
 /* The other half of it. auto-fit can resolve to a single track on a narrow
-   screen, and a "grid-column: span 2" child then demands a second one — which
+   screen, and a "grid-column: span 2" child then demands a second one, which
    the engine invents. index.html already neutralised the span below 720px;
    moving it here extends the same guard to all 71 pages and up to the width
    where a second column is genuinely wanted. */
@@ -274,7 +274,7 @@ main [style*="display: grid"] > * { min-width: 0; }
    column could honestly fit, name one column outright. The substring
    "minmax(min(" hits exactly the ~100 card grids and none of the small stat
    grids, which are written minmax(180px, 1fr) and are meant to sit two-up on
-   a phone — forcing those to one column is what made the page taller last
+   a phone: forcing those to one column is what made the page taller last
    time.
 
    Two thresholds because the floors differ: a 280px-and-up card needs
@@ -289,7 +289,7 @@ main [style*="display: grid"] > * { min-width: 0; }
 /* ============================================================ atmosphere ==
    Ink sections become floating panels rather than full-bleed bands: inset from
    the page edge with a large radius, over a Volt mesh. Glass needs something
-   behind it to refract, and a flat #0A0A0A gives it nothing — this is what makes
+   behind it to refract, and a flat #0A0A0A gives it nothing: this is what makes
    the tiles read as glass rather than as grey rectangles.
 
    The hero keeps its full bleed; only the sections below float. */
@@ -314,7 +314,7 @@ main > section[style*="background: rgb(10, 10, 10)"]:has(+ section[style*="backg
 }
 
 /* The footer is full-bleed Ink and sits outside main, so a floating last section
-   left a 24px notch either side of it — visible on 63 of 68 pages. The last Ink
+   left a 24px notch either side of it: visible on 63 of 68 pages. The last Ink
    section merges into the footer instead: full width, with the shoulder rounded
    where it rises out of a Paper section above. Closing CTA and footer then read
    as one dark base rather than a panel dropped onto a bar. */
@@ -355,7 +355,7 @@ main section[style*="background: rgb(10, 10, 10)"]::after {
    saturating blur, and a wide shadow so the tile sits above the panel. */
 [style*="border: 1px solid rgb(35, 35, 32)"][style*="border-radius"] {
   /* background-IMAGE, never the shorthand. The shorthand replaces the fill, and
-     several cards set their own — the homepage quote is background: rgb(22,22,19)
+     several cards set their own: the homepage quote is background: rgb(22,22,19)
      with #F7F7F5 text, so replacing it turned white text onto a near-white card.
      A sheen layered over whatever colour the element already has works on every
      surface. !important is still needed: the inline "background" shorthand sets
@@ -375,7 +375,7 @@ main section[style*="background: rgb(10, 10, 10)"]::after {
               border-color 0.3s ease;
 }
 /* Movement means clickable. A lift is a promise that something happens on click,
-   and 49 of the 107 cards on this site are not links at all — hovering one and
+   and 49 of the 107 cards on this site are not links at all: hovering one and
    getting a lift is a false affordance.
 
    So the lift belongs to cards that ARE an <a>, where the whole surface is the
@@ -435,7 +435,7 @@ a[style*="background: rgb(255, 255, 255)"]:hover {
 }
 
 /* ============================================================== actions ===
-   Pill geometry on buttons — the other half of what makes 4px corners read as
+   Pill geometry on buttons: the other half of what makes 4px corners read as
    dated. Volt CTAs bloom rather than cast grey. */
 a[style*="background: rgb(216, 255, 0)"],
 a[style*="border: 1px solid rgb(85, 85, 79)"],
@@ -488,7 +488,7 @@ a[style*="border-radius: 100px"]:hover { box-shadow: 0 8px 22px -8px rgba(10, 10
 
 /* ====================================================== legible muted text ==
    #55554F is the "body on paper" token. On Paper it is 7.2:1; on Ink it is
-   2.64:1, which is illegible and fails AA outright — and it had leaked onto
+   2.64:1, which is illegible and fails AA outright, and it had leaked onto
    dark surfaces on all 68 pages, most visibly in the footer and inside the
    dark cards. The page HTML is inline styles with no classes, so the colour
    cannot be corrected per element without knowing which surface each one
@@ -518,7 +518,7 @@ a[style*="border-radius: 100px"]:hover { box-shadow: 0 8px 22px -8px rgba(10, 10
 
 /* Same problem one layer out. A control whose outline is the only thing marking
    it as a control needs 3:1 against its surface (WCAG 1.4.11), and #55554F on
-   Ink is 2.64:1 — so the secondary button on every dark hero had an edge you
+   Ink is 2.64:1, so the secondary button on every dark hero had an edge you
    could not reliably see. On Paper the same value is 7:1 and stays put. Card
    hairlines are deliberately not included: a card with its own fill is not
    identified by its border, and decoration is exempt. */
@@ -536,7 +536,7 @@ button[style*="border: 1px solid rgb(85, 85, 79)"] { border-color: var(--sv-cont
 
 /* The secondary hero button specifically. The custom property above resolves off
    the nearest ancestor that declares a background, and a hero that paints itself
-   with an image declares none — so it kept the Paper value on a dark hero. Light
+   with an image declares none, so it kept the Paper value on a dark hero. Light
    text on that outline is only ever used on Ink, so the pair identifies the
    surface where an ancestor walk cannot. */
 a[style*="border: 1px solid rgb(85, 85, 79)"][style*="color: rgb(247, 247, 245)"],
@@ -545,13 +545,13 @@ a[style*="border: 1px solid rgb(85, 85, 79)"][style*="color: rgb(255, 255, 255)"
 }
 
 /* Nothing sets a placeholder colour, so every field fell back to Chromium's own
-   #757575 — 4.3:1 on Ink and 3.9:1 on the raised surface, both under AA. The
+   #757575: 4.3:1 on Ink and 3.9:1 on the raised surface, both under AA. The
    forms are the whole conversion path; the hint text in them has to be readable. */
 input::placeholder, textarea::placeholder { color: #B5B5AD; opacity: 1; }
 
 /* The fee calculator's percentage/retainer toggle. The active tab is filled
    Volt and unmistakable; the inactive one is transparent with muted text, so
-   its outline is the only thing saying it is a control — and the glass rule
+   its outline is the only thing saying it is a control, and the glass rule
    above was repainting that edge to rgba(255,255,255,0.17), 1.58:1 on Ink.
    Keyed on aria-pressed, which site.js already maintains. */
 button[data-tab][aria-pressed="false"] { border-color: #6B6B63 !important; }
@@ -587,7 +587,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; color: rgb(216, 255, 0);">ABOUT</span>
       <h1 style="margin: 26px 0px 0px; max-width: 22ch; font-size: clamp(40px, 6vw, 84px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.04; color: rgb(255, 255, 255); text-wrap: balance;">A growth systems company, not an agency.</h1>
-      <p style="margin: 32px 0px 0px; max-width: 60ch; font-size: 21px; font-weight: 500; line-height: 1.5; letter-spacing: -0.01em; color: rgb(247, 247, 245);">We build growth systems with AI and technology — Meta advertising installed on your own ad account, the creative that feeds it, and the marketing automation underneath the wider business.</p>
+      <p style="margin: 32px 0px 0px; max-width: 60ch; font-size: 21px; font-weight: 500; line-height: 1.5; letter-spacing: -0.01em; color: rgb(247, 247, 245);">We build growth systems with AI and technology: Meta advertising installed on your own ad account, the creative that feeds it, and the marketing automation underneath the wider business.</p>
       <p style="margin: 24px 0px 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(181, 181, 173);">Based in Sydney, working with ecommerce and founder-led businesses anywhere the auction runs. No retainers, no lock-in, and fees priced to the work.</p>
     </div>
   </section>
@@ -597,9 +597,9 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
       <div>
         <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(85, 85, 79);">Who builds this</span>
         <h2 style="margin: 22px 0px 0px; max-width: 22ch; font-size: clamp(34px, 4.6vw, 64px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.06;">Work with a founder who has built and scaled their own brands, not an agency.</h2>
-        <p data-placeholder="bio" style="margin: 30px 0px 0px; max-width: 58ch; font-size: 19px; line-height: 1.7; color: rgb(10, 10, 10);">I'm Josh. I've run and rebuilt Meta advertising for Australian ecommerce brands through every version of this platform — manual audiences, iOS 14, the collapse of targeting as a craft, and now delivery models that decide more than any operator does.</p>
-        <p data-placeholder="bio" style="margin: 22px 0px 0px; max-width: 58ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">I built Sevenam because I kept watching good brands pay a percentage of a budget they'd scaled themselves, for work the platform had already automated. The decision that arrives at 7am is the thing I was doing manually for clients every morning anyway — written down, made repeatable, and handed to the person who actually owns the account.</p>
-        <p data-placeholder="bio" style="margin: 22px 0px 0px; max-width: 58ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Everything I know is published: the guides, the glossary, the benchmarks, the prices, the margins. If you can run the system yourself from what's on this site, do that — the Playbook exists for exactly that reason.</p>
+        <p data-placeholder="bio" style="margin: 30px 0px 0px; max-width: 58ch; font-size: 19px; line-height: 1.7; color: rgb(10, 10, 10);">I'm Josh. I've run and rebuilt Meta advertising for Australian ecommerce brands through every version of this platform: manual audiences, iOS 14, the collapse of targeting as a craft, and now delivery models that decide more than any operator does.</p>
+        <p data-placeholder="bio" style="margin: 22px 0px 0px; max-width: 58ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">I built Sevenam because I kept watching good brands pay a percentage of a budget they'd scaled themselves, for work the platform had already automated. The decision that arrives at 7am is the thing I was doing manually for clients every morning anyway: written down, made repeatable, and handed to the person who actually owns the account.</p>
+        <p data-placeholder="bio" style="margin: 22px 0px 0px; max-width: 58ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Everything I know is published: the guides, the glossary, the benchmarks, the prices, the margins. If you can run the system yourself from what's on this site, do that: the Playbook exists for exactly that reason.</p>
 
         <div style="margin-top: 40px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 28px;">
           <div data-placeholder="bio-stat" style="border-top: 2px solid rgb(10, 10, 10); padding-top: 16px;">
@@ -617,7 +617,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
         </div>
 
         <div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px;">
-          <a href="/apply" class="scp0" style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); font-size: 16px; font-weight: 600; padding: 16px 26px; border-radius: 4px;">See if it fits your account</a><p style="flex: 1 0 100%; margin: 6px 0px 0px; max-width: 58ch; font-size: 15px; line-height: 1.65; color: rgb(85, 85, 79);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit — offered at our discretion and in limited numbers.</p>
+          <a href="/apply" class="scp0" style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); font-size: 16px; font-weight: 600; padding: 16px 26px; border-radius: 4px;">See if it fits your account</a><p style="flex: 1 0 100%; margin: 6px 0px 0px; max-width: 58ch; font-size: 15px; line-height: 1.65; color: rgb(85, 85, 79);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit: offered at our discretion and in limited numbers.</p>
           <a href="/learn" class="scp1" style="border: 1px solid rgb(10, 10, 10); color: rgb(10, 10, 10); font-size: 16px; font-weight: 600; padding: 15px 26px; border-radius: 4px;">Read what I've published</a>
         </div>
       </div>
@@ -640,7 +640,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(85, 85, 79);">Before Sevenam</span>
       <h2 data-reveal="" style="margin: 22px 0px 0px; max-width: 24ch; font-size: clamp(34px, 4.6vw, 64px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance;">I have run these accounts. You are not handing yours over.</h2>
-      <p data-reveal="" style="margin: 30px 0px 0px; max-width: 62ch; font-size: 19px; line-height: 1.7; color: rgb(10, 10, 10);">Fifteen years running paid media from first sale to international scale — as an operator carrying the P&amp;L, not a consultant presenting to one. The account stays in your name. The system gets installed on it.</p>
+      <p data-reveal="" style="margin: 30px 0px 0px; max-width: 62ch; font-size: 19px; line-height: 1.7; color: rgb(10, 10, 10);">Fifteen years running paid media from first sale to international scale, as an operator carrying the P&amp;L, not a consultant presenting to one. The account stays in your name. The system gets installed on it.</p>
       <p data-reveal="" style="margin: 22px 0px 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">Turnarounds, where the job was 400+ SKUs, eighty suppliers and three years of excess stock. New markets, where it was third-party logistics, a local site, Amazon and the regulatory work before a single ad ran. Launches from nothing, where there was no audience, no pixel history and no creative library on day one.</p>
       <div style="margin-top: 70px; padding-top: 40px; border-top: 1px solid rgb(227, 227, 221);">
         <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(85, 85, 79);">Ventures</span>
@@ -704,7 +704,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
       <p style="margin: 28px 0px 0px; max-width: 60ch; font-size: 19px; line-height: 1.65; color: rgb(181, 181, 173);">The refusals are the product. Each one costs us revenue and each one is the reason the rest is believable.</p>
       <div style="margin-top: 48px; display: flex; flex-direction: column; max-width: 860px;">
         <div style="border-top: 1px solid rgb(35, 35, 32); padding: 24px 0px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">No fee you haven't agreed</span><span style="font-size: 17px; line-height: 1.6; color: rgb(181, 181, 173);">Fixed fees, agreed up front and priced to the work in front of us.</span></div>
-        <div style="border-top: 1px solid rgb(35, 35, 32); padding: 24px 0px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">No management you don't need</span><span style="font-size: 17px; line-height: 1.6; color: rgb(181, 181, 173);">If someone in-house can spend twenty minutes a day on the account, do that — it is cheaper and the skill stays with you. If nobody can, we'll operate it for you at a fixed monthly, priced to the work.</span></div>
+        <div style="border-top: 1px solid rgb(35, 35, 32); padding: 24px 0px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">No management you don't need</span><span style="font-size: 17px; line-height: 1.6; color: rgb(181, 181, 173);">If someone in-house can spend twenty minutes a day on the account, do that: it is cheaper and the skill stays with you. If nobody can, we'll operate it for you at a fixed monthly, priced to the work.</span></div>
         <div style="border-top: 1px solid rgb(35, 35, 32); padding: 24px 0px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">No ownership of your assets</span><span style="font-size: 17px; line-height: 1.6; color: rgb(181, 181, 173);">Account, pixel, audiences and creative files live in your Business Manager from hour one.</span></div>
         <div style="border-top: 1px solid rgb(35, 35, 32); border-bottom: 1px solid rgb(35, 35, 32); padding: 24px 0px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 20px; font-weight: 600; letter-spacing: -0.02em;">No gated knowledge</span><span style="font-size: 17px; line-height: 1.6; color: rgb(181, 181, 173);">Every guide, price and margin is on the open site. If you can run it yourself from what's published, do that.</span></div>
       </div>
@@ -776,7 +776,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
       <span>Growth systems built with AI and technology. Ours runs at seven.</span>
     </div>
   </div></footer></div></div>
-<script src="/site.js?v=2223e5ad" defer></script>
+<script src="/site.js?v=32d58b93" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

@@ -6,7 +6,7 @@
    Unlike the rest of the tooling this needs Playwright, because the cards are
    rendered from HTML in a real browser to get Inter Tight and the exact brand
    colours rather than approximating both. It is not part of check.js and does
-   not run on a normal build — run it when a headline changes:
+   not run on a normal build: run it when a headline changes:
 
      node tools/build-og.js
 
@@ -102,7 +102,7 @@ function card({ headline, support }) {
   fs.mkdirSync(OUT, { recursive: true });
   /* Named pages rebuild just those cards; no arguments rebuilds all of them.
      A card is baked from its page's h1 and meta description, so after editing
-     either you only need that page — regenerating all 85 churns ~4MB of jpeg
+     either you only need that page: regenerating all 85 churns ~4MB of jpeg
      for nothing. Accepts "pricing" or "pricing.html". */
   const only = process.argv.slice(2).map((a) => a.replace(/\.html$/, '') + '.html');
   const files = fs.readdirSync(ROOT)
@@ -144,5 +144,5 @@ function card({ headline, support }) {
 
   await browser.close();
   const total = fs.readdirSync(OUT).reduce((n, f) => n + fs.statSync(path.join(OUT, f)).size, 0);
-  console.log(`wrote ${files.length} cards to og/ — ${Math.round(total / 1024)}KB total`);
+  console.log(`wrote ${files.length} cards to og/: ${Math.round(total / 1024)}KB total`);
 })();

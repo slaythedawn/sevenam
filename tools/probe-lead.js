@@ -21,7 +21,7 @@
    usable from CI, where a non-zero exit is what raises the alarm.
 
    It deliberately does not try to name the cause from the response body. The
-   502 body is just {"ok":false,"error":"delivery_failed"} — the provider's
+   502 body is just {"ok":false,"error":"delivery_failed"}: the provider's
    message is logged server-side and never sent to the client, which is right,
    since the client is the public. So the causes below are a checklist to read,
    not something matched against what came back. */

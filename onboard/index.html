@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Client onboarding — Sevenam</title>
+<title>Client onboarding: Sevenam</title>
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
@@ -126,7 +126,7 @@
           <li>Your average order value and rough gross margin</li>
           <li>Access to your Meta Business Manager</li>
         </ul>
-        <p style="margin:12px 0 0">The numbers section matters most — it's how we work out what a
+        <p style="margin:12px 0 0">The numbers section matters most: it's how we work out what a
         customer can cost you <b>before</b> we spend anything. If you don't know a figure exactly,
         estimate it. An honest guess we know is a guess is far more useful than a confident wrong number.</p>
       </div>
@@ -166,7 +166,7 @@
     <section data-step="2" hidden>
       <h2>The numbers</h2>
       <p class="sec-why">The most important section. We never ask you to guess a target cost per
-        customer — we work it out from these, and show you the maths as you type.</p>
+        customer: we work it out from these, and show you the maths as you type.</p>
       <div class="row">
         <div class="f"><label>Average order value</label>
           <p class="why">Or average deal size.</p>
@@ -182,10 +182,10 @@
         <p class="why">Roughly how many times in 12 months, on average.</p>
         <input type="number" name="repeat_purchases" min="0" step="any" data-calc></div>
       <div class="f"><label>How long can you wait to earn back what a customer costs?</label>
-        <p class="why">A cashflow limit, not a maths one — and usually what really caps spend.</p>
+        <p class="why">A cashflow limit, not a maths one, and usually what really caps spend.</p>
         <select name="payback_window" data-req>
           <option value="">Choose one</option>
-          <option>Immediately — the first sale must pay for itself</option>
+          <option>Immediately: the first sale must pay for itself</option>
           <option>Within 30 days</option>
           <option>Within 90 days</option>
           <option>Longer than 90 days</option>
@@ -206,7 +206,7 @@
 
       <div class="calc" id="calc">
         <h3>What this means</h3>
-        <p class="sub">Updates as you type. Nothing here is fixed — we'll confirm it with you in writing.</p>
+        <p class="sub">Updates as you type. Nothing here is fixed: we'll confirm it with you in writing.</p>
         <div id="calcOut"><p class="calc-empty">Fill in order value, margin and profit share to see the numbers.</p></div>
       </div>
 
@@ -287,7 +287,7 @@
         <label class="chk"><input type="checkbox" name="asset_brand" value="yes">Brand guidelines, fonts, logos</label>
       </div>
       <div class="f"><label>Can you supply customer footage or testimonials?</label>
-        <p class="why">Usually the best-performing format, and the slowest to source — so we ask early.</p>
+        <p class="why">Usually the best-performing format, and the slowest to source, so we ask early.</p>
         <select name="can_supply_ugc" data-req>
           <option value="">Choose one</option><option>Yes, readily</option>
           <option>Possibly, with notice</option><option>No</option>
@@ -303,7 +303,7 @@
       <h2>Constraints</h2>
       <p class="sec-why">These change what can actually be built, so they're worth getting exactly right.</p>
       <div class="f"><label>Does your advertising relate to any of these?</label>
-        <p class="why">Meta restricts targeting for these categories — it changes what we can build.</p>
+        <p class="why">Meta restricts targeting for these categories: it changes what we can build.</p>
         <select name="special_category" data-req>
           <option value="">Choose one</option><option>None of these</option>
           <option>Housing or property</option><option>Employment or jobs</option>
@@ -329,10 +329,10 @@
       <div class="f"><label>Is a Meta pixel or Conversions API installed?</label>
         <select name="pixel_installed" data-req>
           <option value="">Choose one</option><option>Yes, both</option><option>Pixel only</option>
-          <option>Not sure</option><option>No</option><option>Not applicable — app install</option>
+          <option>Not sure</option><option>No</option><option>Not applicable: app install</option>
         </select></div>
       <div class="f"><label>Which action counts as success?</label>
-        <p class="why">Purchase, lead, booking, signup — the one that matters most.</p>
+        <p class="why">Purchase, lead, booking, signup: the one that matters most.</p>
         <input type="text" name="success_event" data-req></div>
       <div class="f"><label>What's your source of truth for sales?</label>
         <p class="why">Meta's numbers will disagree with yours. Better to agree now which one settles it.</p>
@@ -365,7 +365,7 @@
       <div class="f">
         <label class="chk"><input type="checkbox" name="access_granted" value="yes">
           I've granted partner access</label>
-        <p class="why">We'll verify it automatically and tell you if anything's missing — partial
+        <p class="why">We'll verify it automatically and tell you if anything's missing: partial
           access is normal, so don't worry about getting it perfect.</p>
       </div>
       <div class="f"><label>Your Business Manager ID <span class="opt">Optional</span></label>
@@ -394,7 +394,7 @@
         <select name="approval_preference" data-req>
           <option value="">Choose one</option><option>Every ad before it runs</option>
           <option>Budget changes and new campaigns</option>
-          <option>The plan only — then trust us to run it</option>
+          <option>The plan only, then trust us to run it</option>
         </select></div>
       <div class="f"><label>What would make this obviously worth it in 90 days?</label>
         <p class="why">In your words. We'll read it back at every review.</p>
@@ -435,7 +435,7 @@
   /* ---- draft persistence -------------------------------------------------
      Kept in the visitor's own browser, keyed by their link token. No account,
      no login, no server round trip. Per-browser and per-device by nature, so
-     starting on a laptop and finishing on a phone will not carry across —
+     starting on a laptop and finishing on a phone will not carry across:
      acceptable for a form of this length, where returning on the same device
      is the common case. Every accessor is guarded: private windows and
      blocked site data both throw rather than returning empty. */
@@ -529,7 +529,7 @@
   /* ---- the derivation ----------------------------------------------------
      Shown live so the client watches their own target compute, rather than
      being handed a number to take on trust. Mirrors the maths in
-     templates/intake-form.md — change both together. */
+     templates/intake-form.md: change both together. */
   function num(n){ var v=parseFloat((form.elements[n]||{}).value); return isFinite(v)?v:0; }
   function money(v){ return '$'+v.toLocaleString(undefined,{maximumFractionDigits:0}); }
   function recalc(){
@@ -550,7 +550,7 @@
     var h='';
     h+=row('Profit per sale',money(contribution));
     if(repeat>1) h+=row('Profit over 12 months',money(lifetime));
-    h+=row('Break-even — above this you lose money',money(contribution));
+    h+=row('Break-even: above this you lose money',money(contribution));
     h+=row('Target cost per customer',money(target),true);
     if(isLead&&close>0){
       h+=row('Which means a lead is worth',money(contribution*close));
@@ -559,7 +559,7 @@
     h+=row('Break-even ROAS',roas.toFixed(2)+'x');
 
     /* Volume check: Meta needs roughly 50 optimisation events per ad set per
-       week to leave the learning phase. Stated neutrally — it is a structural
+       week to leave the learning phase. Stated neutrally: it is a structural
        conversation, not a verdict on the client. */
     var budget=num('monthly_budget');
     var optCost=(isLead&&close>0)?target*close:target;
@@ -604,7 +604,7 @@
         sent=true;
         if(partial){
           done('Saved. Come back to this same link whenever you’re ready and your answers '+
-               'will still be here — Josh will follow up in the meantime.','Progress saved');
+               'will still be here: Josh will follow up in the meantime.','Progress saved');
         } else {
           wipe();
           done();
@@ -613,7 +613,7 @@
       .catch(function(){
         if(btn){ btn.disabled=false; btn.textContent='Send it through'; }
         err.hidden=false;
-        err.textContent='That didn’t go through. Your answers are still saved here — '+
+        err.textContent='That didn’t go through. Your answers are still saved here: '+
           'please try again in a moment.';
       });
   }
@@ -626,7 +626,7 @@
      reached.
 
      sendBeacon rather than fetch, because an ordinary request is cancelled
-     during unload — losing exactly the people being measured. Fires once, only
+     during unload: losing exactly the people being measured. Fires once, only
      for somebody who started and has not submitted. */
   var beaconSent = false;
   function beaconDropOff(){

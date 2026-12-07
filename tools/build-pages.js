@@ -37,7 +37,7 @@ function write() {
 }
 
 /* The 18 hand-authored pages carry their own script tag, so generating the 49
-   is not enough — a hash that only lands on generated pages leaves exactly the
+   is not enough: a hash that only lands on generated pages leaves exactly the
    stale-cache hole this is here to close. Restamp every page from the current
    file, hand-authored included. */
 /* The depth layer, injected into every page including the 18 hand-authored
@@ -79,7 +79,7 @@ function allPages() {
 
 /* lastmod, from git rather than mtime: every generated page is rewritten on
    every build, so mtime would tell search engines all 68 pages changed each
-   time we touch one — which is exactly the signal that gets lastmod ignored.
+   time we touch one, which is exactly the signal that gets lastmod ignored.
    A file with uncommitted edits is dated today, since it is about to ship. */
 function lastmodFor(file) {
   const today = new Date().toISOString().slice(0, 10);
@@ -88,7 +88,7 @@ function lastmodFor(file) {
       { cwd: ROOT, encoding: 'utf8' });
     /* A site.js edit re-stamps the cache-busting query on all 68 pages. Those
        bytes did change, but dating every page "today" every time one script
-       moves is the exact signal that gets lastmod discounted — so a page whose
+       moves is the exact signal that gets lastmod discounted, so a page whose
        only change is the stamp keeps the date of its last real edit. */
     const real = diff.split('\n').filter(l =>
       (l.startsWith('+') || l.startsWith('-')) &&
@@ -115,7 +115,7 @@ function writeSitemap(paths) {
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + '\n</urlset>\n');
 }
 
-/* Drop 302s for any page that now exists — a redirect would shadow the real file. */
+/* Drop 302s for any page that now exists: a redirect would shadow the real file. */
 function pruneRedirects(paths) {
   const file = path.join(ROOT, 'vercel.json');
   const cfg = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -127,7 +127,7 @@ function pruneRedirects(paths) {
 }
 
 /* Vercel Web Analytics. The site has no build step and no package.json, so the
-   script tag is the only route in — stamped onto every page here rather than
+   script tag is the only route in: stamped onto every page here rather than
    pasted into 85 files by hand.
 
    It goes AFTER the site.js tag, never before: layout.js lifts the footer as
@@ -162,7 +162,7 @@ const pruned = pruneRedirects(paths);
 console.log(`generated ${written.length} pages`);
 console.log(`site now has ${paths.length} pages`);
 console.log(`removed ${pruned} placeholder redirects`);
-console.log(`site.js stamped ${stamped.src} — ${stamped.changed} page(s) updated`);
+console.log(`site.js stamped ${stamped.src}: ${stamped.changed} page(s) updated`);
 console.log(`theme injected into ${themed} page(s)`);
 console.log(`analytics stamped onto ${analytics} page(s)`);
 console.log(`llms.txt lists ${llms} page(s)`);

@@ -1,7 +1,7 @@
 # Build list
 
 Written 7 December 2026, from terms measured and SERP-checked this week. Supersedes
-nothing in `CLAUDE.md` — it is the queue, not the rules.
+nothing in `CLAUDE.md`: it is the queue, not the rules.
 
 **The rule that governs every line below.** Volume and difficulty pick candidates; the
 SERP decides. Ahrefs difficulty has now understated real competition **seven times out
@@ -13,7 +13,7 @@ that returns empty, run WebSearch before concluding anything.
 
 ---
 
-## Tier 1 — verified winnable, build these
+## Tier 1: verified winnable, build these
 
 Each has a SERP check on record showing a domain near ours actually placing.
 
@@ -26,14 +26,14 @@ Each has a SERP check on record showing a domain near ours actually placing.
 
 **`adwords-agency` and `google-ads-consultant` are the two best builds available.**
 `adwords agency` is the legacy term, which is why it is softer than `google ads agency`
-(4,300, **DR 35 floor — walled**) while carrying a $14 CPC. `google ads consultant` has
+(4,300, **DR 35 floor: walled**) while carrying a $14 CPC. `google ads consultant` has
 Google's own support pages at #2 and #10 and Upwork at #7, so three slots are
 institutional and the rest are small domains.
 
 **Two implementation notes, both load-bearing.**
 
 1. Google Ads pages are advertising pages, so they keep the original `SUPPORT`. But
-   `OWNERSHIP` names the **Business Manager, ad account and pixel** — Meta assets. A
+   `OWNERSHIP` names the **Business Manager, ad account and pixel**: Meta assets. A
    search page needs its own variant naming the Google Ads account, conversion tracking
    and the tag. Add `OWNERSHIP_SEARCH` to `services.js` alongside `OWNERSHIP_BROAD` and
    put the new slugs in the explicit list, or they ship describing the wrong assets.
@@ -43,7 +43,7 @@ institutional and the rest are small domains.
 
 ---
 
-## Tier 2 — verify, then build
+## Tier 2: verify, then build
 
 Real volume, no SERP check yet. **Do not write any of these before checking.**
 
@@ -63,29 +63,29 @@ the start of a city set**, and the Sydney result answers whether the pattern wor
 
 ---
 
-## Tier 3 — support pages, after Tier 1
+## Tier 3: support pages, after Tier 1
 
 Informational pages that feed the money pages. Small heads, usable tails, and the
 `/gst-on-facebook-advertising` precedent says thin competition beats big volume.
 
-- `google ads cost australia` — 100, TP **400**
-- `how much do google ads cost` — 100, TP **450**
-- `google ads audit` — 100, difficulty 0
-- `google ads management cost` — 70
+- `google ads cost australia`, 100, TP **400**
+- `how much do google ads cost`, 100, TP **450**
+- `google ads audit`, 100, difficulty 0
+- `google ads management cost`, 70
 
 Fold these into one cost page rather than four thin ones, the way
 `/facebook-ads-cost-australia` already works, and give it the `COMPUTE` calculator
-treatment — that needs an entry in **both** `layout.js` and `site.js`, and the no-JS
+treatment: that needs an entry in **both** `layout.js` and `site.js`, and the no-JS
 diff test run after.
 
 ---
 
-## Tier 4 — the listings, which outrank everything above
+## Tier 4: the listings, which outrank everything above
 
 Full table with verified authority in `DIRECTORIES.md`. Short version: the SERPs for
-the terms buyers actually use are **held by directories, not agencies** — Clutch DR 91,
+the terms buyers actually use are **held by directories, not agencies**: Clutch DR 91,
 Semrush Agency Partners DR 92, DesignRush DR 90, the National AI Centre DR 85, Sortlist
-DR 81, DAN DR 76, Twine DR 74 — and `sandlabs.com.au` reaches DR 25 on 418 referring
+DR 81, DAN DR 76, Twine DR 74, and `sandlabs.com.au` reaches DR 25 on 418 referring
 domains while this domain sits at **0.3 on 415**. A form each.
 
 **This is the highest-return work on the page and none of it is a page.** Start with
@@ -103,7 +103,7 @@ the National AI Centre nomination: free, `.gov.au`, DR 85, needs the ABN.
 | seo agency | 7,300 | Every organic result DR 52–92. |
 | google ads management | 2,700 | Difficulty 61. |
 | ai agents | 2,600 | Difficulty 79. |
-| ai automation | 1,700 | Definitional — Microsoft, AWS, Zapier. |
+| ai automation | 1,700 | Definitional: Microsoft, AWS, Zapier. |
 | ai agency australia | 350 | SERP is **all directories**. Get listed instead. |
 | ai consultant australia | 150 | No measured SERP. |
 | content automation | 80 | **Traffic potential 0.** |
@@ -113,20 +113,20 @@ the National AI Centre nomination: free, `.gov.au`, DR 85, needs the ABN.
 | ai agency directory | 0 | Same. Do not build a directory of our own. |
 
 **The whole content-automation cluster is about 920 a month against about 9,650 for
-paid ads** — and roughly 6,200 of that paid-ads figure sits behind the wall above. It
+paid ads**, and roughly 6,200 of that paid-ads figure sits behind the wall above. It
 stays positioning, not a page, exactly as `CLAUDE.md` already says.
 
 ---
 
 ## Positioning
 
-- **Homepage headline** — done: *"Ads, content, AI systems, and advice."* Four nouns,
+- **Homepage headline**: done: *"Ads, content, AI systems, and advice."* Four nouns,
   one per line of the business, growth carried by the eyebrow above it.
 - **`/services`** needs paid search added as a line, and the Google Ads builds linked
   from it. It is the only page that describes the whole range.
 - **`/paid-ads`** should name search alongside Meta and TikTok once the Google pages
   exist, or the range page and the ads page disagree.
-- **Internal links** — several pages predate the repositioning and route everything to
+- **Internal links**: several pages predate the repositioning and route everything to
   Meta. `/ai-marketing-agency` was fixed; check the rest before writing new copy.
 - **`og:` pairs** are not compared to `<title>` by `check.js`. Any title change here is
   a hand edit of the `og:` pair on the same commit.
@@ -139,4 +139,4 @@ stays positioning, not a page, exactly as `CLAUDE.md` already says.
 4. The Google Ads cost page, with its calculator in both files.
 5. `/best-ai-seo-agencies`, under the three rules in `DIRECTORIES.md`.
 
-Deploy, confirm live, **then** `node tools/indexnow.js` — never before.
+Deploy, confirm live, **then** `node tools/indexnow.js`: never before.

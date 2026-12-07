@@ -17,7 +17,7 @@ function esc(s) {
 let html = fs.readFileSync(FILE, 'utf8');
 
 if (html.includes('data-pricing-faq')) {
-  console.log('pricing FAQ already present — nothing to do');
+  console.log('pricing FAQ already present: nothing to do');
   process.exit(0);
 }
 

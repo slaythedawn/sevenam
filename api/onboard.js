@@ -1,27 +1,27 @@
 /* Receives a client onboarding intake from /onboard and delivers it to Josh.
 
-   Sibling of api/lead.js and deliberately built the same way — no dependencies,
-   global fetch, module.exports — so the repository's no-build-step rule holds.
+   Sibling of api/lead.js and deliberately built the same way: no dependencies,
+   global fetch, module.exports, so the repository's no-build-step rule holds.
 
    Two things make it different from a lead:
 
    1. It arrives with a token. Each client gets their own link
       (/onboard?c=<token>), the token rides along with the submission, and it is
       how a set of answers is matched to the deal it belongs to. The token is an
-      unguessable identifier, not authentication — it protects against a stray
+      unguessable identifier, not authentication: it protects against a stray
       submission being unattributable, not against a determined attacker. There
       is nothing here worth attacking: the form only collects, it never displays.
 
    2. It can arrive unfinished. The form has a "finish later" button, because
       section 2 asks for margin and close rate and most people do not have those
-      to hand. A partial submission is a useful signal — it says which section
-      they reached — so it is delivered rather than dropped, flagged clearly so
+      to hand. A partial submission is a useful signal, it says which section
+      they reached, so it is delivered rather than dropped, flagged clearly so
       it is never mistaken for a completed intake.
 
    Delivery order, all set in the Vercel project and never in the repo:
 
      RESEND_API_KEY    send as email through Resend
-     ONBOARD_TO        recipient. Falls back to LEAD_TO. Required for email —
+     ONBOARD_TO        recipient. Falls back to LEAD_TO. Required for email:
                        no default, because this repository is public
      ONBOARD_WEBHOOK   POST as JSON instead. Falls back to LEAD_WEBHOOK
      LEAD_FROM         sender, shared with the lead function
@@ -110,7 +110,7 @@ const META = [['token', 'Token'], ['partial', 'Partial'],
 /* The same derivation the form shows the client, recomputed here so the
    delivered intake carries the numbers rather than depending on what the
    browser happened to render. Mirrors templates/intake-form.md in the ops
-   repo — change both together. */
+   repo: change both together. */
 function derive(d) {
   const n = (k) => { const v = parseFloat(d[k]); return isFinite(v) ? v : 0; };
   const aov = n('aov'), margin = n('gross_margin') / 100, share = n('profit_share') / 100;
@@ -135,14 +135,14 @@ function derive(d) {
   }
   if (budget > 0) {
     /* Divide by whatever Meta will actually optimise to. For a lead-gen
-       account that is the lead, not the closed customer — using cost per
+       account that is the lead, not the closed customer: using cost per
        customer here understates weekly volume by the close rate and would
        wrongly flag a viable account as too small to learn. */
     const optimised_cost = out.target_cpl || target;
     out.conversions_per_week = (budget / optimised_cost) / 4.33;
     /* An ad set needs roughly 50 optimisation events a week to leave the
        learning phase. Below that the structure cannot stabilise, and no
-       amount of skill fixes it — so it is flagged before the engagement
+       amount of skill fixes it, so it is flagged before the engagement
        starts rather than discovered a month in. */
     out.below_learning_threshold = out.conversions_per_week < 50;
   }
@@ -152,7 +152,7 @@ function derive(d) {
 const money = (v) => '$' + Math.round(v).toLocaleString('en-AU');
 
 /* Checkboxes post the literal string "yes". Fine as a wire value, scruffy in a
-   document someone reads — so it is capitalised at the point of display only. */
+   document someone reads, so it is capitalised at the point of display only. */
 const pretty = (v) => (v === 'yes' ? 'Yes' : String(v));
 
 function deriveLines(x) {
@@ -175,7 +175,7 @@ function deriveLines(x) {
 function textOf(d) {
   const parts = [];
   if (d.partial === 'yes') {
-    parts.push('*** UNFINISHED — they stopped at section ' + (d.section_reached || '?') +
+    parts.push('*** UNFINISHED: they stopped at section ' + (d.section_reached || '?') +
       ' of 10 and asked to finish later. ***\n');
   }
   const x = derive(d);
@@ -218,20 +218,20 @@ function htmlOf(d) {
       H.push('<tr><td style="padding:3px 18px 3px 0;color:#C9C9C2">Conversions / week</td>' +
         '<td style="color:' + (x.below_learning_threshold ? '#FF6B5A' : '#F7F7F5') + '"><strong>' +
         x.conversions_per_week.toFixed(1) +
-        (x.below_learning_threshold ? ' — below the ~50/wk learning threshold' : '') +
+        (x.below_learning_threshold ? ': below the ~50/wk learning threshold' : '') +
         '</strong></td></tr>');
     }
     H.push('</table></div>');
   }
   /* Every cell states its own colour. Tables do not inherit colour in quirks
-     mode, which plenty of email clients still render in — the derived panel
+     mode, which plenty of email clients still render in: the derived panel
      shipped once with near-black figures on its black card because the value
      cells relied on inheriting from the wrapper.
 
      ONE table for every section, with the section headings as full-width rows
      inside it. A table per section lets each one auto-size its label column to
      its own longest label, so the value column starts somewhere different in
-     every block — which is what shipped first and read as broken. */
+     every block, which is what shipped first and read as broken. */
   H.push('<table style="border-collapse:collapse;width:100%;max-width:640px">');
   SECTIONS.forEach(([title, fields]) => {
     const rows = fields.filter(([k]) => d[k]);
@@ -275,7 +275,7 @@ async function sendEmail(d) {
       from,
       to: [to],
       reply_to: d.contact_email || undefined,
-      subject: tag + ' — ' + who,
+      subject: tag + ': ' + who,
       text: textOf(d),
       html: htmlOf(d),
     }),
@@ -296,7 +296,7 @@ module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
 
   /* GET is a health check, not an error. Twice now, time has gone into
-     "is the key reaching production" and "am I looking at a stale build" —
+     "is the key reaching production" and "am I looking at a stale build":
      both answerable from a browser, so they should be.
 
      It reports which delivery route the running build would take and which
@@ -329,27 +329,27 @@ module.exports = async (req, res) => {
 
   /* Logged FIRST, before any check that could discard this. An earlier version
      ran the honeypot above this line, so a trapped submission returned 200 and
-     left no trace anywhere — the client saw a thank-you screen and the answers
+     left no trace anywhere: the client saw a thank-you screen and the answers
      were gone. Silent data loss with a success screen is the exact failure this
      form exists to prevent. Nothing gets dropped without a log line. */
   console.log('onboard:', JSON.stringify(Object.assign({}, d, { derived: derive(d) })));
 
-  /* A field no human sees and no human fills in — but browser autofill and
+  /* A field no human sees and no human fills in, but browser autofill and
      password managers do, which is how a real intake got eaten once. So a trip
      is no longer fatal on its own: a submission carrying a link token came from
      someone we sent that link to, so it is delivered with a flag rather than
-     discarded. Only an untokened trip — which is what an actual bot looks like,
-     since the form is not linked from anywhere — is dropped. */
+     discarded. Only an untokened trip, which is what an actual bot looks like,
+     since the form is not linked from anywhere: is dropped. */
   if (d.hp_leave_blank) {
     if (!d.token) {
       console.log('onboard: honeypot tripped with no token, dropped');
       return res.status(200).json({ ok: true });
     }
     console.log('onboard: honeypot tripped but token present, delivering flagged');
-    d.suspected_bot = 'yes — honeypot filled, likely autofill';
+    d.suspected_bot = 'yes: honeypot filled, likely autofill';
   }
 
-  /* A partial is allowed to be sparse — that is the entire point of it. A
+  /* A partial is allowed to be sparse: that is the entire point of it. A
      finished intake is held to the fields every later decision depends on. */
   if (d.partial !== 'yes') {
     if (!d.business_name) return res.status(400).json({ ok: false, error: 'business_name_required' });
@@ -357,7 +357,7 @@ module.exports = async (req, res) => {
       return res.status(400).json({ ok: false, error: 'email_required' });
     }
   } else if (!d.business_name && !d.contact_email && !d.token) {
-    /* Nothing identifying at all — no way to attribute it, so nothing to send. */
+    /* Nothing identifying at all: no way to attribute it, so nothing to send. */
     return res.status(400).json({ ok: false, error: 'nothing_to_save' });
   }
 

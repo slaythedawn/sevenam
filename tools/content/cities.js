@@ -1,5 +1,5 @@
 /* City pages. Built from the Sydney template's structure, but each one argues a
-   different point — near-duplicate city pages are a ranking liability, not a win. */
+   different point: near-duplicate city pages are a ranking liability, not a win. */
 
 const CITIES = [
   {
@@ -8,7 +8,7 @@ const CITIES = [
     lead: "Australia's most crowded auction, and the one where creative fatigue shows up first.",
     costH2: 'Why Melbourne accounts fatigue faster.',
     costParas: [
-      "Melbourne carries the densest concentration of retail and fashion advertisers in the country, and they are largely chasing the same audiences with the same seasonal calendar. The practical effect is that a winning ad has a shorter useful life here than almost anywhere else — frequency climbs, CPMs follow, and the creative that carried you through autumn stops working in a fortnight.",
+      "Melbourne carries the densest concentration of retail and fashion advertisers in the country, and they are largely chasing the same audiences with the same seasonal calendar. The practical effect is that a winning ad has a shorter useful life here than almost anywhere else: frequency climbs, CPMs follow, and the creative that carried you through autumn stops working in a fortnight.",
       "That makes production volume, not targeting, the thing that decides your year. An account being fed two new concepts a month cannot outrun fatigue in this market, no matter how the campaigns are structured.",
     ],
     costItems: [
@@ -31,7 +31,7 @@ const CITIES = [
     localH2: 'Local, but not a local agency.',
     localParas: [
       "You do not need someone in your postcode to buy media. The auction does not know where your agency sits, and neither does your customer. What you do need is somebody who reads the account properly and acts on it the same day.",
-      "Everything is built inside your own Business Manager — the account, the pixel, the audiences, the creative files. If we stop working together, none of it moves.",
+      "Everything is built inside your own Business Manager: the account, the pixel, the audiences, the creative files. If we stop working together, none of it moves.",
     ],
     localItems: [
       'Your ad account, your pixel, your creative library. Always.',
@@ -40,9 +40,9 @@ const CITIES = [
     ],
     faqs: [
       { q: 'Are you a Facebook ads agency in Melbourne?', a: "We are not an agency at all, and we are based in Sydney. We install the system on your own ad account and the decisions land first thing in your morning. Most of the businesses we work with we have never met in person, and it has never been the thing that mattered." },
-      { q: 'Is Melbourne more expensive to advertise in?', a: "Media costs are set by the auction you are actually competing in, not by your postcode — a Melbourne fashion brand and a Sydney fashion brand bidding for the same national audience see much the same CPMs. What differs here is the density of advertisers on the same seasonal peaks, which is a creative volume problem more than a cost problem." },
+      { q: 'Is Melbourne more expensive to advertise in?', a: "Media costs are set by the auction you are actually competing in, not by your postcode: a Melbourne fashion brand and a Sydney fashion brand bidding for the same national audience see much the same CPMs. What differs here is the density of advertisers on the same seasonal peaks, which is a creative volume problem more than a cost problem." },
       { q: 'Our agency charges a percentage of spend. Is that standard?', a: "It is common, and it is worth seeing in dollars rather than percent. Put your monthly spend into the fee calculator and look at the annual figure, then at what it becomes the next time you double the budget for the same work." },
-      { q: 'Do we need someone in-house to run this?', a: "Someone needs about a minute each morning to approve the day's decisions — usually a founder, a marketing coordinator or an ecommerce manager. If nobody can, we quote the end-to-end option instead and do the execution ourselves." },
+      { q: 'Do we need someone in-house to run this?', a: "Someone needs about a minute each morning to approve the day's decisions: usually a founder, a marketing coordinator or an ecommerce manager. If nobody can, we quote the end-to-end option instead and do the execution ourselves." },
       { q: 'How quickly would we see anything change?', a: "The account check takes five days and tells you what is actually wrong. The setup runs four weeks. Daily decisions start from the moment the system is reading a clean account, which is usually inside the first fortnight." },
     ],
     closing: { h2: 'Start with a conversation about your Melbourne account.', p: "Fifteen minutes with Josh, no pitch. Usually enough to work out which two or three things are worth looking at first, and what a proper look would involve." },
@@ -54,7 +54,7 @@ const CITIES = [
     costH2: 'What Brisbane advertisers are actually paying for.',
     costParas: [
       "Brisbane has fewer specialist media buyers per advertiser than Sydney or Melbourne, which sounds like an advantage until you look at what fills the gap: generalist digital agencies running Meta as one line item among six, on a retainer that has not been re-examined in two years.",
-      "The cost of that is rarely the fee itself. It is the decisions nobody made — the ad set left running eleven days past the point the numbers turned, the creative concept nobody replaced because it was not anybody's job that week.",
+      "The cost of that is rarely the fee itself. It is the decisions nobody made: the ad set left running eleven days past the point the numbers turned, the creative concept nobody replaced because it was not anybody's job that week.",
     ],
     costItems: [
       'Meta is often one service among many, and gets a fraction of the attention.',
@@ -88,7 +88,7 @@ const CITIES = [
       { q: 'We are with a digital agency that also does SEO and web. Is that a problem?', a: "Not necessarily, but it is worth checking how many hours a month actually go into the ad account, and who makes the call when performance turns on a Tuesday. Generalist agencies are usually fine at build and campaign setup, and structurally bad at daily decisions." },
       { q: 'What spend does this start making sense at?', a: "Around ten thousand a month in media. Below that there is not enough daily volume for a daily decision to be worth making, and we will tell you so rather than sell you the setup." },
       { q: 'Do you work with trades and home services?', a: "Yes. Lead quality matters more than lead volume there, so the decisions are built around booked jobs and cost per qualified enquiry rather than cost per form fill." },
-      { q: 'What happens to the work if we stop?', a: "It stays. Everything is in your Business Manager from the first hour — you keep the account, the pixel, the audiences and every creative file we produced." },
+      { q: 'What happens to the work if we stop?', a: "It stays. Everything is in your Business Manager from the first hour: you keep the account, the pixel, the audiences and every creative file we produced." },
     ],
     closing: { h2: 'Start with a conversation about your Brisbane account.', p: "Fifteen minutes with Josh, no pitch. Enough to work out what is worth digging into, whether or not you do anything about it with us." },
   },
@@ -104,13 +104,13 @@ const CITIES = [
     costItems: [
       'East coast agencies are effectively offline for half your working day.',
       'A one-day decision lag is a real cost at any serious spend level.',
-      'Your 7am is your 7am — the decisions are written to your clock.',
+      'Your 7am is your 7am: the decisions are written to your clock.',
       'Approving takes about a minute, from a phone, before the office opens.',
     ],
     whoH2: 'Who this suits in Perth.',
     whoParas: [
       "WA businesses that have felt the east coast lag and want the account decided locally without hiring a full in-house team to do it.",
-      "We are based in Sydney and work nationally. The system removes the part of the relationship that timezone actually breaks — the daily decision.",
+      "We are based in Sydney and work nationally. The system removes the part of the relationship that timezone actually breaks: the daily decision.",
     ],
     whoItems: [
       'Ecommerce and DTC brands shipping nationally from WA.',
@@ -132,7 +132,7 @@ const CITIES = [
       { q: 'Are you a Facebook ads agency in Perth?', a: "No, we are based in Sydney, and the timezone is the reason the system exists in the shape it does. The decisions are written overnight and land at 7am your time, so you are never waiting on the east coast to wake up." },
       { q: 'Does the 7am timing follow WA time?', a: "Yes. The point of the system is that the day's decisions are ready before your working day starts, wherever that is." },
       { q: 'Is WA media more expensive?', a: "Not inherently. Some WA-specific audiences are thinner, which pushes frequency up faster at high spend, and that is a creative volume problem. The auction itself does not charge you extra for a postcode." },
-      { q: 'Who approves the decisions?', a: "Whoever you nominate — usually the founder or a marketing coordinator. It takes about a minute on a phone. If nobody in the business can, we quote the end-to-end option and do the execution ourselves." },
+      { q: 'Who approves the decisions?', a: "Whoever you nominate: usually the founder or a marketing coordinator. It takes about a minute on a phone. If nobody in the business can, we quote the end-to-end option and do the execution ourselves." },
       { q: 'Can we keep our current agency for creative?', a: "Yes, and some accounts do exactly that. We will tell you plainly if we think the creative supply is the constraint, but the system does not require you to move anything you are happy with." },
     ],
     closing: { h2: 'Start with a conversation about your Perth account.', p: "Fifteen minutes with Josh, no pitch. Usually enough to work out which two or three things are worth looking at first, and what a proper look would involve." },
@@ -175,7 +175,7 @@ const CITIES = [
     ],
     faqs: [
       { q: 'Are you a Facebook ads agency in Adelaide?', a: "No, we are based in Sydney and work nationally. The system runs on your own account and the decisions land at 7am in your morning." },
-      { q: 'Is our spend big enough?', a: "If you are consistently past about ten thousand a month in media, yes. Below that we will say so — there is not enough daily volume for the system to earn its keep, and we would rather tell you than sell you the setup." },
+      { q: 'Is our spend big enough?', a: "If you are consistently past about ten thousand a month in media, yes. Below that we will say so: there is not enough daily volume for the system to earn its keep, and we would rather tell you than sell you the setup." },
       { q: 'How is this cheaper than an agency?', a: "It may not be, and we would not lead with that. What it is, is fixed: the setup fee is quoted in writing and the monthly does not move when your budget does. Whether that is cheaper depends on what you are paying now, which the fee calculator will show you in about a minute." },
       { q: 'Do you understand the South Australian market?', a: "We understand the account. The auction, the creative constraint and the decision lag behave the same way in Adelaide as everywhere else, and your customers are usually national anyway." },
       { q: 'What is the first step?', a: "The account check: five days, a straight read on what the account is actually doing, and a written list of what would change. Plenty of them end with us saying you do not need us." },
@@ -222,7 +222,7 @@ const CITIES = [
       { q: 'Are you a Facebook ads agency in Canberra?', a: "No, we are based in Sydney and work nationally. The system runs on your own ad account and the daily decisions land at 7am." },
       { q: 'Does this work for B2B and long sales cycles?', a: "Yes, with the measurement built around qualified enquiries rather than in-platform conversions. The honest caveat is that the feedback loop is slower, so decisions lean harder on leading indicators and creative testing than on daily conversion counts." },
       { q: 'Our audience is tiny. Is Meta even right for us?', a: "Sometimes not, and we will say so. Where it does work, the answer is usually fewer audiences and far more creative, because frequency rather than reach is what is holding the account back." },
-      { q: 'Can we own the account for procurement reasons?', a: "You already do — everything is built in your own Business Manager from the first hour. That is the default, not an option we charge for." },
+      { q: 'Can we own the account for procurement reasons?', a: "You already do: everything is built in your own Business Manager from the first hour. That is the default, not an option we charge for." },
       { q: 'What does the reporting look like?', a: "Plain English, with the numbers behind each decision attached. It is written so somebody who has never opened Ads Manager can follow why a change was made." },
     ],
     closing: { h2: 'Start with a conversation about your Canberra account.', p: "Fifteen minutes with Josh, no pitch. Enough to talk through whether Meta is the right channel for what you are selling, and what would have to change for it to work." },
@@ -244,7 +244,7 @@ const CITIES = [
     ],
     whoH2: 'Who this suits on the Gold Coast.',
     whoParas: [
-      "Brands past the hobby stage and short of an in-house media team — where somebody can still approve a decision each morning but nobody has time to make it from scratch.",
+      "Brands past the hobby stage and short of an in-house media team: where somebody can still approve a decision each morning but nobody has time to make it from scratch.",
       "We work nationally from Sydney, on your own ad account.",
     ],
     whoItems: [
@@ -315,11 +315,11 @@ const CITIES = [
       { q: 'Can we do this without hiring anyone?', a: "Yes, provided somebody can spend about a minute a morning approving decisions. If nobody can, the end-to-end option exists and we quote it as a fixed monthly." },
       { q: 'What do we get if we stop?', a: "Everything. The account, the pixel, the audiences and every creative file are yours and were never anywhere else." },
     ],
-    closing: { h2: 'Start with a conversation about your Sunshine Coast account.', p: "Fifteen minutes with Josh, no pitch. Enough to work out whether this is worth buying at your spend — including if the answer is no." },
+    closing: { h2: 'Start with a conversation about your Sunshine Coast account.', p: "Fifteen minutes with Josh, no pitch. Enough to work out whether this is worth buying at your spend, including if the answer is no." },
   },
 ];
 
-const SUPPORT = "Sevenam installs a Meta advertising system on your own ad account and runs the technology that operates it — written decisions at 7am every morning telling you exactly what to do that day. One fixed setup fee, a fixed monthly, priced to the work.";
+const SUPPORT = "Sevenam installs a Meta advertising system on your own ad account and runs the technology that operates it: written decisions at 7am every morning telling you exactly what to do that day. One fixed setup fee, a fixed monthly, priced to the work.";
 
 const DM_CITIES = new Set(['Melbourne', 'Brisbane', 'Perth', 'Canberra']);
 
@@ -330,7 +330,7 @@ function build() {
     others.push({ href: '/facebook-ads-sydney', label: 'Sydney' });
     return {
       path: '/' + c.slug,
-      title: `Facebook Ads ${c.city} — A System You Own, Not a Retainer | Sevenam`,
+      title: `Facebook Ads ${c.city}: A System You Own, Not a Retainer | Sevenam`,
       description: `Meta advertising for ${c.city} businesses, run on your own ad account. Written decisions at 7am, a fixed fee priced to the work.`,
       eyebrow: c.eyebrow,
       h1: `Facebook Ads ${c.city}`,
@@ -345,7 +345,7 @@ function build() {
       pills: { label: 'Other cities', links: others },
       related: [
         /* Five cities also have a digital-marketing page. Linking the pair both
-           ways is the point of building them — a visitor on the paid-social page
+           ways is the point of building them: a visitor on the paid-social page
            who wanted the broader service should not have to go back to search. */
         ...(DM_CITIES.has(c.city) ? [{ href: '/digital-marketing-agency-' + c.city.toLowerCase(), title: 'Digital marketing ' + c.city, note: 'The broader service.' }] : []),
         { href: '/facebook-ads-agency', title: 'Facebook ads agency', note: 'Why you might not need one.' },

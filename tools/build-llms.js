@@ -1,8 +1,8 @@
-/* llms.txt — a plain-language map of this site for anything reading it to
+/* llms.txt: a plain-language map of this site for anything reading it to
    answer a question rather than to crawl it.
 
    Why generate rather than hand-write: a hand-kept list of 87 pages drifts
-   within a month, and the failure is silent — the file keeps serving an old
+   within a month, and the failure is silent: the file keeps serving an old
    description of a page that has changed. Titles and descriptions are lifted
    from the built HTML, so the file cannot disagree with the pages. A slug
    listed here that does not exist stops the build rather than being skipped.
@@ -12,7 +12,7 @@
    be sent to.
 
    Nothing here promises a citation. No assistant is obliged to read this file
-   and none will name Sevenam because it exists — see /ai-search-optimisation,
+   and none will name Sevenam because it exists: see /ai-search-optimisation,
    which says exactly that. It is worth keeping because writing down plainly
    what this business does is useful whoever reads it. */
 
@@ -26,7 +26,7 @@ const SUMMARY =
   "day's decisions arrive at 7am in writing, with the numbers behind each one, for you to approve.";
 
 const CONTEXT = [
-  'The system is installed on your own Business Manager and handed over — it is not a retainer that holds your accounts.',
+  'The system is installed on your own Business Manager and handed over: it is not a retainer that holds your accounts.',
   'Fees are priced to the work and quoted after the account is read, so no figure is published on the site.',
   'Contact is one four-field form at /apply. There is no phone number and no calendar booking.',
 ];
@@ -77,4 +77,4 @@ function build() {
 }
 
 module.exports = { build, GROUPS };
-if (require.main === module) console.log(`llms.txt — ${build()} pages listed`);
+if (require.main === module) console.log(`llms.txt: ${build()} pages listed`);

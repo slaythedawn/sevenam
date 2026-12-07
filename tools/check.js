@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-/* Pre-commit checks for the Sevenam site. No dependencies, no browser, no network —
+/* Pre-commit checks for the Sevenam site. No dependencies, no browser, no network:
    runs in about a second so there is no excuse to skip it.
 
    Run from the repo root:   node tools/check.js
    Exits non-zero on any failure, so CI fails the build.
 
-   What it does NOT cover: anything that needs a browser — the 7am hero sequence,
+   What it does NOT cover: anything that needs a browser: the 7am hero sequence,
    the FAQ accordion, the calculator, the quiz. Those still need a human to look.
    See "Verifying changes" in README.md. */
 const fs = require('fs');
@@ -15,7 +15,7 @@ const ROOT = path.join(__dirname, '..');
 const { checkDesign } = require('./check-design');
 /* Loading this proves theme.js parses. A stray backtick inside its template
    literal made it a syntax error once, build-pages.js died, and the pages kept
-   their previous theme — which looks exactly like a change that did not work. */
+   their previous theme, which looks exactly like a change that did not work. */
 const { THEME } = require('./theme');
 const drifts = [];
 const drift = (file, msg) => drifts.push(`${file}: ${msg}`);
@@ -103,14 +103,14 @@ for (const file of htmlFiles) {
      blank box and the link looks broken. */
   const og = html.match(/<meta property="og:image" content="([^"]+)"/);
   if (!og) {
-    fail(file, 'no og:image — a shared link renders as a bare box');
+    fail(file, 'no og:image: a shared link renders as a bare box');
   } else {
     const rel = og[1].replace(ORIGIN, '');
     if (!fs.existsSync(path.join(ROOT, rel.slice(1)))) fail(file, `og:image missing: ${rel}`);
   }
 
   /* Every internal link and asset must resolve. An href pointing at a file on
-     disk — an icon, the manifest — is an asset; anything else has to be a page. */
+     disk, an icon, the manifest, is an asset; anything else has to be a page. */
   const isAsset = (href) => href.startsWith('/img/') || href.startsWith('/og/')
     || /\.(js|json|webmanifest|xml|txt|svg|png|jpe?g|webp|ico)$/.test(href);
   for (const [, href] of html.matchAll(/href="(\/[^"#?]*)"/g)) {
@@ -120,7 +120,7 @@ for (const file of htmlFiles) {
       fail(file, `link to ${href}, which is not a page`);
     }
   }
-  /* Query strings are cache-busting stamps, not part of the path — strip one
+  /* Query strings are cache-busting stamps, not part of the path: strip one
      before resolving, or a stamped src silently stops being checked at all.
 
      `/_vercel/` is served by the platform at runtime and is not in the repo, so
@@ -135,12 +135,12 @@ for (const file of htmlFiles) {
 
   /* The site.js stamp must match the file actually on disk. A page carrying a
      stale hash is the bug this whole mechanism exists to prevent: the browser
-     keeps serving an old site.js against new HTML, and a JS-rendered block —
-     the /pricing-call email field, the /apply form — renders as an empty box
+     keeps serving an old site.js against new HTML, and a JS-rendered block:
+     the /pricing-call email field, the /apply form: renders as an empty box
      with no error anywhere. Editing site.js without rerunning build-pages.js
      fails here rather than on the live site. */
   /* Design-system drift against DESIGN.md. Fatal: the backlog that made this
-     advisory — 30 clamp ramps, 20 font sizes, three off-palette greys — is
+     advisory, 30 clamp ramps, 20 font sizes, three off-palette greys, is
      cleared, so anything it finds now is new drift rather than history. */
   checkDesign(file, html, fail);
 
@@ -148,15 +148,15 @@ for (const file of htmlFiles) {
      rerunning build-pages.js leaves stale CSS on every page, and the symptom is
      indistinguishable from the edit having no effect. */
   const themeBlock = html.match(/<style id="sv-theme">([\s\S]*?)<\/style>/);
-  if (!themeBlock) fail(file, 'no theme block — run node tools/build-pages.js');
+  if (!themeBlock) fail(file, 'no theme block: run node tools/build-pages.js');
   else if (themeBlock[1] !== THEME) {
-    fail(file, 'theme block is stale vs tools/theme.js — run node tools/build-pages.js');
+    fail(file, 'theme block is stale vs tools/theme.js: run node tools/build-pages.js');
   }
 
   const stamp = html.match(/<script src="\/site\.js\?v=([a-f0-9]+)"/);
-  if (!stamp) fail(file, 'site.js script tag missing or unstamped — run node tools/build-pages.js');
+  if (!stamp) fail(file, 'site.js script tag missing or unstamped: run node tools/build-pages.js');
   else if (stamp[1] !== SITE_JS_HASH) {
-    fail(file, `stale site.js stamp ${stamp[1]}, site.js is now ${SITE_JS_HASH} — run node tools/build-pages.js`);
+    fail(file, `stale site.js stamp ${stamp[1]}, site.js is now ${SITE_JS_HASH}: run node tools/build-pages.js`);
   }
 }
 
@@ -169,7 +169,7 @@ try {
 }
 if (cfg) {
   if (cfg.framework !== null) {
-    fail('vercel.json', '"framework" must be null — anything else makes Vercel try to build this static site');
+    fail('vercel.json', '"framework" must be null: anything else makes Vercel try to build this static site');
   }
   for (const r of cfg.redirects || []) {
     if (routes.has(r.source)) {
@@ -190,7 +190,7 @@ try {
 }
 
 /* llms.txt names a short list of pages for anything reading the site to answer
-   a question. It is generated from the built HTML, so the risk is not a typo —
+   a question. It is generated from the built HTML, so the risk is not a typo:
    it is a page being renamed or dropped while the file keeps describing it.
    A dead link in a file whose whole purpose is being quoted is worse than no
    file, because the quote outlives the page. */
@@ -207,7 +207,7 @@ try {
 }
 
 /* Serverless functions. There is no build step and no staging, so a syntax error
-   in api/ reaches production and only shows up when someone submits the form —
+   in api/ reaches production and only shows up when someone submits the form:
    by which point the lead is the thing being lost. Loading each file catches
    that here instead. */
 const apiDir = path.join(ROOT, 'api');
@@ -217,7 +217,7 @@ if (fs.existsSync(apiDir)) {
     try {
       const fn = require(path.join(apiDir, f));
       if (typeof fn !== 'function') {
-        fail(rel, 'must export a handler function — Vercel has nothing to call otherwise');
+        fail(rel, 'must export a handler function: Vercel has nothing to call otherwise');
       }
     } catch (e) {
       fail(rel, 'does not load: ' + e.message);
@@ -225,8 +225,21 @@ if (fs.existsSync(apiDir)) {
     /* A secret committed here would be public the moment it is pushed. */
     const src = fs.readFileSync(path.join(apiDir, f), 'utf8');
     const secret = src.match(/['"](re_[A-Za-z0-9_]{16,}|sk-[A-Za-z0-9_-]{16,}|xox[baprs]-[A-Za-z0-9-]{16,})['"]/);
-    if (secret) fail(rel, 'looks like a hard-coded secret: ' + secret[1].slice(0, 8) + '… — it belongs in a Vercel environment variable');
+    if (secret) fail(rel, 'looks like a hard-coded secret: ' + secret[1].slice(0, 8) + '…: it belongs in a Vercel environment variable');
   }
+}
+
+/* No em dash anywhere, ever: Josh's standing rule, set 7 December. A wall of
+   em dashes is one of the loudest tells that copy was machine-written, and this
+   site had 3,400 of them across the built pages. The sweep that removed them
+   used a colon where the clause elaborates and a comma before a connective.
+   This guard is here because a rule nobody enforces comes back one page at a
+   time. The en dash stays: it is correct in a numeric range like 2026-2027. */
+const EM_DASH = String.fromCharCode(0x2014);
+for (const f of htmlFiles) {
+  const src = fs.readFileSync(f, 'utf8');
+  const n = (src.split(EM_DASH).length - 1) + (src.split('&mdash;').length - 1);
+  if (n) fail(path.basename(f), `${n} em dash(es): use a colon where the clause elaborates, a comma before a connective`);
 }
 
 if (problems.length) {
@@ -236,7 +249,7 @@ if (problems.length) {
   process.exit(1);
 }
 const fnCount = fs.existsSync(apiDir) ? fs.readdirSync(apiDir).filter(f => f.endsWith('.js')).length : 0;
-console.log(`OK — ${htmlFiles.length} pages, ${fnCount} function(s), all links and assets resolve, schema matches page text.`);
+console.log(`OK: ${htmlFiles.length} pages, ${fnCount} function(s), all links and assets resolve, schema matches page text.`);
 
 /* Design drift is reported after the pass line so it never reads as a failure,
    but it is always visible. Grouped by message, because 35 instances of one
@@ -249,7 +262,7 @@ if (drifts.length) {
     byMsg.get(msg).add(d.slice(0, d.indexOf(':')));
   }
   const pages = new Set(drifts.map(d => d.slice(0, d.indexOf(':'))));
-  console.log(`\ndesign drift vs DESIGN.md — ${drifts.length} across ${pages.size} page(s), not failing the build:`);
+  console.log(`\ndesign drift vs DESIGN.md: ${drifts.length} across ${pages.size} page(s), not failing the build:`);
   for (const [msg, files] of [...byMsg.entries()].sort((a, b) => b[1].size - a[1].size)) {
     console.log(`  ${msg}  (${files.size} page${files.size > 1 ? 's' : ''})`);
   }

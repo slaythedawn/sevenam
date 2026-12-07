@@ -7,7 +7,7 @@
    reverted in one file rather than across 68.
 
    Everything is additive. Remove this block and the site renders exactly as it
-   did before — flat, but correct. */
+   did before: flat, but correct. */
 
 const THEME = `
 /* ============================================================== the nav ====
@@ -37,7 +37,7 @@ header[style*="position: sticky"] [data-nav-bar] {
   padding: 9px 10px 9px 22px !important;
   border-radius: 999px;
   /* Near-solid. At .72 the pill went muddy grey over Paper sections and the nav
-     links lost contrast — a translucent dark fill only works when what is behind
+     links lost contrast: a translucent dark fill only works when what is behind
      it is reliably dark, and half these pages open on Paper. */
   background: rgba(10, 10, 10, 0.92);
   backdrop-filter: blur(20px) saturate(160%);
@@ -53,7 +53,7 @@ header[style*="position: sticky"] [data-nav-bar] {
 main > section:first-of-type { padding-top: 128px !important; }
 
 /* On a phone the nav wraps to more than one line, so a fixed header of unknown
-   height cannot be cleared by a fixed padding — the h1 ended up underneath it on
+   height cannot be cleared by a fixed padding: the h1 ended up underneath it on
    several pages. Below the wrap it goes back to sticky and in flow, which pushes
    content down by exactly its own height whatever that turns out to be. The
    floating capsule is a desktop flourish.
@@ -61,7 +61,7 @@ main > section:first-of-type { padding-top: 128px !important; }
    This breakpoint must match the one in the page stylesheet that sends
    [data-nav-links] to its own full-width row, and the min-width in setupNav().
    All three are 939px, because 940 is the first width where the EIGHT links,
-   the logo and the button fit on one line — measured after the Automation tab
+   the logo and the button fit on one line: measured after the Automation tab
    was added, which pushed it up from 830.
 
    It used to say 640 here and 780 there, and the gap between them was a fixed
@@ -83,12 +83,12 @@ main > section:first-of-type { padding-top: 128px !important; }
     gap: 8px 12px !important;
   }
   /* Not zero. The floating capsule needed 128px taken back; an in-flow bar needs
-     none of it — but taking all of it away left 2px between the nav and the
+     none of it, but taking all of it away left 2px between the nav and the
      eyebrow on every page, which read as the header sitting on the content. */
   main > section:first-of-type { padding-top: 44px !important; }
 
   /* The page stylesheet sends the links to their own full-width row, which put
-     the logo, the button and the links on three separate lines — 156px of
+     the logo, the button and the links on three separate lines: 156px of
      sticky nav, 18% of a phone viewport, held there for the whole scroll. The
      links scroll horizontally anyway, so they do not need the full width: they
      take the remaining space on the button's line instead and the bar comes
@@ -96,11 +96,11 @@ main > section:first-of-type { padding-top: 128px !important; }
   /* Tried and reverted: a blanket "padding: 80px" on every section made the
      homepage LONGER, 18,856px to 19,176px. Most sections are deliberately set to
      padding-top: 0 so a stacked run does not double up, and a blanket rule put
-     80px back on every one of them. Section padding is 6.5% of this page — the
+     80px back on every one of them. Section padding is 6.5% of this page: the
      height is the content, and the only real lever is showing less of it. */
 
   /* The hamburger. Everything here is scoped to [data-nav-ready], which only
-     setupNav() sets — so with JS off none of it applies and the links stay the
+     setupNav() sets, so with JS off none of it applies and the links stay the
      scrolling row below, rather than hiding behind a button that cannot open. */
   [data-nav-toggle] { display: inline-flex !important; color: #F7F7F5 !important; }
   /* space-between across three items pushed the logo into the middle-right once
@@ -158,7 +158,7 @@ main > section:first-of-type { padding-top: 128px !important; }
    it may, and a track that cannot shrink pushes the whole grid past its
    container. Chromium resolved the case-study strip to one column on a phone;
    Safari widened the layout viewport instead and rendered two columns with the
-   second sliced off the screen — cards side by side, the right one wrapping one
+   second sliced off the screen: cards side by side, the right one wrapping one
    word per line.
 
    min-width: 0 on grid children is the fix for that class of bug in every
@@ -166,7 +166,7 @@ main > section:first-of-type { padding-top: 128px !important; }
 main [style*="display: grid"] > * { min-width: 0; }
 
 /* The other half of it. auto-fit can resolve to a single track on a narrow
-   screen, and a "grid-column: span 2" child then demands a second one — which
+   screen, and a "grid-column: span 2" child then demands a second one, which
    the engine invents. index.html already neutralised the span below 720px;
    moving it here extends the same guard to all 71 pages and up to the width
    where a second column is genuinely wanted. */
@@ -188,7 +188,7 @@ main [style*="display: grid"] > * { min-width: 0; }
    column could honestly fit, name one column outright. The substring
    "minmax(min(" hits exactly the ~100 card grids and none of the small stat
    grids, which are written minmax(180px, 1fr) and are meant to sit two-up on
-   a phone — forcing those to one column is what made the page taller last
+   a phone: forcing those to one column is what made the page taller last
    time.
 
    Two thresholds because the floors differ: a 280px-and-up card needs
@@ -203,7 +203,7 @@ main [style*="display: grid"] > * { min-width: 0; }
 /* ============================================================ atmosphere ==
    Ink sections become floating panels rather than full-bleed bands: inset from
    the page edge with a large radius, over a Volt mesh. Glass needs something
-   behind it to refract, and a flat #0A0A0A gives it nothing — this is what makes
+   behind it to refract, and a flat #0A0A0A gives it nothing: this is what makes
    the tiles read as glass rather than as grey rectangles.
 
    The hero keeps its full bleed; only the sections below float. */
@@ -228,7 +228,7 @@ main > section[style*="background: rgb(10, 10, 10)"]:has(+ section[style*="backg
 }
 
 /* The footer is full-bleed Ink and sits outside main, so a floating last section
-   left a 24px notch either side of it — visible on 63 of 68 pages. The last Ink
+   left a 24px notch either side of it: visible on 63 of 68 pages. The last Ink
    section merges into the footer instead: full width, with the shoulder rounded
    where it rises out of a Paper section above. Closing CTA and footer then read
    as one dark base rather than a panel dropped onto a bar. */
@@ -269,7 +269,7 @@ main section[style*="background: rgb(10, 10, 10)"]::after {
    saturating blur, and a wide shadow so the tile sits above the panel. */
 [style*="border: 1px solid rgb(35, 35, 32)"][style*="border-radius"] {
   /* background-IMAGE, never the shorthand. The shorthand replaces the fill, and
-     several cards set their own — the homepage quote is background: rgb(22,22,19)
+     several cards set their own: the homepage quote is background: rgb(22,22,19)
      with #F7F7F5 text, so replacing it turned white text onto a near-white card.
      A sheen layered over whatever colour the element already has works on every
      surface. !important is still needed: the inline "background" shorthand sets
@@ -289,7 +289,7 @@ main section[style*="background: rgb(10, 10, 10)"]::after {
               border-color 0.3s ease;
 }
 /* Movement means clickable. A lift is a promise that something happens on click,
-   and 49 of the 107 cards on this site are not links at all — hovering one and
+   and 49 of the 107 cards on this site are not links at all: hovering one and
    getting a lift is a false affordance.
 
    So the lift belongs to cards that ARE an <a>, where the whole surface is the
@@ -349,7 +349,7 @@ a[style*="background: rgb(255, 255, 255)"]:hover {
 }
 
 /* ============================================================== actions ===
-   Pill geometry on buttons — the other half of what makes 4px corners read as
+   Pill geometry on buttons: the other half of what makes 4px corners read as
    dated. Volt CTAs bloom rather than cast grey. */
 a[style*="background: rgb(216, 255, 0)"],
 a[style*="border: 1px solid rgb(85, 85, 79)"],
@@ -402,7 +402,7 @@ a[style*="border-radius: 100px"]:hover { box-shadow: 0 8px 22px -8px rgba(10, 10
 
 /* ====================================================== legible muted text ==
    #55554F is the "body on paper" token. On Paper it is 7.2:1; on Ink it is
-   2.64:1, which is illegible and fails AA outright — and it had leaked onto
+   2.64:1, which is illegible and fails AA outright, and it had leaked onto
    dark surfaces on all 68 pages, most visibly in the footer and inside the
    dark cards. The page HTML is inline styles with no classes, so the colour
    cannot be corrected per element without knowing which surface each one
@@ -432,7 +432,7 @@ a[style*="border-radius: 100px"]:hover { box-shadow: 0 8px 22px -8px rgba(10, 10
 
 /* Same problem one layer out. A control whose outline is the only thing marking
    it as a control needs 3:1 against its surface (WCAG 1.4.11), and #55554F on
-   Ink is 2.64:1 — so the secondary button on every dark hero had an edge you
+   Ink is 2.64:1, so the secondary button on every dark hero had an edge you
    could not reliably see. On Paper the same value is 7:1 and stays put. Card
    hairlines are deliberately not included: a card with its own fill is not
    identified by its border, and decoration is exempt. */
@@ -450,7 +450,7 @@ button[style*="border: 1px solid rgb(85, 85, 79)"] { border-color: var(--sv-cont
 
 /* The secondary hero button specifically. The custom property above resolves off
    the nearest ancestor that declares a background, and a hero that paints itself
-   with an image declares none — so it kept the Paper value on a dark hero. Light
+   with an image declares none, so it kept the Paper value on a dark hero. Light
    text on that outline is only ever used on Ink, so the pair identifies the
    surface where an ancestor walk cannot. */
 a[style*="border: 1px solid rgb(85, 85, 79)"][style*="color: rgb(247, 247, 245)"],
@@ -459,13 +459,13 @@ a[style*="border: 1px solid rgb(85, 85, 79)"][style*="color: rgb(255, 255, 255)"
 }
 
 /* Nothing sets a placeholder colour, so every field fell back to Chromium's own
-   #757575 — 4.3:1 on Ink and 3.9:1 on the raised surface, both under AA. The
+   #757575: 4.3:1 on Ink and 3.9:1 on the raised surface, both under AA. The
    forms are the whole conversion path; the hint text in them has to be readable. */
 input::placeholder, textarea::placeholder { color: #B5B5AD; opacity: 1; }
 
 /* The fee calculator's percentage/retainer toggle. The active tab is filled
    Volt and unmistakable; the inactive one is transparent with muted text, so
-   its outline is the only thing saying it is a control — and the glass rule
+   its outline is the only thing saying it is a control, and the glass rule
    above was repainting that edge to rgba(255,255,255,0.17), 1.58:1 on Ink.
    Keyed on aria-pressed, which site.js already maintains. */
 button[data-tab][aria-pressed="false"] { border-color: #6B6B63 !important; }
