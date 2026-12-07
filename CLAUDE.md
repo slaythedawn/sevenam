@@ -356,8 +356,24 @@ today, once it is built, why that is worth money, and it renders **above** the
 prose on purpose. `systemMap` moved up with it: it used to render after the tables,
 which put the only picture on the page below everything it introduces.
 
-`columns()` is `prose()` in two columns, and a section opts into it with
-`render: 'columns'`. Auto-flow puts the heading and first paragraph on the top
+**`columns()` is the default renderer now, changed 7 December.** It is `prose()`
+in two columns, and `renderSection()` picks it automatically for any section with
+**two or more paragraphs and three or more list items**, which is the shape of
+113 of the 130 prose sections in the content files, with 15 more at three
+paragraphs and a list and only 2 at one paragraph. `render: 'prose'` forces the
+single column back; `render: 'columns'` still works and is now redundant.
+
+That change is the answer to "one page was designed and the rest were typeset".
+Before it, every structural component here was used by one or two pages:
+`systemMap` 2, `phases` 2, `qualifier` 2, `explainer` 2, `accordion` 2,
+`foldProse` 1, `topTables` 0, and the other 77 generated pages were a heading,
+two paragraphs at 62ch and a list down the left of a 1240px container. **No copy
+was touched**, only what it renders into, which is what keeps it compatible with
+the rule that money-page copy is written against search terms.
+
+The risk to re-check if this is ever changed again is `setupFolds()`: verified
+after the switch that `/marketing-automation`'s `[data-fold]` still has exactly
+four children, and that no page overflows at 390 or 1280. Auto-flow puts the heading and first paragraph on the top
 row and the second paragraph and the list on the second, which fills a 1240px
 container that a 62ch prose column leaves half empty. Three variants keep the
 three uses on `/marketing-automation` from reading as the same block three
