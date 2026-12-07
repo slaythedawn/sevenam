@@ -2174,6 +2174,7 @@ const PAGES = [
         'AI search optimisation: being named in the answer, not only ranked in the list.',
         'Social media automation: publishing and reporting without the daily handling.',
         'AI inside the ad account: the overnight read that writes the morning decisions.',
+      'AI training: the workshop that maps your work, then your team running it without us.',
       ],
     },
     faqs: [
@@ -2192,6 +2193,10 @@ const PAGES = [
       {
         q: 'What does it cost?',
         a: 'The setup is one fixed fee, the daily decisions a flat monthly, creative priced by package, and automation scoped to the stack you already have. All of it is priced to the work and quoted after we read the account, which is why there is no figure on this page.',
+      },
+      {
+        q: 'Do you train our team, or just build it?',
+        a: "Both, and the training is not an add-on. Every automation build starts with a workshop that maps what your team actually does, and ends with handover and training, because a system nobody inside the business understands is a system that quietly stops being used. Some engagements are only the workshop and the training, which is the right shape when the team is capable and what they are short of is a method.",
       },
       {
         q: 'Who does the work?',
