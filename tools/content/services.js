@@ -2203,6 +2203,8 @@ const PAGES = [
       { href: '/ai-search-optimisation', title: 'AI search optimisation', note: 'Whether an assistant names you in the answer itself.' },
       { href: '/marketing-automation', title: 'Marketing automation', note: 'The systems underneath the ads, built to the stack you have.' },
       { href: '/paid-ads', title: 'Paid ads', note: 'Meta and TikTok media buying on accounts you own.' },
+      { href: '/adwords-agency', title: 'Paid search', note: 'Google Ads on your own account, read every morning.' },
+      { href: '/google-ads-consultant', title: 'Google Ads consultant', note: 'A written read of the search account, before any retainer.' },
       { href: '/ad-creative', title: 'Ad creative', note: 'New concepts and iterations in market every week.' },
       { href: '/social-media-automation', title: 'Social media automation', note: 'Publishing and reporting without the daily handling.' },
     ],

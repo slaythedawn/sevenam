@@ -307,6 +307,8 @@ const PAGES = [
     ],
     closing: { h2: 'Find out where your growth is actually coming from.', p: "Fifteen minutes with Josh, no pitch deck. Enough to talk through which channel is likely doing the work, and how you would prove it." },
     related: [
+      { href: '/adwords-agency', title: 'AdWords agency', note: 'The search side, managed.' },
+      { href: '/google-ads-consultant', title: 'Google Ads consultant', note: 'A read of the search account.' },
       { href: '/check', title: 'The account check', note: 'A straight read, five days.' },
       { href: '/what-are-meta-ads', title: 'What are Meta ads?', note: 'Placements and objectives.' },
       { href: '/are-facebook-ads-worth-it', title: 'Are Facebook ads worth it?', note: 'An honest answer.' },
