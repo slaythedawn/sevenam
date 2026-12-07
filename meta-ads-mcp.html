@@ -602,20 +602,36 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
   </section>
 
   <section style="border-bottom: 1px solid rgb(227, 227, 221); padding: 112px 32px;">
-    <div style="max-width: 1240px; margin: 0px auto; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 28px 64px; align-items: start;">
-      <h2 style="margin: 0px; max-width: 20ch; padding-bottom: 22px; border-bottom: 1px solid rgb(227, 227, 221); font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08;">What it is, in plain terms.</h2>
-      <p style="margin: 0px; max-width: 54ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">MCP, the Model Context Protocol, is a standard way to give an assistant a set of callable tools rather than a pile of pasted text. A Meta Ads MCP server is one of those tool sets, wrapping the Marketing API so an assistant can ask for campaigns, ad sets, ads, creatives and insights, and get structured data back instead of a screenshot it has to squint at.</p>
-      <p style="margin: 0px; max-width: 54ch; font-size: 17px; line-height: 1.7; color: rgb(85, 85, 79);">The practical difference is that the assistant stops guessing. Ask it why last week was worse and, with a connector, it can pull the actual breakdown by ad set and date rather than reasoning about a number you typed. That is the whole value: it is the difference between an assistant that talks about your account and one that has read it.</p>
-      <div style="min-width: 0px;">
-        
-        <ul style="margin: 0px; padding: 0px; list-style: none; border-bottom: 1px solid rgb(227, 227, 221);">
-          <li style="display: flex; align-items: baseline; gap: 14px; border-top: 1px solid rgb(227, 227, 221); padding: 16px 0px; font-size: 16px; line-height: 1.6; color: rgb(10, 10, 10);"><span aria-hidden="true" style="flex-shrink: 0; width: 6px; height: 6px; border-radius: 100px; background: rgb(107, 107, 99);"></span><span>MCP is a tool-calling standard, not a Meta product.</span></li>
-          <li style="display: flex; align-items: baseline; gap: 14px; border-top: 1px solid rgb(227, 227, 221); padding: 16px 0px; font-size: 16px; line-height: 1.6; color: rgb(10, 10, 10);"><span aria-hidden="true" style="flex-shrink: 0; width: 6px; height: 6px; border-radius: 100px; background: rgb(107, 107, 99);"></span><span>A Meta Ads MCP server wraps the Marketing API as callable tools.</span></li>
-          <li style="display: flex; align-items: baseline; gap: 14px; border-top: 1px solid rgb(227, 227, 221); padding: 16px 0px; font-size: 16px; line-height: 1.6; color: rgb(10, 10, 10);"><span aria-hidden="true" style="flex-shrink: 0; width: 6px; height: 6px; border-radius: 100px; background: rgb(107, 107, 99);"></span><span>Structured data in, so the assistant reads the account rather than a description of it.</span></li>
-          <li style="display: flex; align-items: baseline; gap: 14px; border-top: 1px solid rgb(227, 227, 221); padding: 16px 0px; font-size: 16px; line-height: 1.6; color: rgb(10, 10, 10);"><span aria-hidden="true" style="flex-shrink: 0; width: 6px; height: 6px; border-radius: 100px; background: rgb(107, 107, 99);"></span><span>Runs wherever you run it: your machine, your server, your scopes.</span></li>
-          <li style="display: flex; align-items: baseline; gap: 14px; border-top: 1px solid rgb(227, 227, 221); padding: 16px 0px; font-size: 16px; line-height: 1.6; color: rgb(10, 10, 10);"><span aria-hidden="true" style="flex-shrink: 0; width: 6px; height: 6px; border-radius: 100px; background: rgb(107, 107, 99);"></span><span>It is a pipe. Everything that matters is what you let flow through it.</span></li>
-        </ul>
+    <div style="max-width: 1240px; margin: 0px auto;">
+      <h2 style="margin: 0px; max-width: 20ch; font-size: clamp(34px, 4.6vw, 64px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.05; color: rgb(10, 10, 10);">What it is, in plain terms.</h2>
+      <div style="margin-top: 44px; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 32px 56px; align-items: start;">
+        <div style="min-width: 0px;"><p style="margin: 0px; max-width: 46ch; font-size: clamp(18px, 2vw, 24px); font-weight: 500; letter-spacing: -0.01em; line-height: 1.5; color: rgb(10, 10, 10);">MCP, the Model Context Protocol, is a standard way to give an assistant a set of callable tools rather than a pile of pasted text. A Meta Ads MCP server is one of those tool sets, wrapping the Marketing API so an assistant can ask for campaigns, ad sets, ads, creatives and insights, and get structured data back instead of a screenshot it has to squint at.</p></div>
+        <div style="min-width: 0px;">
+          <p style="margin: 0px 0px 20px; max-width: 46ch; font-size: 16px; line-height: 1.7; color: rgb(85, 85, 79);">The practical difference is that the assistant stops guessing. Ask it why last week was worse and, with a connector, it can pull the actual breakdown by ad set and date rather than reasoning about a number you typed. That is the whole value: it is the difference between an assistant that talks about your account and one that has read it.</p>
+        </div>
       </div>
+      <div style="margin-top: 48px; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px;">
+          <div style="min-width: 0px; background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 26px; display: flex; flex-direction: column; gap: 14px;">
+            <span aria-hidden="true" style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: rgb(107, 107, 99);">01</span>
+            <span style="font-size: 16px; line-height: 1.55; color: rgb(10, 10, 10);">MCP is a tool-calling standard, not a Meta product.</span>
+          </div>
+          <div style="min-width: 0px; background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 26px; display: flex; flex-direction: column; gap: 14px;">
+            <span aria-hidden="true" style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: rgb(107, 107, 99);">02</span>
+            <span style="font-size: 16px; line-height: 1.55; color: rgb(10, 10, 10);">A Meta Ads MCP server wraps the Marketing API as callable tools.</span>
+          </div>
+          <div style="min-width: 0px; background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 26px; display: flex; flex-direction: column; gap: 14px;">
+            <span aria-hidden="true" style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: rgb(107, 107, 99);">03</span>
+            <span style="font-size: 16px; line-height: 1.55; color: rgb(10, 10, 10);">Structured data in, so the assistant reads the account rather than a description of it.</span>
+          </div>
+          <div style="min-width: 0px; background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 26px; display: flex; flex-direction: column; gap: 14px;">
+            <span aria-hidden="true" style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: rgb(107, 107, 99);">04</span>
+            <span style="font-size: 16px; line-height: 1.55; color: rgb(10, 10, 10);">Runs wherever you run it: your machine, your server, your scopes.</span>
+          </div>
+          <div style="min-width: 0px; background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 26px; display: flex; flex-direction: column; gap: 14px;">
+            <span aria-hidden="true" style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: rgb(107, 107, 99);">05</span>
+            <span style="font-size: 16px; line-height: 1.55; color: rgb(10, 10, 10);">It is a pipe. Everything that matters is what you let flow through it.</span>
+          </div>
+        </div>
     </div>
   </section>
 

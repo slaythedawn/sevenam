@@ -136,6 +136,112 @@ function prose(s) {
    380px is the track minimum because 1240px of container fits three tracks of
    anything under 371px, and a two-child grid with three tracks leaves a dead
    column: the same bug the overview grid had at 260px. */
+/* Two more section shapes, added 7 December, because variety was the actual
+   problem and word count was not. Every generated page was heading left,
+   prose, hairline list right, three sections running, identical proportions
+   each time. Making columns() the default fixed the empty half of the
+   container and made the sameness worse: three blocks that look like one
+   block repeated. A page needs different objects, not a better object.
+
+   Neither of these invents a figure. The only numerals are ordinals, 01, 02,
+   03, which are a graphic device rather than a claim, because this site has
+   no metrics it is allowed to publish and inventing some would be worse than
+   plain type. */
+
+/* statement(): opens a page. The first paragraph is promoted to display size
+   and carries the argument; the rest drops to a quiet right column; the list
+   becomes a row of numbered cards. Nothing like columns() to look at. */
+function statement(s) {
+  const dark = s.tone === 'ink';
+  const rule = dark ? HAIRLINE_DARK : HAIRLINE_LIGHT;
+  const body = dark ? INK_TEXT : PAPER_TEXT;
+  const head = dark ? 'rgb(247, 247, 245)' : INK;
+  const accent = dark ? VOLT : 'rgb(107, 107, 99)';
+  const cardBg = dark ? 'rgb(22, 22, 19)' : 'rgb(255, 255, 255)';
+
+  const all = s.paras || [];
+  /* Promote the first paragraph to display size only when it is short enough
+     to stay a statement. These are written as prose, not as pull quotes, and
+     a 600-character paragraph set at 34px is ten lines of display type, which
+     is heavier than the wall it was meant to replace. */
+  const first = all[0] || '';
+  const big = first.length <= 180;
+  const leadStyle = big
+    ? 'max-width: 30ch; font-size: clamp(24px, 2.6vw, 34px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.3;'
+    : 'max-width: 46ch; font-size: clamp(18px, 2vw, 24px); font-weight: 500; letter-spacing: -0.01em; line-height: 1.5;';
+  const lead = all.length
+    ? `<p style="margin: 0px; ${leadStyle} color: ${head};">${esc(first)}</p>`
+    : '';
+  const rest = all.slice(1).map(t =>
+    `<p style="margin: 0px 0px 20px; max-width: 46ch; font-size: 16px; line-height: 1.7; color: ${body};">${esc(t)}</p>`).join('\n          ');
+
+  const cards = (s.items || []).map((t, i) =>
+    `<div style="min-width: 0px; background: ${cardBg}; border: 1px solid ${rule}; border-radius: 6px; padding: 26px; display: flex; flex-direction: column; gap: 14px;">
+            <span aria-hidden="true" style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: ${accent};">${String(i + 1).padStart(2, '0')}</span>
+            <span style="font-size: 16px; line-height: 1.55; color: ${head};">${esc(t)}</span>
+          </div>`).join('\n          ');
+
+  const style = dark
+    ? `background: ${INK}; color: rgb(247, 247, 245); padding: 112px 32px;`
+    : `border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: 112px 32px;`;
+
+  return `<section style="${style}">
+    <div style="max-width: 1240px; margin: 0px auto;">
+      <h2 style="margin: 0px; max-width: 20ch; font-size: clamp(34px, 4.6vw, 64px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.05; color: ${head};">${esc(s.h2)}</h2>
+      <div style="margin-top: 44px; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 32px 56px; align-items: start;">
+        <div style="min-width: 0px;">${lead}</div>
+        <div style="min-width: 0px;">
+          ${rest}
+        </div>
+      </div>
+      ${cards ? `<div style="margin-top: 48px; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px;">
+          ${cards}
+        </div>` : ''}
+    </div>
+  </section>`;
+}
+
+/* spec(): closes the prose run. The list is the content here and the prose is
+   the preamble, so the proportions inverse: short intro, then the items as a
+   two-up grid of bordered rows with the ordinal set large and quiet. */
+function spec(s) {
+  const dark = s.tone === 'ink';
+  const rule = dark ? HAIRLINE_DARK : HAIRLINE_LIGHT;
+  const body = dark ? INK_TEXT : PAPER_TEXT;
+  const head = dark ? 'rgb(247, 247, 245)' : INK;
+  /* The ordinal is decoration and aria-hidden, so it is exempt from the text
+     ratio, but hairline on paper was so faint it did not register at all.
+     Faint on paper (#8A8A82) is legal as text at 24px and these are larger. */
+  const accent = dark ? 'rgb(107, 107, 99)' : 'rgb(138, 138, 130)';
+
+  const paras = (s.paras || []).map(t =>
+    `<p style="margin: 0px 0px 18px; max-width: 54ch; font-size: 17px; line-height: 1.7; color: ${body};">${esc(t)}</p>`).join('\n        ');
+
+  const rows = (s.items || []).map((t, i) =>
+    `<div style="min-width: 0px; display: flex; align-items: baseline; gap: 18px; border-top: 1px solid ${rule}; padding: 22px 0px;">
+            <span aria-hidden="true" style="flex-shrink: 0; font-size: clamp(24px, 2.6vw, 34px); font-weight: 600; letter-spacing: -0.02em; line-height: 1; color: ${accent};">${String(i + 1).padStart(2, '0')}</span>
+            <span style="min-width: 0px; font-size: 16px; line-height: 1.6; color: ${head};">${esc(t)}</span>
+          </div>`).join('\n          ');
+
+  const style = dark
+    ? `background: ${INK}; color: rgb(247, 247, 245); padding: 112px 32px;`
+    : `border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding: 112px 32px;`;
+
+  return `<section style="${style}">
+    <div style="max-width: 1240px; margin: 0px auto;">
+      <div style="min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px 56px; align-items: end;">
+        <h2 style="margin: 0px; max-width: 18ch; font-size: clamp(30px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; color: ${head};">${esc(s.h2)}</h2>
+        <div style="min-width: 0px;">
+        ${paras}
+        </div>
+      </div>
+      ${rows ? `<div style="margin-top: 40px; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 0px 56px;">
+          ${rows}
+        </div>` : ''}
+    </div>
+  </section>`;
+}
+
 function columns(s) {
   const dark = s.tone === 'ink';
   const rule = dark ? HAIRLINE_DARK : HAIRLINE_LIGHT;
@@ -1046,11 +1152,23 @@ function page(p) {
      with one paragraph or a two-item list has nothing to fill a second
      track with and looks worse split. render: 'prose' forces the old
      single column back for anything that needs it. */
-  const renderSection = (s) => {
+  const renderSection = (s, i) => {
     if (s.render === 'prose') return prose(s);
     if (s.render === 'columns') return columns(s);
-    const fitsTwoUp = (s.paras || []).length >= 2 && (s.items || []).length >= 3;
-    return fitsTwoUp ? columns(s) : prose(s);
+    if (s.render === 'statement') return statement(s);
+    if (s.render === 'spec') return spec(s);
+    const paras = (s.paras || []).length;
+    const items = (s.items || []).length;
+    /* A section with nothing to fill a second track is left alone. */
+    if (paras < 2 || items < 3) return prose(s);
+    /* Rotate the shape by position so consecutive sections are different
+       objects. Three identical two-column blocks in a row is what made the
+       generated pages read as one block repeated, which is the thing Josh
+       was actually pointing at. */
+    const shape = i % 3;
+    if (shape === 0) return statement(s);
+    if (shape === 2) return spec(s);
+    return columns(s);
   };
   /* How many sections render above phases() rather than below it. Only the
      automation pillar sets it: systemMap and phases are both ink, and stacked
@@ -1078,10 +1196,10 @@ function page(p) {
     /* "What you actually get" belongs above the prose, not after it: a bespoke
        service that never lists its deliverables reads as vague. Only the
        automation pillar sets phases and workshopFigure. */
-    ...secs.slice(0, cut).map(renderSection),
+    ...secs.slice(0, cut).map((s, i) => renderSection(s, i)),
     phases(p.phases),
     figure(p.workshopFigure),
-    ...secs.slice(cut).map(renderSection),
+    ...secs.slice(cut).map((s, i) => renderSection(s, i + cut)),
     accordion(p.accordion),
     ...(p.tables || []).map(dataTable),
     gantt(p.gantt),

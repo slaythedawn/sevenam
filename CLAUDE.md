@@ -356,7 +356,32 @@ today, once it is built, why that is worth money, and it renders **above** the
 prose on purpose. `systemMap` moved up with it: it used to render after the tables,
 which put the only picture on the page below everything it introduces.
 
-**`columns()` is the default renderer now, changed 7 December.** It is `prose()`
+**Sections rotate through three shapes by position, changed 7 December.**
+`renderSection(s, i)` picks `statement()` at `i % 3 === 0`, `columns()` at 1 and
+`spec()` at 2, so no two consecutive sections are the same object. That is the
+second attempt at this problem and the first one was wrong: making `columns()`
+the default fixed the empty right half of the container but left three
+identical two-column blocks in a row, which read as one block repeated and was
+worse than what it replaced. **The problem was sameness, not word count.**
+
+`statement()` opens: the first paragraph is promoted, the rest drops to a quiet
+right column, and the list becomes a row of numbered cards. The promotion is
+conditional on the paragraph being **180 characters or less**, because these are
+written as prose rather than as pull quotes and a long one set at 34px is ten
+lines of display type, heavier than the wall it was meant to replace.
+`spec()` closes the run: short intro, then the items two-up with the ordinal set
+large and quiet. Its numerals are `#8A8A82` on paper, not hairline, which was so
+faint it did not register.
+
+**The only numerals anywhere are ordinals.** This site has no metrics it is
+allowed to publish, so a figure used as a graphic device would have to be
+invented, and 01/02/03 is the honest version of that.
+
+A section with fewer than two paragraphs or fewer than three items still renders
+through `prose()`, since it has nothing to fill a second track with.
+`render: 'prose' | 'columns' | 'statement' | 'spec'` forces any of them.
+
+**`columns()` stopped being opt-in on 7 December.** It is `prose()`
 in two columns, and `renderSection()` picks it automatically for any section with
 **two or more paragraphs and three or more list items**, which is the shape of
 113 of the 130 prose sections in the content files, with 15 more at three
