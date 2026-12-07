@@ -388,14 +388,21 @@ card shapes by counting children rather than by adding hooks. **Fold inside the
 element the content already sits in**, or it loses that element's padding and
 renders full-bleed.
 
-**The images on `/marketing-automation` are not in the repo yet, and that is the
-one open item on that page.** Two slots exist — `figure` (the whiteboard system
-sketch, after `systemMap`) and `workshopFigure` (Josh running the mapping
-workshop, after the deliverables). Both were generated but the CDN they live on
-is blocked from the build container, and binary cannot be moved through the
-agent's context economically, so Josh has to download them. Drop the files in as
-`img/automation-whiteboard-a1.jpg` and `img/automation-workshop-a1.jpg`, rebuild,
-and both appear. Do not swap the slots for a hotlink to someone else's CDN.
+**The workshop image is in; the whiteboard slot is still empty.** Two slots exist —
+`figure` (the whiteboard system sketch, after `systemMap`) and `workshopFigure`
+(Josh running the mapping workshop, after the deliverables).
+`img/automation-workshop-a1.jpg` landed on 6 December, resized to 1600px and
+re-encoded from the 4.3MB PNG the generator returned. `figure` has no chosen
+image yet, and the page is correct without one — `figure()` renders nothing when
+the file is absent. Do not swap either slot for a hotlink to someone else's CDN.
+
+**The CDN is no longer blocked, whatever an older note said.** The environment's
+allowlist now carries `d8j0ntlcm91z4.cloudfront.net` and
+`d2ol7oe51mr4n9.cloudfront.net`, so a generated image can be pulled straight into
+the container with `curl` and committed — there is no need to ask Josh to
+download anything. **PIL is installed but its C extension is broken** (`cannot
+import name '_imaging'`), so resize with ImageMagick:
+`convert src.png -resize 1600x -strip -interlace Plane -quality 82 out.jpg`.
 
 **Both slots are `.jpg` on purpose.** The generated sources are 5.8MB and 8MB
 PNGs — a photographic render has no business being a PNG, and `img/*` is served
@@ -1294,7 +1301,7 @@ from a session. Delete a line when it is done rather than letting this rot.
 | --- | --- | --- |
 | Forge receiving MX not added | DNS provider: `receive-apne1.forge.rmta.net`, priority 10, at the root | Josh |
 | Click and Open Tracking still on | Resend › Domains › sevenam.com.au — turn both off | Josh |
-| `/marketing-automation` images missing | drop `img/automation-whiteboard-a1.jpg` and `img/automation-workshop-a1.jpg` in, then rebuild | Josh |
+| `/marketing-automation` whiteboard image | workshop image shipped 6 Dec; `figure` still has no chosen image. Pick one and a session can fetch and commit it | either |
 | Confirm what `LEAD_TO` points at | Vercel › Settings › Environment Variables | Josh |
 | Check whether the disavow took | pull Domain Rating, referring domains and Search Console together, from about 1 January 2027 (uploaded 3 Dec) | either |
 | Nominate for the National AI Centre AI Directory | `aidirectory.industry.gov.au/organisation-nomination` — DR 85 `.gov.au`, needs the ABN, reviewed not automatic | Josh |
