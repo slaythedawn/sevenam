@@ -443,20 +443,40 @@ card shapes by counting children rather than by adding hooks. **Fold inside the
 element the content already sits in**, or it loses that element's padding and
 renders full-bleed.
 
-**Both image slots are filled as of 7 December.** `img/automation-whiteboard-a1.jpg`
+**Both image slots are filled as of 7 December.** `img/automation-whiteboard-a2.jpg`
 was generated with Higgsfield and fills the `figure` slot, under the caption that
 was already written for it. Three more were generated in the same pass and are in
-`img/`: `morning-approve-a1.jpg` (a person approving the day's decisions on a phone
-before sunrise), `workflow-wall-a1.jpg` (a pinned pipeline connected by thread) and
-`creative-review-a1.jpg` (two people reviewing a grid of ad stills on a monitor).
+`img/`: `morning-approve-a2.jpg` (a person approving the day's decisions on a phone
+before sunrise), `workflow-wall-a2.jpg` (a pinned pipeline connected by thread) and
+`creative-review-a2.jpg` (two people reviewing a grid of product stills on a monitor).
 They are photographic, carry no legible text or logos, and depict the work rather
 than any result, which keeps them clear of the no-figures and no-client rules.
 
-**Generating more: 1.5 credits buys two variants at 16:9** on the default model,
-and the account is on ultra. Generate in pairs and pick. Prompt for documentary
-editorial photography, shallow depth of field, muted premium grade, a single
-acid-yellow accent, and say "no legible text, no words, no logos" explicitly or
-the model writes gibberish signage into the frame.
+**The `-a1` set was replaced the same day because it looked generated, and the
+cause was a default, not the prompt.** `gpt_image_2_6` defaults to
+`quality: "low"` and `resolution: "1k"`, and neither was overridden: that alone
+produced the plastic, stock-perfect look Josh rejected. **Always pass
+`quality: "high"` and `resolution: "2k"` explicitly.** A pair at those settings
+is 4 credits against 1.5 at the defaults, the account is on ultra with ~1,950
+credits, so there is no reason ever to shoot the cheap tier.
+
+**`flux_2` at `variant: "max"` was tested head to head and lost**, at 12 credits
+a pair. It is grittier and in some ways the more convincing photograph, but it
+writes invented UI chrome and brand-shaped packaging into every screen it draws,
+which fails the no-logos rule outright. Use `gpt_image_2_6`.
+
+**The prompt lesson is the opposite of what the first pass assumed.** Words like
+*editorial*, *premium*, *cinematic* and *muted grade* push the model toward
+stock perfection, which is the tell. What works is describing real camera
+behaviour and real mess: name a body and a lens with an aperture
+("Canon EOS R6, 35mm at f/2"), say available light only, ask for slight
+underexposure lifted afterwards and visible sensor noise in the shadows, put
+someone mid-gesture or half turned away rather than posed, list mundane clutter
+(tangled cables, a scratched desk, a jacket on a chair back, a mug ring), and
+crop something awkwardly at the edge of frame. Keep saying **"no legible text,
+no words, no logos"** explicitly: that part of the older note was right, and for
+anything with handwriting in it, add that the writing is small, hurried and too
+smudged to read. Generate in pairs and pick.
 
 **The older note said the slots were empty.** Two slots exist:
 `figure` (the whiteboard system sketch, after `systemMap`) and `workshopFigure`
