@@ -1032,7 +1032,26 @@ function page(p) {
   /* A section renders through prose() unless it names another renderer, so
      every page that does not set `render` is byte-identical to before. */
   const secs = p.sections || [];
-  const renderSection = (s) => (s.render === 'columns' ? columns(s) : prose(s));
+  /* columns() is the default now, not an opt-in, changed 7 December.
+
+     It was written for /marketing-automation because a 62ch prose column
+     leaves the right half of a 1240px container empty and, after a page of
+     designed components, reads as the part nobody finished. That is true of
+     every other page too: 113 of the 130 prose sections across the content
+     files are the exact shape it was built for, two paragraphs and a list,
+     and 15 more are three and a list. One page was designed and the rest
+     were typeset, which is what Josh reacted to.
+
+     No copy changes. The condition is deliberately narrow, since a section
+     with one paragraph or a two-item list has nothing to fill a second
+     track with and looks worse split. render: 'prose' forces the old
+     single column back for anything that needs it. */
+  const renderSection = (s) => {
+    if (s.render === 'prose') return prose(s);
+    if (s.render === 'columns') return columns(s);
+    const fitsTwoUp = (s.paras || []).length >= 2 && (s.items || []).length >= 3;
+    return fitsTwoUp ? columns(s) : prose(s);
+  };
   /* How many sections render above phases() rather than below it. Only the
      automation pillar sets it: systemMap and phases are both ink, and stacked
      they read as one long dark run with a notch cut in it. Defaults to 0, so
