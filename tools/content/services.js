@@ -2203,6 +2203,8 @@ const PAGES = [
       { href: '/ai-search-optimisation', title: 'AI search optimisation', note: 'Whether an assistant names you in the answer itself.' },
       { href: '/marketing-automation', title: 'Marketing automation', note: 'The systems underneath the ads, built to the stack you have.' },
       { href: '/paid-ads', title: 'Paid ads', note: 'Meta and TikTok media buying on accounts you own.' },
+      { href: '/adwords-agency', title: 'Paid search', note: 'Google Ads on your own account, read every morning.' },
+      { href: '/google-ads-consultant', title: 'Google Ads consultant', note: 'A written read of the search account, before any retainer.' },
       { href: '/ad-creative', title: 'Ad creative', note: 'New concepts and iterations in market every week.' },
       { href: '/social-media-automation', title: 'Social media automation', note: 'Publishing and reporting without the daily handling.' },
     ],
@@ -2218,13 +2220,38 @@ const PAGES = [
        more than twice "ai search optimisation". The adjacent dead-ends are
        deliberately not separate pages: "ai agency" (700) and "ai consulting"
        (700) have traffic potential of 30 and 40, so they belong inside a hub,
-       and "ai agents" (2,600) is difficulty 79 and not winnable at DR 0.3. */
+       and "ai agents" (2,600) is difficulty 79 and not winnable at DR 0.3.
+
+       Retargeted 6 December at "ai automation agency australia" — 500 a
+       month at difficulty 26, and the most open commercial SERP measured for
+       this site. Nothing on it sits above DR 39: braive.com.au holds position
+       10 at DR 3 with one backlink, hyphn.com.au position 7 at DR 12 with
+       none, lightningventures.com.au position 8 at DR 16 with one, and the
+       exact-match aiautomationagency.com.au holds 1 at DR 24. That is more
+       open than the Brisbane AI-consulting SERP, which was the previous best
+       found in this account. The page still covers "ai automation" (1,700),
+       but that term is definitional and walled by Microsoft, AWS and Zapier,
+       so it was never the winnable half. The h1 now carries the agency term:
+       /ai-marketing-agency sat at position 54 on a 600-a-month term for
+       months with an h1 that did not contain the words it ranked for, and
+       that was the first thing fixed when it was looked at.
+
+       "ai agency australia" (350) and "ai consultant australia" (150) are NOT
+       targeted here and must not become pages. Ahrefs returns no SERP for
+       either, which earlier reasoning took for no demand — wrongly. A
+       WebSearch check on 6 December shows the SERP is real, commercial and
+       held almost entirely by directories: Clutch, the National AI Centre AI
+       Directory, Semrush Agency Partners, DesignRush, Digital Agency Network
+       and CSIRO's capabilities directory, plus vendor listicles. There is
+       barely an agency homepage on it. Being listed is the play on those
+       terms — not a page of ours, and not a directory of our own, which
+       would compete with a DR 91 marketplace and a DR 85 .gov.au. */
     slug: 'ai-automation',
-    title: 'AI Automation for Australian Businesses | Sevenam',
-    description: 'What AI automation is once the demos stop: agents with job specs, wired to the tools you already own, with a person approving anything that spends or sends. Where it works, and where it does not.',
-    eyebrow: 'AI AUTOMATION',
-    h1: 'AI Automation',
-    lead: 'Not a chatbot bolted to your website. Agents with defined jobs, connected to the systems you already pay for, doing the work that currently waits on somebody having a spare afternoon.',
+    title: 'AI Automation Agency in Australia | Sevenam',
+    description: 'An AI automation agency working on the stack you already own: agents with written job specs, wired to your existing tools, and a person approving anything that spends or sends. Where it works, and where it does not.',
+    eyebrow: 'AI AUTOMATION AGENCY',
+    h1: 'AI Automation Agency, Australia',
+    lead: 'Not a chatbot bolted to your website. Agents with defined jobs, connected to the systems you already pay for, doing the work that currently waits on somebody having a spare afternoon. Sydney-based, building on the accounts and tools you already own.',
     s1: {
       h2: 'What it actually is.',
       paras: [
@@ -2252,6 +2279,14 @@ const PAGES = [
       ],
     },
     faqs: [
+      {
+        q: 'What does an AI automation agency do?',
+        a: 'It writes down the jobs a business currently does by hand, works out which of them a model can be trusted with, builds those on the tools the business already owns, and puts a person in front of anything that spends money or sends a message. Most of the work is specification rather than software — agreeing what a good decision looks like is the hard part, not wiring the integration.',
+      },
+      {
+        q: 'Do you only work with businesses in Sydney?',
+        a: 'No. Sevenam is based in Sydney and works with businesses across Australia and outside it. The build happens in your accounts and your own tools, so where the team sits makes little practical difference to the work; the mapping workshop that starts it runs remotely unless being in the room is worth the trip.',
+      },
       {
         q: 'Is this just ChatGPT with extra steps?',
         a: 'The model is the part that already works and it is not where the effort goes. A chat window answers a question you remembered to ask. An automation runs on a trigger, reads the systems you already own, writes back into them, and stops at an approval gate. The connections and the job specs are the build.',
@@ -2648,6 +2683,151 @@ const PAGES = [
       p: 'Four fields — your email, your site, what you spend and what you are asking about. We read it and tell you whether there is work here worth doing, including when the answer is that you want a different kind of specialist.',
     },
   },
+  {
+    /* Built 7 December. "adwords agency" is 1,600 a month in Australia at a
+       $14.00 CPC, the highest in the paid-search set, and it is winnable where
+       the modern phrasing is not: "google ads agency" (4,300) has a DR 35 floor
+       at position 9 and "ppc agency" (1,900) a DR 30 floor at 8, both walled,
+       while this SERP has blissagency.com.au at DR 3 holding position 5 with
+       484 traffic. The legacy name is softer because the agencies chasing the
+       category optimised for the rename. Do not merge this into a
+       "google ads agency" page on the grounds that AdWords is the old word
+       \u2014 that is precisely why it ranks. */
+    slug: 'adwords-agency',
+    title: 'AdWords Agency in Australia \u2014 Google Ads, Managed | Sevenam',
+    description: 'AdWords is Google Ads now, and the account still needs the same three things: the right queries, the creative to answer them, and someone reading it more than once a month. Sydney-based, on your own account.',
+    eyebrow: 'ADWORDS AGENCY',
+    h1: 'AdWords Agency',
+    lead: 'Google renamed AdWords to Google Ads in 2018, and the work did not change with the branding. The account still wins or loses on which queries you pay for, what the click lands on, and how often somebody actually looks.',
+    s1: {
+      h2: 'What an AdWords account is really losing money on.',
+      paras: [
+        'Almost every underperforming search account is paying for the wrong queries. Broad match plus automated bidding will find volume, and some of that volume is people who were never going to buy \u2014 researchers, job seekers, competitors, and the long grey tail of phrasings that look adjacent and convert at nothing. The search terms report tells you this plainly, and most accounts are not read often enough for anyone to notice.',
+        'The second loss is slower and larger. A search ad answers a question, so the ad and the page it lands on have to answer the same question the query asked. An account with one landing page behind forty query themes is paying full price for traffic it then disappoints.',
+      ],
+      items: [
+        'Search terms read against spend, not left to the bidding.',
+        'Negative lists that grow every week rather than once at setup.',
+        'Ad copy written per query theme, not per campaign.',
+        'Conversion tracking checked before any of it is judged.',
+      ],
+    },
+    s2: {
+      h2: 'How this is run.',
+      paras: [
+        'The account is read every morning and the decisions are written down \u2014 what to pause, what to move, what to test, and the numbers behind each one. You approve them before anything changes. The reading is where AI earns its place here: a model can go through every search term, every ad and every placement daily, which is a job no account manager does by hand at any fee.',
+        'What it does not do is decide. Nothing moves in the account until a person has approved it, which is the whole point of writing the decisions down rather than reporting on them afterwards.',
+      ],
+      items: [
+        'Written decisions every morning, approved by you.',
+        'Built in your own Google Ads account from the first hour.',
+        'Search, Shopping and Performance Max, where each one earns it.',
+        'Run alongside Meta and TikTok rather than argued against them.',
+      ],
+    },
+    faqs: [
+      {
+        q: 'Is AdWords the same as Google Ads?',
+        a: 'Yes. Google renamed AdWords to Google Ads in July 2018, along with a rebuild of the interface and the reporting. The account structure, the auction and the work are continuous with what came before, so an agency that only talks about the new name and an agency that only talks about the old one are describing the same job.',
+      },
+      {
+        q: 'Do you run search as well as Meta?',
+        a: 'Yes, and they answer different questions. Search captures people already looking for what you sell, which is why the intent is high and the volume is capped by demand. Meta and TikTok create the demand that search later captures. An account that only runs one of them is usually either leaving cheap conversions on the table or wondering why search volume has stopped growing.',
+      },
+      {
+        q: 'Who owns the account?',
+        a: 'You do, from the first hour. The build happens inside your own Google Ads account with your own conversion tracking, so there is no agency-owned account you rent access to and nothing to negotiate over if the relationship ends.',
+      },
+      {
+        q: 'What does it cost?',
+        a: 'It is quoted after we read the account, because the work depends on how many query themes the account genuinely needs and how much creative sits behind them. There is no figure on this page for the same reason there is no figure on the others.',
+      },
+    ],
+    related: [
+      { href: '/google-ads-consultant', title: 'Google Ads consultant', note: 'The same work, scoped as advice rather than management.' },
+      { href: '/paid-ads', title: 'Paid ads', note: 'Meta and TikTok media buying on accounts you own.' },
+      { href: '/google-ads-vs-facebook-ads', title: 'Google Ads vs Facebook Ads', note: 'Which one answers which question, and when to run both.' },
+      { href: '/services', title: 'Everything we run', note: 'Ads, content, AI systems, and advice on which you need.' },
+    ],
+    closing: {
+      h2: 'Start with the search terms report.',
+      p: 'Four fields \u2014 your email, your site, what you spend and what you are asking about. We read the account and tell you what it is paying for that it should not be, including when the answer is that it is in good shape.',
+    },
+  },
+  {
+    /* Built 7 December. "google ads consultant" is 900 a month in Australia with
+       traffic potential 900, and the SERP is genuinely open: unjumble.com.au at
+       DR 9 holds position 4 and umped.com.au at DR 17 holds 3. Three slots are
+       institutional \u2014 business.google.com at 2 and 10, Upwork at 7 \u2014 so the
+       page is written to be the useful answer in the gaps rather than to
+       outrank Google's own support pages, which is not a thing that happens.
+       It says plainly when Google's free help is enough, for the same reason
+       /ai-consultant says what we do not do: claiming otherwise loses the lead
+       at the first call. */
+    slug: 'google-ads-consultant',
+    title: 'Google Ads Consultant in Australia | Sevenam',
+    description: 'What a Google Ads consultant is for, when Google\'s own free support is enough, and when an account needs someone reading it daily instead. Sydney-based, on your own account.',
+    eyebrow: 'GOOGLE ADS CONSULTANT',
+    h1: 'Google Ads Consultant',
+    lead: 'A consultant reads the account, says what is wrong with it and tells you what to do. That is a different purchase from handing the account over, and for a lot of businesses it is the right one first.',
+    s1: {
+      h2: 'Start with the free option, honestly.',
+      paras: [
+        'Google gives most advertisers a free account representative once spend reaches a certain level, and they will restructure campaigns, apply recommendations and set up tracking at no charge. For an account that is genuinely new, that help is real and you should take it.',
+        'What it is not is independent. A Google representative is measured on what Google is measured on, so the advice reliably trends toward broader match types, more automation and higher budgets. Those are sometimes the right calls. The problem is that you have no second opinion on which times those are, and that is the gap a consultant actually fills.',
+      ],
+      items: [
+        'Google\'s free support: setup, tracking, applying recommendations.',
+        'A consultant: whether those recommendations suit your margins.',
+        'Neither one replaces reading the search terms every week.',
+      ],
+    },
+    s2: {
+      h2: 'What an engagement looks like.',
+      paras: [
+        'It starts as a read, not a retainer. The account, the conversion tracking and the search terms get gone through, and what comes back is written: what the account is paying for that it should not be, what is mistracked, what the structure makes impossible, and which of it is worth your time in what order.',
+        'Some accounts need nothing more than that. Where it goes further, the work is the same thing continued \u2014 the account read every morning, the decisions written down, and you approving them before anything moves. A model doing the reading is what makes daily affordable; a person approving is what keeps it sane.',
+      ],
+      items: [
+        'A written read of the account, with the numbers behind each point.',
+        'Conversion tracking verified before anything is judged on it.',
+        'Priorities in order, including the ones to ignore.',
+        'Ongoing only where it earns its place.',
+      ],
+    },
+    faqs: [
+      {
+        q: 'What does a Google Ads consultant do?',
+        a: 'Reads an existing account and says what is wrong with it: which queries it is paying for that it should not be, whether the conversion tracking is measuring what you think, whether the structure can support the ads you want to run, and which fixes are worth doing first. A consultant advises; an agency runs it. Plenty of accounts need the first and not yet the second.',
+      },
+      {
+        q: 'Is a consultant better than an agency?',
+        a: 'They answer different questions. If you have someone capable of executing and you need to know what to execute, a consultant is cheaper and faster. If nobody is going to do the work, advice does not help and management is the honest purchase. The wrong one is paying a retainer for execution you could do yourself, or paying for advice nobody has time to act on.',
+      },
+      {
+        q: 'Can I just use Google\'s free support instead?',
+        a: 'Often, yes, and for a brand new account you probably should. Google provides a free representative above a spend threshold who will build campaigns and apply recommendations. The limit is independence: they are measured on Google\'s outcomes, so the advice tends toward broader matching and larger budgets. A consultant is for deciding which of that suits your margins.',
+      },
+      {
+        q: 'Do you take over the account?',
+        a: 'Only if that is what the account needs, and it stays yours either way. Everything is done inside your own Google Ads account with your own conversion tracking, so there is no agency-owned account to negotiate over later.',
+      },
+      {
+        q: 'What does it cost?',
+        a: 'Quoted after we read the account, because a read and an ongoing engagement are different pieces of work and most accounts only need the first. There is no figure on this page for the same reason there is no figure on the others.',
+      },
+    ],
+    related: [
+      { href: '/adwords-agency', title: 'AdWords agency', note: 'The same work, scoped as management rather than advice.' },
+      { href: '/paid-ads', title: 'Paid ads', note: 'Meta and TikTok media buying on accounts you own.' },
+      { href: '/ai-consultant', title: 'AI consultant', note: 'What we take on in AI, and the work we send elsewhere.' },
+      { href: '/services', title: 'Everything we run', note: 'Ads, content, AI systems, and advice on which you need.' },
+    ],
+    closing: {
+      h2: 'Start with a read of the account.',
+      p: 'Four fields \u2014 your email, your site, what you spend and what you are asking about. We tell you what the account is paying for that it should not be, including when the answer is that it is already in good shape.',
+    },
+  },
 ];
 
 /* The hero sub-lead defaults to SUPPORT, which describes the Meta install. That
@@ -2678,6 +2858,37 @@ const OWNERSHIP_BROAD = {
     'Every decision written down, with the numbers behind it.',
   ],
 };
+
+/* OWNERSHIP names the Meta Business Manager, the ad account and the pixel.
+   A paid-search page owns different things, so naming the Meta assets there is
+   the same category error SUPPORT made on the automation pages. */
+const OWNERSHIP_SEARCH = {
+  h2: 'What you own at the end of it.',
+  paras: [
+    "Everything is built inside your own Google Ads account from the first hour \u2014 the campaigns, the conversion tracking and the tag, the audience lists, the ad copy and the reporting. There is no agency-owned account that you rent access to, and nothing to negotiate over if the relationship ends.",
+    "That single structural choice is what makes the rest of it possible. An arrangement where the provider owns the asset has to be renewed; one where you own it has to be earned.",
+  ],
+  items: [
+    'Your Google Ads account, your conversion tracking, your copy. Always.',
+    'Priced to the work, quoted once we have read the account.',
+    'Month to month, with no notice period.',
+    'Every decision written down, with the numbers behind it.',
+  ],
+};
+
+const SUPPORT_SEARCH = "Sevenam runs your search account on your own Google Ads login \u2014 which queries you pay for, the copy that answers them, and written decisions every morning telling you exactly what to change that day. One fixed setup fee, a fixed monthly, priced to the work.";
+
+for (const slug of ['adwords-agency', 'google-ads-consultant']) {
+  const page = PAGES.find(x => x.slug === slug);
+  if (!page) throw new Error('search support override names a slug that does not exist: ' + slug);
+  if (!page.support) page.support = SUPPORT_SEARCH;
+}
+
+for (const slug of ['adwords-agency', 'google-ads-consultant']) {
+  const page = PAGES.find(x => x.slug === slug);
+  if (!page) throw new Error('search ownership override names a slug that does not exist: ' + slug);
+  if (!page.ownership) page.ownership = OWNERSHIP_SEARCH;
+}
 
 for (const slug of ['services', 'ai-automation', 'ai-consultant', 'ai-consultant-sydney', 'tiktok-shop-australia', 'tiktok-ads-agency', 'ai-search-optimisation', 'social-media-automation']) {
   const page = PAGES.find(x => x.slug === slug);
