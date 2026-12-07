@@ -544,6 +544,15 @@ cut from 30 places. Now *"Priced to the work"* and *"One fixed fee, agreed befor
 anything starts."* Grep for `not your spend` and `invoice doesn` as well as the usual
 phrasings.
 
+**It survived a fourth time, on `/paid-ads`, found 6 December.** The homepage trust
+band was fixed during the split — but `/paid-ads` had already been copied from
+`index.html`, so the copy kept *"Priced to the work, not your spend"* and *"Triple
+your budget and our invoice doesn't move."* at the same line numbers. Both now match
+the homepage. This is what the note above about the two files sharing markup means in
+practice: **when you fix one of `index`/`paid-ads`, grep the other immediately**, and
+do not trust that a sweep done before 6 December covered `/paid-ads` at all, because
+the file did not exist yet.
+
 **Content automation was added on 6 December as positioning, not as a page.** It is a
 card on the homepage and an item on `/services`, pointing at
 `/social-media-automation`. **Do not build `/content-automation`** — the table above
@@ -735,6 +744,25 @@ with a suburb swapped in is thin content that reads like it.
 `tiktok ads agency melbourne` (150). A control on `ai consultant brisbane` returned a
 full SERP, so the tool works — Ahrefs simply has **no observation of those SERPs**,
 which makes those volumes modelled rather than measured. **Do not build on them.**
+
+**A missing Ahrefs SERP means the volume is unverified, not that the demand is
+absent — corrected 6 December.** The rule above was read as "no demand" for
+`ai agency australia` (350) and `ai consultant australia` (150), and that was wrong.
+A WebSearch check returns a full, commercial SERP for `ai agency australia`, held
+**almost entirely by directories**: Clutch `/au/consulting/ai/strategy` (twice,
+including page 2), the **National AI Centre AI Directory** (twice), Semrush Agency
+Partners `/list/ai-optimization/australia` (twice), DesignRush (twice), Digital
+Agency Network, CSIRO's AI capabilities directory, plus vendor listicles from
+aisuperior and SmartOSC. There is barely an agency's own homepage on it. So the
+correct conclusion on those terms is neither "no demand" nor "write a page" — it is
+**get listed**, which is the same answer the US AI-SEO listicles and
+`ecommerce agency australia` gave. When `serp-overview` comes back empty, run
+WebSearch before concluding anything about demand.
+
+Search Console agrees the demand is real and we are simply invisible: across the
+AI terms, `ai advertising agency` has 48 impressions at position **64.7**,
+`ai ads agency` 7 at 46.7, `ai agency` 2 at 75.5, and `try ai marketing platform`
+14 at position **15.9** — about 80 impressions, nothing ranked better than 35th.
 
 **The Brisbane SERP is the single most encouraging thing found in this account.**
 `ttsolutions.com.au` at **DR 0 ranks position 5**; DR 7 holds 9 and DR 21 holds 10.
@@ -1176,6 +1204,85 @@ to the Resend account owner's own address. The real message is never in the resp
 body — the client is the public — so read it with `get_runtime_errors` for route
 `/api/lead`, or in the function logs.
 
+
+## `ai automation agency australia` is the most open SERP in this account (6 December)
+
+Measured 6 December: **500 a month at difficulty 26**, and **nothing on the SERP sits
+above DR 39**.
+
+| Pos | Domain | DR | Backlinks | Traffic |
+| --- | --- | --- | --- | --- |
+| 1 | aiautomationagency.com.au | 24 | 1,390 | 136 |
+| 3 | aivy.com.au | 27 | 346 | 72 |
+| 4 | ailabaustralia.com | 32 | 1,362 | 12 |
+| 7 | hyphn.com.au | **12** | **0** | 6 |
+| 8 | lightningventures.com.au | **16** | **1** | — |
+| 9 | authenticai.com.au | 39 | **0** | — |
+| 10 | braive.com.au | **3** | **1** | — |
+
+DR 3 with one backlink holds position 10 and DR 12 with none holds position 7. That is
+**more open than the Brisbane AI-consulting SERP**, which was the previous best found.
+Three of the ranking URLs are themselves listicles — team400.ai (DR 55),
+codecurators.com.au (**DR 0**) and edisonai.au (DR 4) — so the round-up format places
+here even though the AU round-up *terms* have no volume.
+
+**`/ai-automation` was retargeted onto it** rather than given a new page: title, meta
+description, eyebrow and `h1` now carry the agency term, and the `h1` is
+`AI Automation Agency, Australia`. The page still covers `ai automation` (1,700), but
+that term is definitional and walled by Microsoft, AWS and Zapier, so it was never the
+winnable half. The lesson applied here is `/ai-marketing-agency`'s: it sat at position
+54 on a 600-a-month term with an `h1` that did not contain the words it ranked for.
+
+**Two FAQs were lifted verbatim from the SERP's People Also Ask block** — "What does an
+AI automation agency do?" and a working-across-Australia question. PAA phrasing is what
+wins a snippet and what an assistant lifts; it is the same tactic as the TikTok Shop
+availability cluster. The other two PAA questions on that SERP, if ever wanted, are
+"What are some AI automation agencies?" and "What are the top 10 AI companies in
+Australia?".
+
+## Do not build a directory of our own. Get listed in theirs.
+
+Asked and answered 6 December. **Australian demand for the round-up format is zero**:
+`best ai agency australia` **0**, `top ai agencies australia` **0**, `best ai agencies`
+**0** (AU), `ai agency directory` **0**, `best ai consulting firms australia` **0**,
+`best digital marketing agencies australia` 20, `top marketing agencies australia` 90.
+Nobody here searches "best X", and **a page cannot create that demand** — the
+TikTok Shop page works because 1,100 a month already existed before supply did, which
+is the opposite case.
+
+**The US round-up terms are real, and they are the one open US doorway found.** The
+6 December reading that the US is walled came from *service*-term SERPs at DR 42–95;
+the round-up SERPs are not walled:
+
+| Term | US vol | Difficulty | CPC | Traffic potential |
+| --- | --- | --- | --- | --- |
+| **best ai seo agencies** | **900** | **0** | **$19** | — |
+| top ai consulting firms | 500 | 12 | $7 | **3,700** |
+| best ai consulting firms | 400 | 8 | $5 | **4,100** |
+| best ai marketing agencies | 80 | 0 | — | — |
+
+On `best ai seo agencies`, **searchforgedigital.com holds position 10 at DR 3 with zero
+backlinks**; usamaskhan.com holds 3 at DR 20 with five; qoulomb.com holds 5 at DR 34
+with one. 4,100 is the largest traffic-potential figure measured anywhere in this
+account. **And the format is already vendors ranking their own category** — ziptie.ai
+(an SEO tool) ranks AI SEO agencies and even anchors a `#how-we-ranked` section;
+leewayhertz (DR 72) and brainpool.ai rank AI consulting firms. Google ranks all of them.
+
+**If one is ever built, three rules.** Do not rank ourselves first — the pages that
+work either exclude themselves or sit mid-list, and a buyer who finds us at #1 on our
+own list discounts the page and the brand with it. Publish the criteria, because the
+criteria are the page's credibility; the honest axes are ones already written into this
+site and checkable on a competitor's own pricing page — fixed fee rather than a
+percentage of spend, a human approving before anything changes, the client owning the
+Business Manager, ad account and pixel, and creative in market weekly. And know that
+**it is a traffic play only**: a directory we own, linking out, passes equity to the
+competitors listed and earns us none, which is the opposite of the problem we have.
+
+**The listing campaign outranks all of it.** `sandlabs.com.au` reaches DR 25 on 418
+referring domains while we sit at DR 0.3 on 411. The slots on the terms a buyer
+actually uses are held by Clutch (DR 91), the National AI Centre AI Directory (DR 85),
+Semrush Agency Partners (DR 92), DesignRush, Digital Agency Network, CSIRO and Twine
+(DR 74). Joining those costs a form each. See `DIRECTORIES.md`.
 
 ## Open items
 

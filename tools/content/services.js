@@ -2218,13 +2218,38 @@ const PAGES = [
        more than twice "ai search optimisation". The adjacent dead-ends are
        deliberately not separate pages: "ai agency" (700) and "ai consulting"
        (700) have traffic potential of 30 and 40, so they belong inside a hub,
-       and "ai agents" (2,600) is difficulty 79 and not winnable at DR 0.3. */
+       and "ai agents" (2,600) is difficulty 79 and not winnable at DR 0.3.
+
+       Retargeted 6 December at "ai automation agency australia" — 500 a
+       month at difficulty 26, and the most open commercial SERP measured for
+       this site. Nothing on it sits above DR 39: braive.com.au holds position
+       10 at DR 3 with one backlink, hyphn.com.au position 7 at DR 12 with
+       none, lightningventures.com.au position 8 at DR 16 with one, and the
+       exact-match aiautomationagency.com.au holds 1 at DR 24. That is more
+       open than the Brisbane AI-consulting SERP, which was the previous best
+       found in this account. The page still covers "ai automation" (1,700),
+       but that term is definitional and walled by Microsoft, AWS and Zapier,
+       so it was never the winnable half. The h1 now carries the agency term:
+       /ai-marketing-agency sat at position 54 on a 600-a-month term for
+       months with an h1 that did not contain the words it ranked for, and
+       that was the first thing fixed when it was looked at.
+
+       "ai agency australia" (350) and "ai consultant australia" (150) are NOT
+       targeted here and must not become pages. Ahrefs returns no SERP for
+       either, which earlier reasoning took for no demand — wrongly. A
+       WebSearch check on 6 December shows the SERP is real, commercial and
+       held almost entirely by directories: Clutch, the National AI Centre AI
+       Directory, Semrush Agency Partners, DesignRush, Digital Agency Network
+       and CSIRO's capabilities directory, plus vendor listicles. There is
+       barely an agency homepage on it. Being listed is the play on those
+       terms — not a page of ours, and not a directory of our own, which
+       would compete with a DR 91 marketplace and a DR 85 .gov.au. */
     slug: 'ai-automation',
-    title: 'AI Automation for Australian Businesses | Sevenam',
-    description: 'What AI automation is once the demos stop: agents with job specs, wired to the tools you already own, with a person approving anything that spends or sends. Where it works, and where it does not.',
-    eyebrow: 'AI AUTOMATION',
-    h1: 'AI Automation',
-    lead: 'Not a chatbot bolted to your website. Agents with defined jobs, connected to the systems you already pay for, doing the work that currently waits on somebody having a spare afternoon.',
+    title: 'AI Automation Agency in Australia | Sevenam',
+    description: 'An AI automation agency working on the stack you already own: agents with written job specs, wired to your existing tools, and a person approving anything that spends or sends. Where it works, and where it does not.',
+    eyebrow: 'AI AUTOMATION AGENCY',
+    h1: 'AI Automation Agency, Australia',
+    lead: 'Not a chatbot bolted to your website. Agents with defined jobs, connected to the systems you already pay for, doing the work that currently waits on somebody having a spare afternoon. Sydney-based, building on the accounts and tools you already own.',
     s1: {
       h2: 'What it actually is.',
       paras: [
@@ -2252,6 +2277,14 @@ const PAGES = [
       ],
     },
     faqs: [
+      {
+        q: 'What does an AI automation agency do?',
+        a: 'It writes down the jobs a business currently does by hand, works out which of them a model can be trusted with, builds those on the tools the business already owns, and puts a person in front of anything that spends money or sends a message. Most of the work is specification rather than software — agreeing what a good decision looks like is the hard part, not wiring the integration.',
+      },
+      {
+        q: 'Do you only work with businesses in Sydney?',
+        a: 'No. Sevenam is based in Sydney and works with businesses across Australia and outside it. The build happens in your accounts and your own tools, so where the team sits makes little practical difference to the work; the mapping workshop that starts it runs remotely unless being in the room is worth the trip.',
+      },
       {
         q: 'Is this just ChatGPT with extra steps?',
         a: 'The model is the part that already works and it is not where the effort goes. A chat window answers a question you remembered to ask. An automation runs on a trigger, reads the systems you already own, writes back into them, and stops at an approval gate. The connections and the job specs are the build.',
