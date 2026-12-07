@@ -443,7 +443,22 @@ card shapes by counting children rather than by adding hooks. **Fold inside the
 element the content already sits in**, or it loses that element's padding and
 renders full-bleed.
 
-**The workshop image is in; the whiteboard slot is still empty.** Two slots exist:
+**Both image slots are filled as of 7 December.** `img/automation-whiteboard-a1.jpg`
+was generated with Higgsfield and fills the `figure` slot, under the caption that
+was already written for it. Three more were generated in the same pass and are in
+`img/`: `morning-approve-a1.jpg` (a person approving the day's decisions on a phone
+before sunrise), `workflow-wall-a1.jpg` (a pinned pipeline connected by thread) and
+`creative-review-a1.jpg` (two people reviewing a grid of ad stills on a monitor).
+They are photographic, carry no legible text or logos, and depict the work rather
+than any result, which keeps them clear of the no-figures and no-client rules.
+
+**Generating more: 1.5 credits buys two variants at 16:9** on the default model,
+and the account is on ultra. Generate in pairs and pick. Prompt for documentary
+editorial photography, shallow depth of field, muted premium grade, a single
+acid-yellow accent, and say "no legible text, no words, no logos" explicitly or
+the model writes gibberish signage into the frame.
+
+**The older note said the slots were empty.** Two slots exist:
 `figure` (the whiteboard system sketch, after `systemMap`) and `workshopFigure`
 (Josh running the mapping workshop, after the deliverables).
 `img/automation-workshop-a1.jpg` landed on 6 December, resized to 1600px and
@@ -1381,7 +1396,6 @@ from a session. Delete a line when it is done rather than letting this rot.
 | --- | --- | --- |
 | Forge receiving MX not added | DNS provider: `receive-apne1.forge.rmta.net`, priority 10, at the root | Josh |
 | Click and Open Tracking still on | Resend › Domains › sevenam.com.au: turn both off | Josh |
-| `/marketing-automation` whiteboard image | workshop image shipped 6 Dec; `figure` still has no chosen image. Pick one and a session can fetch and commit it | either |
 | Confirm what `LEAD_TO` points at | Vercel › Settings › Environment Variables | Josh |
 | Check whether the disavow took | pull Domain Rating, referring domains and Search Console together, from about 1 January 2027 (uploaded 3 Dec) | either |
 | Nominate for the National AI Centre AI Directory | `www.ai.gov.au/about/connect-us` (the old `/organisation-nomination` 404s): DR 85 `.gov.au`, needs the ABN, reviewed not automatic. Draft copy written 7 Dec, in the session log | Josh |
