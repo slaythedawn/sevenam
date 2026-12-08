@@ -1238,11 +1238,6 @@ const PAGES = [
       ],
       foot: 'Training is on this list for a reason. A system only we can operate is a dependency rather than an asset, and your people have to be able to change it without calling us.',
     },
-    workshopFigure: {
-      src: '/img/automation-workshop-a1.jpg',
-      alt: 'Josh Peacock mid-sentence beside a whiteboard in a brick-walled studio, one hand raised, talking through a systems map with a team scattered around the room on a couch, the floor and the edge of a desk.',
-      caption: 'The mapping workshop. A day in the room, in your office, before anything gets built.',
-    },
     explainer: {
       label: 'START HERE',
       h2: 'What marketing automation actually is.',
