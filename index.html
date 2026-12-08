@@ -96,13 +96,9 @@
     section { padding-left:20px !important; padding-right:20px !important; }
     [data-hero] { padding-top:56px !important; padding-bottom:64px !important; }
 
-    [data-approve-card] { box-shadow:none !important; }
-    [data-approve-card] [data-act] { grid-template-columns:22px 1fr !important; row-gap:6px !important; padding:16px 18px !important; }
-    [data-approve-card] [data-state] { grid-column:2 !important; justify-self:start !important; }
     [data-panel] { padding:32px 24px !important; }
-    [data-clock] { font-size:64px !important; }
   }
-  @media (max-width: 420px) { [data-clock] { font-size:52px !important; } [data-eyebrow] { white-space:normal !important; } }
+  @media (max-width: 420px) { [data-eyebrow] { white-space:normal !important; } }
 </style>
 <style>
   html, body { margin:0; padding:0; }
@@ -617,66 +613,22 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
   <section data-hero="" style="position: relative; overflow: hidden; background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px clamp(48px, 7.7vw, 96px); --scan-travel: 1230px;">
     <img data-parallax="" src="/img/ai-surface.webp" alt="" aria-hidden="true" style="position: absolute; inset: -8% 0px; width: 100%; height: 116%; object-fit: cover; opacity: 0.32; translate: 0px 2.8px;">
     <div style="position: absolute; inset: 0px; background: linear-gradient(rgba(10, 10, 10, 0.72) 0%, rgba(10, 10, 10, 0.86) 46%, rgb(10, 10, 10) 100%);"></div>
-    <div data-flash="" aria-hidden="true" style="position: absolute; inset: 0px; opacity: 0; background: radial-gradient(120% 70% at 72% 30%, rgba(216, 255, 0, 0.42) 0%, rgba(216, 255, 0, 0.08) 42%, rgba(216, 255, 0, 0) 70%); pointer-events: none;"></div>
 
-    <div data-hero-grid="" style="position: relative; max-width: 1240px; margin: 0px auto; display: grid; grid-template-columns: minmax(0px, 1.05fr) minmax(0px, 0.95fr); gap: 72px; align-items: center;">
+    <div data-hero-grid="" style="position: relative; max-width: 1240px; margin: 0px auto; max-width: 820px;">
 
       <div>
         <span data-eyebrow="" style="display: inline-flex; align-items: center; gap: 9px; background: rgb(22, 22, 19); border: 1px solid rgb(35, 35, 32); border-radius: 4px; padding: 9px 16px; font-size: 13px; font-weight: 500; color: rgb(247, 247, 245); white-space: nowrap; animation: 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) 0s 1 normal both running rise;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(216, 255, 0); animation: 2.6s ease-in-out 0s infinite normal none running pulseDot;"></span>For fast-scaling brands</span>
         <h1 style="margin: 28px 0px 0px; max-width: 22ch; font-weight: 600; font-size: clamp(40px, 6vw, 84px); line-height: 1.03; letter-spacing: -0.035em; color: rgb(255, 255, 255); animation: 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.08s 1 normal both running rise; text-wrap: balance;">A growth marketing agency. Ads, automation, AI search.</h1>
-        <p style="margin: 30px 0px 0px; max-width: 52ch; font-size: 19px; line-height: 1.65; color: rgb(181, 181, 173); animation: 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.18s 1 normal both running rise;">The advice on what to build, the systems that run it, and the media buying and content underneath, plus whether an assistant names you when a buyer asks who does this. One operator, built on accounts you own, and a straight answer on which of it you actually need, including when that is none of it yet. <span style="color: rgb(247, 247, 245); font-weight: 600;">nothing live until you approve it.</span></p>
+        <p style="margin: 30px 0px 0px; max-width: 48ch; font-size: 21px; line-height: 1.6; letter-spacing: -0.01em; color: rgb(247, 247, 245); animation: 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.18s 1 normal both running rise;">Paid media, creative, marketing automation, and getting found when a buyer asks an assistant. One operator, on accounts you own.</p>
+        <p style="margin: 18px 0px 0px; max-width: 58ch; font-size: 17px; line-height: 1.7; color: rgb(181, 181, 173); animation: 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.22s 1 normal both running rise;">A straight answer on which of it you actually need, including when that is none of it yet. <span style="color: rgb(247, 247, 245); font-weight: 600;">Nothing live until you approve it.</span></p>
         <div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; animation: 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.26s 1 normal both running rise;">
-          <a href="/apply" class="scp0" style="background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 16px; font-weight: 600; padding: 16px 26px; border-radius: 4px;">Get started</a><p style="flex: 1 0 100%; margin: 6px 0px 0px; max-width: 58ch; font-size: 15px; line-height: 1.65; color: rgb(85, 85, 79);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit: offered at our discretion and in limited numbers.</p>
+          <a href="/apply" class="scp0" style="background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 16px; font-weight: 600; padding: 16px 26px; border-radius: 4px;">Get started</a>
           <a href="/system" class="scp1" style="border: 1px solid rgb(85, 85, 79); color: rgb(247, 247, 245); font-size: 16px; font-weight: 600; padding: 15px 26px; border-radius: 4px;">See how it works</a>
         </div>
+        <p style="margin: 20px 0px 0px; max-width: 62ch; font-size: 15px; line-height: 1.6; color: rgb(181, 181, 173);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit: offered at our discretion and in limited numbers.</p>
         <p style="margin: 26px 0px 0px; font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">Fifteen minutes, no pitch deck. Or <a href="/apply" class="scp2" style="color: rgb(181, 181, 173); border-bottom: 1px solid rgb(35, 35, 32);">leave your details first</a>.</p>
       </div>
 
-      <div style="position: relative; z-index: 2; animation: 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.34s 1 normal both running rise;">
-        <div data-surfaces="" style="background: rgb(22, 22, 19); border: 1px solid rgb(35, 35, 32); border-radius: 8px; overflow: hidden;">
-          <div style="display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 18px 22px; border-bottom: 1px solid rgb(35, 35, 32);">
-            <span style="font-size: 15px; font-weight: 600; letter-spacing: -0.01em; color: rgb(247, 247, 245);">One operator, every surface</span>
-            <span data-surf-badge="" style="flex-shrink: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(181, 181, 173);">Overnight</span>
-          </div>
-          <div data-surf="0" style="display: flex; align-items: flex-start; gap: 13px; min-width: 0px; padding: 18px 22px; border-bottom: 1px solid rgb(35, 35, 32);">
-            <span data-surf-dot="" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 100px; background: rgb(55, 55, 50); flex-shrink: 0; margin-top: 7px;"></span>
-            <span style="flex: 1 1 auto; min-width: 0px; display: flex; flex-direction: column; gap: 4px;">
-              <span style="font-size: 15px; letter-spacing: -0.01em; color: rgb(247, 247, 245);">Paid media</span>
-              <span style="font-size: 13px; line-height: 1.5; color: rgb(181, 181, 173);">Meta and Google, bought on your own accounts</span>
-            </span>
-            <span data-surf-state="" style="flex-shrink: 0; font-size: 13px; text-align: right; color: rgb(181, 181, 173); margin-top: 2px;">Idle</span>
-          </div>
-          <div data-surf="1" style="display: flex; align-items: flex-start; gap: 13px; min-width: 0px; padding: 18px 22px; border-bottom: 1px solid rgb(35, 35, 32);">
-            <span data-surf-dot="" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 100px; background: rgb(55, 55, 50); flex-shrink: 0; margin-top: 7px;"></span>
-            <span style="flex: 1 1 auto; min-width: 0px; display: flex; flex-direction: column; gap: 4px;">
-              <span style="font-size: 15px; letter-spacing: -0.01em; color: rgb(247, 247, 245);">Creative</span>
-              <span style="font-size: 13px; line-height: 1.5; color: rgb(181, 181, 173);">New angles built and in market every week</span>
-            </span>
-            <span data-surf-state="" style="flex-shrink: 0; font-size: 13px; text-align: right; color: rgb(181, 181, 173); margin-top: 2px;">Idle</span>
-          </div>
-          <div data-surf="2" style="display: flex; align-items: flex-start; gap: 13px; min-width: 0px; padding: 18px 22px; border-bottom: 1px solid rgb(35, 35, 32);">
-            <span data-surf-dot="" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 100px; background: rgb(55, 55, 50); flex-shrink: 0; margin-top: 7px;"></span>
-            <span style="flex: 1 1 auto; min-width: 0px; display: flex; flex-direction: column; gap: 4px;">
-              <span style="font-size: 15px; letter-spacing: -0.01em; color: rgb(247, 247, 245);">Automation</span>
-              <span style="font-size: 13px; line-height: 1.5; color: rgb(181, 181, 173);">The follow-up that used to be somebody’s afternoon</span>
-            </span>
-            <span data-surf-state="" style="flex-shrink: 0; font-size: 13px; text-align: right; color: rgb(181, 181, 173); margin-top: 2px;">Idle</span>
-          </div>
-          <div data-surf="3" style="display: flex; align-items: flex-start; gap: 13px; min-width: 0px; padding: 18px 22px;">
-            <span data-surf-dot="" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 100px; background: rgb(55, 55, 50); flex-shrink: 0; margin-top: 7px;"></span>
-            <span style="flex: 1 1 auto; min-width: 0px; display: flex; flex-direction: column; gap: 4px;">
-              <span style="font-size: 15px; letter-spacing: -0.01em; color: rgb(247, 247, 245);">AI search</span>
-              <span style="font-size: 13px; line-height: 1.5; color: rgb(181, 181, 173);">Named when a buyer asks an assistant who does this</span>
-            </span>
-            <span data-surf-state="" style="flex-shrink: 0; font-size: 13px; text-align: right; color: rgb(181, 181, 173); margin-top: 2px;">Idle</span>
-          </div>
-          <div data-surf-gate="" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; min-width: 0px; padding: 19px 22px; border-top: 1px solid rgb(35, 35, 32); background: rgb(10, 10, 10);">
-            <span data-gate-label="" style="flex-shrink: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(181, 181, 173);">The gate</span>
-            <span style="flex: 1 1 200px; min-width: 0px; font-size: 15px; line-height: 1.55; color: rgb(201, 201, 194);">Nothing moves until you approve it.</span>
-          </div>
-        </div>
-        <p style="margin: 18px 0px 0px; font-size: 14px; line-height: 1.6; color: rgb(181, 181, 173);">An illustration of the work, not a live account.</p>
-      </div>
     </div>
 
     <div style="position: relative; max-width: 1240px; margin: 72px auto 0px; padding-top: 32px; border-top: 1px solid rgb(35, 35, 32); min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px;">
@@ -968,7 +920,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
       <span>Growth systems built with AI and technology. Ours runs at seven.</span>
     </div>
   </div></footer></div></div>
-<script src="/site.js?v=13733fba" defer></script>
+<script src="/site.js?v=32d58b93" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
