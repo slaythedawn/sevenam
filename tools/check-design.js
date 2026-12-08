@@ -72,6 +72,37 @@ function checkDesignInner(file, html, fail) {
   for (const [, c] of html.matchAll(/font-size: (clamp\([^)]*\))/g)) {
     if (!CLAMPS.includes(c)) fail(file, `off-scale ${c}: off the display ramp set in DESIGN.md`);
   }
+  /* Ground-change headroom.
+
+     Sections carry `padding-top: 0` where the one above them shares a ground,
+     so a stacked run does not double up. That is correct, and it has one
+     exception: across a change of ground the previous section's bottom padding
+     sits on the far side of a visible colour edge and does nothing for the
+     section below it, so the first line lands flush against the boundary.
+
+     Measured on the homepage before this rule existed: the "Everything we run"
+     section had 0px between its top edge and its first line of text, at 390px
+     and at 1280px alike, directly under an Ink band. */
+  {
+    const SECTION = /<section([^>]*?)style="([^"]*)"/g;
+    const isInk = (v) => ['rgb(10,10,10)', 'rgb(22,22,19)', '#0a0a0a', '#161613']
+      .includes(v.replace(/\s/g, '').toLowerCase());
+    let prev = null;
+    for (const [, , style] of html.matchAll(SECTION)) {
+      const pad = /padding:\s*([^;"]+)/.exec(style);
+      if (!pad) continue;
+      const bg = /background(?:-color)?:\s*(rgb\([^)]*\)|#[0-9a-fA-F]{3,8})/.exec(style);
+      const ground = bg && isInk(bg[1]) ? 'ink' : 'paper';
+      const top = (pad[1].trim().match(/clamp\([^)]*\)|[-\w.%]+/) || [])[0];
+      if (prev !== null && ground !== prev && (top === '0' || top === '0px')) {
+        fail(file, 'section changes ground but has no top padding: across a colour '
+          + 'edge the band above cannot pad it, so its first line sits flush. '
+          + 'See Section rhythm in DESIGN.md');
+      }
+      prev = ground;
+    }
+  }
+
   /* Section rhythm. The code had drifted to eleven vertical values (88, 96,
      100, 104, 110, 112, 120, 128, 130, 132, 140) against the five steps
      DESIGN.md documents, and because every one was a desktop number applied at

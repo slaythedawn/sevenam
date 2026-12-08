@@ -161,6 +161,19 @@ a section that opens flush against the one above it still does.
 `tools/check-design.js` fails the build on a fixed vertical section padding of
 64px or more, and on any clamp not in this table.
 
+**A section that changes ground must carry its own top padding.** Sections
+otherwise take `padding-top: 0`, because the band above them shares a ground and
+its bottom padding does the work. Across a change of ground that is false: the
+padding above sits on the far side of a visible colour edge, so the first line of
+the new section lands flush against the boundary. Give it the same step top and
+bottom, because across a hard edge each side needs its own breathing room.
+
+Measured before the rule existed: the homepage's "Everything we run" section had
+**0px** between its top edge and its first line of text, at 390px and 1280px
+alike, directly under an Ink band. `figure()` had the same fault on four pages,
+since it renders straight after the Ink `systemMap()`. `check-design.js` now
+fails the build on it.
+
 ### Radius
 
 | Value | Use |

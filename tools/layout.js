@@ -408,10 +408,15 @@ function phases(ph) {
   </section>`;
 }
 
+/* Pads its own top, unlike most sections. A figure renders straight after
+   systemMap(), which is Ink, so this is a change of ground: the band above
+   has its bottom padding on the far side of a visible colour edge and cannot
+   do the work, and without this the image sits flush against the boundary.
+   Same step both sides, because across a hard edge each side needs its own. */
 function figure(f) {
   if (!f || !f.src) return '';
   if (!fs.existsSync(path.join(ROOT, f.src.replace(/^\//, '')))) return '';
-  return `<section style="padding: 0px 32px clamp(56px, 9vw, 112px); background: ${PAPER}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
+  return `<section style="padding: clamp(56px, 9vw, 112px) 32px clamp(56px, 9vw, 112px); background: ${PAPER}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <figure data-reveal="" style="margin: 0px;">
         <img loading="lazy" decoding="async" src="${esc(f.src)}" alt="${esc(f.alt)}" style="display: block; width: 100%; height: auto; border: 1px solid ${HAIRLINE_LIGHT}; border-radius: 6px;">
