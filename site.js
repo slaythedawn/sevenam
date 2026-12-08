@@ -236,6 +236,103 @@
      run and restored between cycles, so a repeat starts from exactly the state
      the HTML shipped in rather than from wherever the last cycle left off. It
      only advances while the hero is on screen and the tab is visible. */
+  /* The homepage hero's broader visual.
+
+     The Daily Read, the 07:00 clock and the approve card, argues for one line
+     of the business while the headline names four. It is the paid-media
+     product, so it now runs on /paid-ads only, where someone drilling into
+     advertising will meet it. setupHero() bails when [data-clock] is absent,
+     which is what takes it off the homepage.
+
+     This panel keeps the same beat, work done unattended that stops at a gate,
+     and runs it across every surface instead. It reports states and never
+     figures: the Daily Read card carries invented dollar amounts, and a figure
+     used as a graphic device on this site would have to be invented, so this
+     one claims nothing it cannot. */
+  function setupSurfaces() {
+    var panel = q("[data-surfaces]");
+    if (!panel) return;
+
+    var rows = qa("[data-surf]", panel),
+        badge = q("[data-surf-badge]", panel),
+        gate = q("[data-surf-gate]", panel),
+        gateLabel = q("[data-gate-label]", panel);
+    if (!rows.length) return;
+
+    var SEQ = [
+      ["Reading the account", "Changes drafted"],
+      ["Reviewing what ran", "New variants built"],
+      ["Overnight run complete", "Follow-ups drafted"],
+      ["Checking the answers", "Gaps written up"]
+    ];
+    var DONE = "Waiting for you", BODY = "#C9C9C2", HALO = "0px 0px 0px 3px rgba(216, 255, 0, 0.22)";
+
+    var sTimers = [];
+    function sLater(fn, ms) { sTimers.push(setTimeout(fn, ms)); }
+
+    /* Style for containers, text only for leaves. Restoring textContent on a
+       [data-surf] row would wipe its dot and its label, which is the bug that
+       shipped once already on the hero card. */
+    var snap = [];
+    function add(el, withText) {
+      if (el) snap.push({ el: el, text: withText ? el.textContent : null, style: el.getAttribute("style") });
+    }
+    add(badge, true);
+    add(gate, false);
+    add(gateLabel, true);
+    rows.forEach(function (row) {
+      add(row, false);
+      add(q("[data-surf-dot]", row), false);
+      add(q("[data-surf-state]", row), true);
+    });
+
+    function restore() {
+      snap.forEach(function (s) {
+        if (s.style === null) s.el.removeAttribute("style"); else s.el.setAttribute("style", s.style);
+        if (s.text !== null) s.el.textContent = s.text;
+      });
+    }
+
+    function arm() {
+      if (badge) badge.textContent = DONE;
+      if (gate) gate.style.borderTopColor = VOLT;
+      if (gateLabel) gateLabel.style.color = VOLT;
+    }
+
+    function run() {
+      sTimers.forEach(clearTimeout);
+      sTimers = [];
+      restore();
+      rows.forEach(function (row, i) {
+        var dot = q("[data-surf-dot]", row), st = q("[data-surf-state]", row),
+            seq = SEQ[i] || SEQ[SEQ.length - 1], base = 460 + i * 780;
+        sLater(function () {
+          if (dot) { dot.style.background = VOLT; dot.style.boxShadow = HALO; }
+          if (st) { st.textContent = seq[0]; st.style.color = VOLT; }
+        }, base);
+        sLater(function () { if (st) st.textContent = seq[1]; }, base + 430);
+        sLater(function () {
+          if (dot) dot.style.boxShadow = "none";
+          if (st) { st.textContent = DONE; st.style.color = BODY; }
+        }, base + 780);
+      });
+      var end = 460 + rows.length * 780;
+      sLater(arm, end);
+      sLater(run, end + 3400);
+    }
+
+    if (reduced) {
+      rows.forEach(function (row) {
+        var dot = q("[data-surf-dot]", row), st = q("[data-surf-state]", row);
+        if (dot) dot.style.background = VOLT;
+        if (st) { st.textContent = DONE; st.style.color = BODY; }
+      });
+      arm();
+      return;
+    }
+    run();
+  }
+
   function setupHero() {
     var clock = q("[data-clock]");
     if (!clock) return;
@@ -1542,6 +1639,7 @@
     setupParallax();
     setupDrift();
     setupHero();
+    setupSurfaces();
     setupFaq();
     setupCalculator();
     setupCreativeCost();

@@ -633,41 +633,49 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
       </div>
 
       <div style="position: relative; z-index: 2; animation: 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.34s 1 normal both running rise;">
-        <div style="display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap;">
-          <div style="position: relative; display: inline-flex;">
-            <span data-ring="" aria-hidden="true" style="position: absolute; inset: -24px; border: 1px solid rgb(216, 255, 0); border-radius: 50%; opacity: 0; pointer-events: none;"></span>
-            <span data-clock="" style="font-size: clamp(40px, 6vw, 84px); font-weight: 600; letter-spacing: -0.035em; line-height: 1; font-variant-numeric: tabular-nums; color: rgb(247, 247, 245); transition: color 0.4s, text-shadow 0.6s;"><span class="sc-interp">06:57</span></span>
+        <div data-surfaces="" style="background: rgb(22, 22, 19); border: 1px solid rgb(35, 35, 32); border-radius: 8px; overflow: hidden;">
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 18px 22px; border-bottom: 1px solid rgb(35, 35, 32);">
+            <span style="font-size: 15px; font-weight: 600; letter-spacing: -0.01em; color: rgb(247, 247, 245);">One operator, every surface</span>
+            <span data-surf-badge="" style="flex-shrink: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(181, 181, 173);">Overnight</span>
           </div>
-          <span data-clock-label="" style="max-width: 158px; font-size: 14px; font-weight: 600; letter-spacing: 0.1em; line-height: 1.35; text-transform: uppercase; color: rgb(85, 85, 79); transition: color 0.4s;">Reading your account</span>
+          <div data-surf="0" style="display: flex; align-items: flex-start; gap: 13px; min-width: 0px; padding: 18px 22px; border-bottom: 1px solid rgb(35, 35, 32);">
+            <span data-surf-dot="" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 100px; background: rgb(55, 55, 50); flex-shrink: 0; margin-top: 7px;"></span>
+            <span style="flex: 1 1 auto; min-width: 0px; display: flex; flex-direction: column; gap: 4px;">
+              <span style="font-size: 15px; letter-spacing: -0.01em; color: rgb(247, 247, 245);">Paid media</span>
+              <span style="font-size: 13px; line-height: 1.5; color: rgb(181, 181, 173);">Meta and Google, bought on your own accounts</span>
+            </span>
+            <span data-surf-state="" style="flex-shrink: 0; font-size: 13px; text-align: right; color: rgb(181, 181, 173); margin-top: 2px;">Idle</span>
+          </div>
+          <div data-surf="1" style="display: flex; align-items: flex-start; gap: 13px; min-width: 0px; padding: 18px 22px; border-bottom: 1px solid rgb(35, 35, 32);">
+            <span data-surf-dot="" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 100px; background: rgb(55, 55, 50); flex-shrink: 0; margin-top: 7px;"></span>
+            <span style="flex: 1 1 auto; min-width: 0px; display: flex; flex-direction: column; gap: 4px;">
+              <span style="font-size: 15px; letter-spacing: -0.01em; color: rgb(247, 247, 245);">Creative</span>
+              <span style="font-size: 13px; line-height: 1.5; color: rgb(181, 181, 173);">New angles built and in market every week</span>
+            </span>
+            <span data-surf-state="" style="flex-shrink: 0; font-size: 13px; text-align: right; color: rgb(181, 181, 173); margin-top: 2px;">Idle</span>
+          </div>
+          <div data-surf="2" style="display: flex; align-items: flex-start; gap: 13px; min-width: 0px; padding: 18px 22px; border-bottom: 1px solid rgb(35, 35, 32);">
+            <span data-surf-dot="" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 100px; background: rgb(55, 55, 50); flex-shrink: 0; margin-top: 7px;"></span>
+            <span style="flex: 1 1 auto; min-width: 0px; display: flex; flex-direction: column; gap: 4px;">
+              <span style="font-size: 15px; letter-spacing: -0.01em; color: rgb(247, 247, 245);">Automation</span>
+              <span style="font-size: 13px; line-height: 1.5; color: rgb(181, 181, 173);">The follow-up that used to be somebody’s afternoon</span>
+            </span>
+            <span data-surf-state="" style="flex-shrink: 0; font-size: 13px; text-align: right; color: rgb(181, 181, 173); margin-top: 2px;">Idle</span>
+          </div>
+          <div data-surf="3" style="display: flex; align-items: flex-start; gap: 13px; min-width: 0px; padding: 18px 22px;">
+            <span data-surf-dot="" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 100px; background: rgb(55, 55, 50); flex-shrink: 0; margin-top: 7px;"></span>
+            <span style="flex: 1 1 auto; min-width: 0px; display: flex; flex-direction: column; gap: 4px;">
+              <span style="font-size: 15px; letter-spacing: -0.01em; color: rgb(247, 247, 245);">AI search</span>
+              <span style="font-size: 13px; line-height: 1.5; color: rgb(181, 181, 173);">Named when a buyer asks an assistant who does this</span>
+            </span>
+            <span data-surf-state="" style="flex-shrink: 0; font-size: 13px; text-align: right; color: rgb(181, 181, 173); margin-top: 2px;">Idle</span>
+          </div>
+          <div data-surf-gate="" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; min-width: 0px; padding: 19px 22px; border-top: 1px solid rgb(35, 35, 32); background: rgb(10, 10, 10);">
+            <span data-gate-label="" style="flex-shrink: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(181, 181, 173);">The gate</span>
+            <span style="flex: 1 1 200px; min-width: 0px; font-size: 15px; line-height: 1.55; color: rgb(201, 201, 194);">Nothing moves until you approve it.</span>
+          </div>
         </div>
-
-        <div data-approve-card="" style="position: relative; z-index: 3; margin-top: 28px; background: rgb(17, 17, 16); border: 1px solid rgb(35, 35, 32); border-radius: 8px; overflow: hidden;">
-          <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 22px; border-bottom: 1px solid rgb(35, 35, 32);">
-            <span style="font-size: 14px; font-weight: 600; color: rgb(255, 255, 255);">Today's decisions</span>
-            <span data-badge="" style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(85, 85, 79);">Pending</span>
-          </div>
-          <div style="display: flex; flex-direction: column;">
-            <div data-act="0" style="display: grid; grid-template-columns: 26px 1fr auto; gap: 14px; align-items: center; padding: 18px 22px; border-bottom: 1px solid rgb(27, 27, 24);">
-              <span data-tick="" style="width: 22px; height: 22px; border: 1px solid rgb(85, 85, 79); border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: rgb(10, 10, 10);"></span>
-              <span style="font-size: 15px; line-height: 1.5; color: rgb(247, 247, 245);">Turn off <strong style="font-weight: 600;">Winter Range: Static 04</strong><br><span style="font-size: 13px; color: rgb(85, 85, 79);">$1,340 spent, two purchases</span></span>
-              <span data-state="" style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(85, 85, 79); white-space: nowrap;">Approve</span>
-            </div>
-            <div data-act="1" style="display: grid; grid-template-columns: 26px 1fr auto; gap: 14px; align-items: center; padding: 18px 22px; border-bottom: 1px solid rgb(27, 27, 24);">
-              <span data-tick="" style="width: 22px; height: 22px; border: 1px solid rgb(85, 85, 79); border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: rgb(10, 10, 10);"></span>
-              <span style="font-size: 15px; line-height: 1.5; color: rgb(247, 247, 245);">Raise <strong style="font-weight: 600;">Prospecting: Broad</strong> to $520/day<br><span style="font-size: 13px; color: rgb(85, 85, 79);">CPA holding at $38.10 for nine days</span></span>
-              <span data-state="" style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(85, 85, 79); white-space: nowrap;">Approve</span>
-            </div>
-            <div data-act="2" style="display: grid; grid-template-columns: 26px 1fr auto; gap: 14px; align-items: center; padding: 18px 22px;">
-              <span data-tick="" style="width: 22px; height: 22px; border: 1px solid rgb(85, 85, 79); border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: rgb(10, 10, 10);"></span>
-              <span style="font-size: 15px; line-height: 1.5; color: rgb(247, 247, 245);">Push three new hooks live<br><span style="font-size: 13px; color: rgb(85, 85, 79);">Shipped Wednesday, tagged and ready</span></span>
-              <span data-state="" style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(85, 85, 79); white-space: nowrap;">Approve</span>
-            </div>
-          </div>
-          <div style="padding: 18px 22px; border-top: 1px solid rgb(35, 35, 32); display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;">
-            <button data-approve="" type="button" style="background: rgb(35, 35, 32); color: rgb(85, 85, 79); border: none; font-family: inherit; font-size: 15px; font-weight: 600; padding: 13px 22px; border-radius: 4px; cursor: default;">Approve all</button>
-            <span data-foot="" style="font-size: 13px; line-height: 1.5; color: rgb(85, 85, 79); max-width: 26ch;">We action approved changes in Ads Manager. You never open it.</span>
-          </div>
-        </div>
+        <p style="margin: 18px 0px 0px; font-size: 14px; line-height: 1.6; color: rgb(181, 181, 173);">An illustration of the work, not a live account.</p>
       </div>
     </div>
 
@@ -960,7 +968,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
       <span>Growth systems built with AI and technology. Ours runs at seven.</span>
     </div>
   </div></footer></div></div>
-<script src="/site.js?v=32d58b93" defer></script>
+<script src="/site.js?v=13733fba" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
