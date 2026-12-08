@@ -1291,9 +1291,9 @@ const PAGES = [
     /* Renders only once this file is in img/. Until then the page builds
        and validates exactly as it does now: see figure() in layout.js. */
     figure: {
-      src: '/img/automation-whiteboard-a2.jpg',
-      alt: 'A whiteboard sketch of the same three-part system: signal in on the left, the repository in the middle, agents on the right, and one approval bar underneath all three.',
-      caption: 'The same shape, drawn the way it gets drawn on a first call.',
+      src: '/img/system-plate-b1.jpg',
+      alt: 'Macro photograph of a machined charcoal plate, a regular array of countersunk holes receding into shadow, one of them carrying an acid-yellow insert.',
+      caption: 'Built to the tolerances of the account you already have, not a template you move into.',
     },
     systemMap: {
       label: 'HOW IT WORKS',
@@ -2033,6 +2033,11 @@ const PAGES = [
        that nobody can guarantee a citation, and anyone promising one is selling
        something -- is the page's strongest asset, not a hedge. */
     slug: 'ai-search-optimisation',
+    figure: {
+      src: '/img/tolerance-b1.jpg',
+      alt: 'Macro photograph of two machined parts meeting along a tight seam, a thin acid-yellow shim visible in the joint.',
+      caption: 'Being found is a fit between what you publish and what an assistant is willing to repeat.',
+    },
     title: 'AI Search Optimisation and GEO in Australia | Sevenam',
     description: 'Ranking earns a link; being cited earns the answer. What actually decides whether an assistant names your brand, what nobody can promise, and how to find out where you stand now.',
     eyebrow: 'AI SEARCH', h1: 'AI Search Optimisation',
@@ -2143,6 +2148,11 @@ const PAGES = [
        is the conventional taxonomy and hides the actual argument. Not an SEO
        target: /ai-marketing-agency and /ai-automation carry those terms. */
     slug: 'services',
+    figure: {
+      src: '/img/components-b1.jpg',
+      alt: 'Macro photograph of precision machined components laid out apart on a black surface: a charcoal plate, two turned steel spacers, an acid-yellow collar and a steel dowel.',
+      caption: 'Every part of it is separable. You do not have to buy all of it, and what you do buy is yours.',
+    },
     title: 'Services: AI Automation, AI Search and the Ad Account | Sevenam',
     description: 'Two kinds of work: the AI services a business needs now, and the standard marketing jobs AI does better than the way they are done today. One system, with a person approving every change.',
     eyebrow: 'SERVICES',
@@ -2252,6 +2262,11 @@ const PAGES = [
        terms, not a page of ours, and not a directory of our own, which
        would compete with a DR 91 marketplace and a DR 85 .gov.au. */
     slug: 'ai-automation',
+    figure: {
+      src: '/img/machined-edge-b1.jpg',
+      alt: 'Macro photograph of the chamfered edge of a machined aluminium component, a bead-blasted face meeting a bright cut edge, with one acid-yellow anodised part in frame.',
+      caption: 'Automation is a finish, not a feature: the difference between a job done and a job done the same way every time.',
+    },
     title: 'AI Automation Agency in Australia | Sevenam',
     description: 'An AI automation agency working on the stack you already own: agents with written job specs, wired to your existing tools, and a person approving anything that spends or sends. Where it works, and where it does not.',
     eyebrow: 'AI AUTOMATION AGENCY',
