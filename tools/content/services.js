@@ -82,6 +82,11 @@ const PAGES = [
   },
   {
     slug: 'ad-creative',
+    figure: {
+      src: '/img/vision-crop-c1.jpg',
+      alt: 'A backlit amber bottle in a dark studio, with thin acid-yellow crop frames of several proportions laid over it and fine alignment lines running off frame.',
+      caption: 'Every placement wants a different crop. Deciding which, for every asset, is the part that used to eat a week.',
+    },
     skipOwnership: true,
     gallery: {
       label: 'Recent output from the line',
@@ -1191,6 +1196,11 @@ const PAGES = [
 
   {
     slug: 'marketing-automation',
+    figure: {
+      src: '/img/vision-detect-c1.jpg',
+      alt: 'A jar and a folded knit in a dark studio, each inside a thin acid-yellow wireframe box drawn in perspective, with hairline guides converging off frame.',
+      caption: 'Before anything can be automated it has to be read, and read the same way every morning.',
+    },
     founderNote: {
       quote: 'The decision that arrives at 7am is the thing I was doing manually for clients every morning anyway: written down, made repeatable, and handed to the person who actually owns the account.',
       context: 'Every check is read by me, not handed to an account manager.',
@@ -1293,11 +1303,6 @@ const PAGES = [
     eyebrow: 'MARKETING AUTOMATION', h1: 'Marketing Automation',
     /* Renders only once this file is in img/. Until then the page builds
        and validates exactly as it does now: see figure() in layout.js. */
-    figure: {
-      src: '/img/system-plate-b1.jpg',
-      alt: 'Macro photograph of a machined charcoal plate, a regular array of countersunk holes receding into shadow, one of them carrying an acid-yellow insert.',
-      caption: 'Built to the tolerances of the account you already have, not a template you move into.',
-    },
     systemMap: {
       label: 'HOW IT WORKS',
       h2: 'A system that remembers what works.',
@@ -2037,9 +2042,9 @@ const PAGES = [
        something -- is the page's strongest asset, not a hedge. */
     slug: 'ai-search-optimisation',
     figure: {
-      src: '/img/tolerance-b1.jpg',
-      alt: 'Macro photograph of two machined parts meeting along a tight seam, a thin acid-yellow shim visible in the joint.',
-      caption: 'Being found is a fit between what you publish and what an assistant is willing to repeat.',
+      src: '/img/vision-crop-c2.jpg',
+      alt: 'A backlit amber bottle framed by nested acid-yellow crop marks in a dark studio, with a faint grid behind it.',
+      caption: 'Being cited is being legible: an assistant has to be able to see what you are before it will repeat it.',
     },
     title: 'AI Search Optimisation and GEO in Australia | Sevenam',
     description: 'Ranking earns a link; being cited earns the answer. What actually decides whether an assistant names your brand, what nobody can promise, and how to find out where you stand now.',
@@ -2151,14 +2156,14 @@ const PAGES = [
        is the conventional taxonomy and hides the actual argument. Not an SEO
        target: /ai-marketing-agency and /ai-automation carry those terms. */
     slug: 'services',
+    figure: {
+      src: '/img/vision-structure-c1.jpg',
+      alt: 'Five product stills at different depths in a dark studio, each inside a thin acid-yellow wireframe box, joined by lines branching from a single point.',
+      caption: 'One operator across all of it, or any part of it on its own. The structure is the product.',
+    },
     founderNote: {
       quote: 'I built Sevenam because I kept watching good brands pay a percentage of a budget they’d scaled themselves, for work the platform had already automated.',
       context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
-    },
-    figure: {
-      src: '/img/components-b1.jpg',
-      alt: 'Macro photograph of precision machined components laid out apart on a black surface: a charcoal plate, two turned steel spacers, an acid-yellow collar and a steel dowel.',
-      caption: 'Every part of it is separable. You do not have to buy all of it, and what you do buy is yours.',
     },
     title: 'Services: AI Automation, AI Search and the Ad Account | Sevenam',
     description: 'Two kinds of work: the AI services a business needs now, and the standard marketing jobs AI does better than the way they are done today. One system, with a person approving every change.',
@@ -2270,9 +2275,9 @@ const PAGES = [
        would compete with a DR 91 marketplace and a DR 85 .gov.au. */
     slug: 'ai-automation',
     figure: {
-      src: '/img/machined-edge-b1.jpg',
-      alt: 'Macro photograph of the chamfered edge of a machined aluminium component, a bead-blasted face meeting a bright cut edge, with one acid-yellow anodised part in frame.',
-      caption: 'Automation is a finish, not a feature: the difference between a job done and a job done the same way every time.',
+      src: '/img/vision-structure-c2.jpg',
+      alt: 'Product stills in a dark studio, each inside a thin acid-yellow wireframe box, connected by lines branching out from one node on the left.',
+      caption: 'An automation is a job description before it is software: what arrives, what it touches, what comes back.',
     },
     title: 'AI Automation Agency in Australia | Sevenam',
     description: 'An AI automation agency working on the stack you already own: agents with written job specs, wired to your existing tools, and a person approving anything that spends or sends. Where it works, and where it does not.',
