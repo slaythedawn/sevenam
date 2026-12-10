@@ -74,6 +74,7 @@ function hero(p) {
   return `<section style="background: ${INK}; color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px clamp(56px, 9vw, 112px);">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; color: ${VOLT};">${esc(p.eyebrow)}</span>
+      ${founder(p)}
       <h1 style="margin: 26px 0px 0px; max-width: 22ch; font-size: clamp(40px, 6vw, 84px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.04; color: rgb(255, 255, 255); text-wrap: balance;">${esc(p.h1)}</h1>
       <p style="margin: 32px 0px 0px; max-width: 60ch; font-size: 21px; font-weight: 500; line-height: 1.5; letter-spacing: -0.01em; color: rgb(247, 247, 245);">${esc(p.lead)}</p>
       <p style="margin: 24px 0px 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: ${INK_TEXT};">${esc(p.support)}</p>
@@ -413,6 +414,21 @@ function phases(ph) {
    has its bottom padding on the far side of a visible colour edge and cannot
    do the work, and without this the image sits flush against the boundary.
    Same step both sides, because across a hard edge each side needs its own. */
+/* Who you actually deal with, before the headline.
+
+   A real photograph, the only one on the site, cropped from the portrait on
+   /about. There is no generated likeness here and there must never be: one was
+   shipped on 6 December, captioned as documentation of a real workshop, and
+   removed on 8 December. A fake founder is a worse trust problem than no photo.
+
+   It renders inside the hero rather than as a section under it, because under
+   it the face landed around 1,100px down and nobody scrolling past the fold
+   ever saw it. Opt out with `founder: false`. */
+function founder(p) {
+  if (p && p.founder === false) return '';
+  return `<div style="margin-top: 20px; display: flex; align-items: center; gap: 11px; flex-wrap: wrap; min-width: 0px;"><img loading="eager" decoding="async" width="36" height="36" src="/img/josh-avatar-b1.webp" alt="Josh Peacock, who runs Sevenam." style="width: 36px; height: 36px; border-radius: 100px; flex-shrink: 0; object-fit: cover; border: 1px solid ${HAIRLINE_DARK};"><span style="flex: 1 1 260px; min-width: 0px; font-size: 14px; line-height: 1.6; color: ${INK_TEXT};">Run by <strong style="color: rgb(247, 247, 245); font-weight: 600;">Josh Peacock</strong> in Sydney. Fifteen years inside ecommerce ad accounts.</span></div>`;
+}
+
 function figure(f) {
   if (!f || !f.src) return '';
   if (!fs.existsSync(path.join(ROOT, f.src.replace(/^\//, '')))) return '';
