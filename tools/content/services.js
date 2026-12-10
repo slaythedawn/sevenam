@@ -470,6 +470,10 @@ const PAGES = [
   },
   {
     slug: 'digital-marketing-agency',
+    founderNote: {
+      quote: 'I have run these accounts. You are not handing yours over.',
+      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+    },
     pills: { label: 'Digital marketing by city', links: [
       { href: '/digital-marketing-agency-sydney', label: 'Sydney' },
       { href: '/digital-marketing-agency-melbourne', label: 'Melbourne' },
@@ -1187,6 +1191,10 @@ const PAGES = [
 
   {
     slug: 'marketing-automation',
+    founderNote: {
+      quote: 'The decision that arrives at 7am is the thing I was doing manually for clients every morning anyway: written down, made repeatable, and handed to the person who actually owns the account.',
+      context: 'Every check is read by me, not handed to an account manager.',
+    },
     sectionsSplit: 1,
     ownership: { render: 'columns', accent: true, listLabel: 'WHAT YOU KEEP' },
     foldProse: true,
@@ -2143,6 +2151,10 @@ const PAGES = [
        is the conventional taxonomy and hides the actual argument. Not an SEO
        target: /ai-marketing-agency and /ai-automation carry those terms. */
     slug: 'services',
+    founderNote: {
+      quote: 'I built Sevenam because I kept watching good brands pay a percentage of a budget they’d scaled themselves, for work the platform had already automated.',
+      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+    },
     figure: {
       src: '/img/components-b1.jpg',
       alt: 'Macro photograph of precision machined components laid out apart on a black surface: a charcoal plate, two turned steel spacers, an acid-yellow collar and a steel dowel.',
@@ -2974,6 +2986,7 @@ function build() {
     qualifier: p.qualifier,
     /* Renders only once the image file exists in img/. See figure() in layout.js. */
     figure: p.figure,
+    founderNote: p.founderNote,
     workshopFigure: p.workshopFigure,
     /* The engagement drawn as a four-phase rail, above the prose. */
     phases: p.phases,

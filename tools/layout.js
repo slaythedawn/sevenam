@@ -74,7 +74,6 @@ function hero(p) {
   return `<section style="background: ${INK}; color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px clamp(56px, 9vw, 112px);">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; color: ${VOLT};">${esc(p.eyebrow)}</span>
-      ${founder(p)}
       <h1 style="margin: 26px 0px 0px; max-width: 22ch; font-size: clamp(40px, 6vw, 84px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.04; color: rgb(255, 255, 255); text-wrap: balance;">${esc(p.h1)}</h1>
       <p style="margin: 32px 0px 0px; max-width: 60ch; font-size: 21px; font-weight: 500; line-height: 1.5; letter-spacing: -0.01em; color: rgb(247, 247, 245);">${esc(p.lead)}</p>
       <p style="margin: 24px 0px 0px; max-width: 64ch; font-size: 17px; line-height: 1.7; color: ${INK_TEXT};">${esc(p.support)}</p>
@@ -414,19 +413,40 @@ function phases(ph) {
    has its bottom padding on the far side of a visible colour edge and cannot
    do the work, and without this the image sits flush against the boundary.
    Same step both sides, because across a hard edge each side needs its own. */
-/* Who you actually deal with, before the headline.
+/* Josh, in his own words, on a handful of pages.
 
-   A real photograph, the only one on the site, cropped from the portrait on
-   /about. There is no generated likeness here and there must never be: one was
-   shipped on 6 December, captioned as documentation of a real workshop, and
-   removed on 8 December. A fake founder is a worse trust problem than no photo.
+   Not a byline on all 96: that was tried on 10 December and it read as
+   furniture rather than as a person. This is fewer placements with more in
+   them, so a reader knows who they are buying from.
 
-   It renders inside the hero rather than as a section under it, because under
-   it the face landed around 1,100px down and nobody scrolling past the fold
-   ever saw it. Opt out with `founder: false`. */
-function founder(p) {
-  if (p && p.founder === false) return '';
-  return `<div style="margin-top: 20px; display: flex; align-items: center; gap: 11px; flex-wrap: wrap; min-width: 0px;"><img loading="eager" decoding="async" width="36" height="36" src="/img/josh-avatar-b1.webp" alt="Josh Peacock, who runs Sevenam." style="width: 36px; height: 36px; border-radius: 100px; flex-shrink: 0; object-fit: cover; border: 1px solid ${HAIRLINE_DARK};"><span style="flex: 1 1 260px; min-width: 0px; font-size: 14px; line-height: 1.6; color: ${INK_TEXT};">Run by <strong style="color: rgb(247, 247, 245); font-weight: 600;">Josh Peacock</strong> in Sydney. Fifteen years inside ecommerce ad accounts.</span></div>`;
+   **Every quote here is lifted verbatim from /about.** Words are never written
+   for him and attributed to him, for the same reason the photograph is real:
+   one generated likeness shipped on 6 December and came out on 8 December, and
+   an invented quote is the same problem in text. If a page needs a line he has
+   not said, ask him for it.
+
+   Opt in with `founderNote: { quote, context }`. It is Paper and follows
+   whatever is above it, so it pads its own top. */
+function founderNote(n) {
+  if (!n || !n.quote) return '';
+  const pad = 'clamp(48px, 7.7vw, 96px)';
+  return `<section style="padding: ${pad} 32px ${pad}; background: ${PAPER}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
+    <div style="max-width: 1240px; margin: 0px auto; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 40px; align-items: start;">
+      <div style="min-width: 0px; display: flex; align-items: center; gap: 18px;">
+        <img loading="lazy" decoding="async" width="104" height="104" src="/img/josh-quote-b1.webp" alt="Josh Peacock, who runs Sevenam." style="width: 104px; height: 104px; border-radius: 6px; flex-shrink: 0; object-fit: cover; border: 1px solid ${HAIRLINE_LIGHT};">
+        <div style="min-width: 0px;">
+          <span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: ${PAPER_TEXT};">Who you deal with</span>
+          <span style="display: block; margin-top: 8px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; color: ${INK};">Josh Peacock</span>
+          <span style="display: block; margin-top: 4px; font-size: 14px; line-height: 1.6; color: ${PAPER_TEXT};">Founder, Sevenam. Sydney.</span>
+        </div>
+      </div>
+      <div style="min-width: 0px;">
+        <p style="margin: 0px; max-width: 46ch; font-size: clamp(24px, 2.6vw, 34px); font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; color: ${INK};">${esc(n.quote)}</p>
+        ${n.context ? `<p style="margin: 20px 0px 0px; max-width: 62ch; font-size: 15px; line-height: 1.7; color: ${PAPER_TEXT};">${esc(n.context)}</p>` : ''}
+        <a href="/about" style="display: inline-block; margin-top: 20px; font-size: 15px; font-weight: 600; color: ${INK}; border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding-bottom: 2px; text-decoration: none;">More about Josh</a>
+      </div>
+    </div>
+  </section>`;
 }
 
 function figure(f) {
@@ -1219,6 +1239,7 @@ function page(p) {
        automation pillar sets phases and workshopFigure. */
     ...secs.slice(0, cut).map((s, i) => renderSection(s, i)),
     phases(p.phases),
+    founderNote(p.founderNote),
     figure(p.workshopFigure),
     ...secs.slice(cut).map((s, i) => renderSection(s, i + cut)),
     accordion(p.accordion),
