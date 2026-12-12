@@ -433,7 +433,7 @@ function founderNote(n) {
   return `<section style="padding: ${pad} 32px ${pad}; background: ${PAPER}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 40px; align-items: start;">
       <div style="min-width: 0px; display: flex; align-items: center; gap: 18px;">
-        <img loading="lazy" decoding="async" width="104" height="104" src="/img/josh-quote-b1.webp" alt="Josh Peacock, who runs Sevenam." style="width: 104px; height: 104px; border-radius: 6px; flex-shrink: 0; object-fit: cover; border: 1px solid ${HAIRLINE_LIGHT};">
+        <img loading="lazy" decoding="async" width="104" height="104" src="/img/josh-smile-d1.webp" alt="Josh Peacock, who runs Sevenam." style="width: 104px; height: 104px; border-radius: 6px; flex-shrink: 0; object-fit: cover; border: 1px solid ${HAIRLINE_LIGHT};">
         <div style="min-width: 0px;">
           <span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: ${PAPER_TEXT};">Who you deal with</span>
           <span style="display: block; margin-top: 8px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; color: ${INK};">Josh Peacock</span>
