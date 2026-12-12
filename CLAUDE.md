@@ -622,10 +622,24 @@ content on the site, so it was not deleted: it was moved.
 - **The homepage now runs** hero → trust band → **Everything we run** → case studies →
   six things → approval → closing. Services lead, proof follows. It dropped from
   ~18,900px to ~8,200px on desktop.
-- **The headline is `Ads, automation, and getting found by AI.`** The previous one,
-  *"A growth marketing agency. The AI reads. You decide."*, was killed by Josh after
-  seeing it live: it did not work and it did not cover the range. The approval-card
-  visual stays, because the mechanic is worth showing even when it is not the headline.
+- **The headline is `A growth marketing agency. Ads, email, automation, AI search.`**
+  It has moved three times: *"A growth marketing agency. The AI reads. You decide."* was
+  killed by Josh after seeing it live, then `Ads, automation, and getting found by AI.`,
+  then the current line, which leads with what the business is and lists the range after
+  it. The approval-card visual stays, because the mechanic is worth showing even when it
+  is not the headline. **The headline now names four lines and the `<title>` mirrors it**,
+  so adding or renaming one means editing the `h1`, the lead, `<title>` and `og:title`
+  together: `check.js` compares none of them to each other.
+
+**Email was added to the headline and the services on 12 December, on measured demand.**
+Search Console had **142 impressions across email-automation phrasings in the preceding
+90 days with nothing on the site answering them**: *email marketing automation agency*
+alone was 100 impressions at position 75, and `/email-marketing-agency` was ranking for
+a phrase its own `h1` did not contain, which is the identical fault recorded above for
+`/ai-marketing-agency`. The page is now headed on the term, it is a card in **the jobs
+AI does better** rather than under AI services, and it is listed on `/services`, which
+it was missing from entirely. It was already in the footer, which is why a grep for
+`email` on the homepage looked like it was covered.
 
 **Two things were found during the split and both are worth knowing.**
 

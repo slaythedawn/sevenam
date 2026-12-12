@@ -1718,9 +1718,9 @@ const PAGES = [
   },
   {
     slug: 'email-marketing-agency',
-    title: 'Email Marketing Agency or Automation? | Sevenam',
-    description: 'Most email marketing agencies send campaigns. The return usually sits in the flows and the CRM data underneath them. What we build instead, and when an email agency is the better fit.',
-    eyebrow: 'EMAIL', h1: 'Email Marketing Agency or Automation?',
+    title: 'Email Marketing Automation Agency (Australia) | Sevenam',
+    description: 'Email marketing automation agencies mostly sell a send calendar. The return sits in the flows and the CRM data underneath the channel. What we build instead, and when a campaign agency is the better fit.',
+    eyebrow: 'EMAIL AUTOMATION', h1: 'Email Marketing Automation Agency',
     lead: 'Sending the campaign is the cheap part. The money is in what the system knows before it sends.',
     support: 'Sevenam builds the system underneath your marketing: a repository of what the market is telling you, a set of agents with real job specs, and the workflows that connect them to the CRM and the email platform you already own. Scoped and quoted after we map what you run.',
     trust: ['Built on your own accounts', 'Quoted after we map it', 'Yours if we stop'],
@@ -2234,6 +2234,7 @@ const PAGES = [
       { href: '/google-ads-consultant', title: 'Google Ads consultant', note: 'A written read of the search account, before any retainer.' },
       { href: '/ad-creative', title: 'Ad creative', note: 'New concepts and iterations in market every week.' },
       { href: '/social-media-automation', title: 'Social media automation', note: 'Publishing and reporting without the daily handling.' },
+      { href: '/email-marketing-agency', title: 'Email marketing automation', note: 'The flows and the CRM data under the channel.' },
     ],
     closing: {
       h2: 'Start with whichever one is hurting.',
