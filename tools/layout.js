@@ -427,23 +427,41 @@ function phases(ph) {
 
    Opt in with `founderNote: { quote, context }`. It is Paper and follows
    whatever is above it, so it pads its own top. */
+/* The founder block, rebuilt 12 December. The first version put a 104px
+   thumbnail and a credibility line in a two-track grid and left most of the
+   left column empty: Josh read it as too subtle, and he was right about the
+   copy too. It led on having run ad accounts, which is a credential, not the
+   thing being sold.
+
+   So the large line is now the offer, in the site's own published words, and
+   the credential drops to the line underneath it. The portrait is the trust
+   signal; the sentence is the value proposition.
+
+   The portrait is 160x200 because the source file is 320x400 and nothing
+   larger exists. Rendering it any bigger would upscale, and a soft photograph
+   of a real person reads worse than a small sharp one, so the type carries the
+   weight instead: the claim is set on the same ramp as a section heading.
+
+   It is a wrapping flex row rather than a grid on purpose. An auto-fit grid
+   put the portrait in a 600px track and left most of it empty, which is what
+   made the block look unfinished, and theme.js rewrites grid-template-columns
+   on anything matching minmax(min(...)) at narrow widths. Flex wraps the text
+   under the portrait below about 530px with nothing to override. */
 function founderNote(n) {
-  if (!n || !n.quote) return '';
-  const pad = 'clamp(48px, 7.7vw, 96px)';
+  if (!n || !n.claim) return '';
+  const pad = 'clamp(56px, 9vw, 112px)';
   return `<section style="padding: ${pad} 32px ${pad}; background: ${PAPER}; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
-    <div style="max-width: 1240px; margin: 0px auto; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 40px; align-items: start;">
-      <div style="min-width: 0px; display: flex; align-items: center; gap: 18px;">
-        <img loading="lazy" decoding="async" width="104" height="104" src="/img/josh-smile-d1.webp" alt="Josh Peacock, who runs Sevenam." style="width: 104px; height: 104px; border-radius: 6px; flex-shrink: 0; object-fit: cover; border: 1px solid ${HAIRLINE_LIGHT};">
-        <div style="min-width: 0px;">
-          <span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: ${PAPER_TEXT};">Who you deal with</span>
-          <span style="display: block; margin-top: 8px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; color: ${INK};">Josh Peacock</span>
-          <span style="display: block; margin-top: 4px; font-size: 14px; line-height: 1.6; color: ${PAPER_TEXT};">Founder, Sevenam. Sydney.</span>
+    <div style="max-width: 1240px; margin: 0px auto; min-width: 0px; display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: flex-start;">
+      <img loading="lazy" decoding="async" width="160" height="200" src="/img/josh-smile-d1.webp" alt="Josh Peacock, who runs Sevenam." style="flex: 0 0 auto; width: 160px; height: 200px; border-radius: 6px; object-fit: cover; border: 1px solid ${HAIRLINE_LIGHT};">
+      <div style="flex: 1 1 320px; min-width: 0px;">
+        <span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: ${PAPER_TEXT};">Who you deal with</span>
+        <p style="margin: 16px 0px 0px; max-width: 24ch; font-size: clamp(26px, 3vw, 40px); font-weight: 600; line-height: 1.12; letter-spacing: -0.03em; color: ${INK};">${esc(n.claim)}</p>
+        ${n.bio ? `<p style="margin: 20px 0px 0px; max-width: 58ch; font-size: 17px; line-height: 1.65; color: ${PAPER_TEXT};">${esc(n.bio)}</p>` : ''}
+        <div style="margin-top: 24px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px;">
+          <span style="font-size: 15px; font-weight: 600; color: ${INK};">Josh Peacock</span>
+          <span style="font-size: 15px; color: ${PAPER_TEXT};">Founder, Sevenam. Sydney.</span>
+          <a href="/about" style="font-size: 15px; font-weight: 600; color: ${INK}; border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding-bottom: 2px; text-decoration: none;">More about Josh</a>
         </div>
-      </div>
-      <div style="min-width: 0px;">
-        <p style="margin: 0px; max-width: 46ch; font-size: clamp(24px, 2.6vw, 34px); font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; color: ${INK};">${esc(n.quote)}</p>
-        ${n.context ? `<p style="margin: 20px 0px 0px; max-width: 62ch; font-size: 15px; line-height: 1.7; color: ${PAPER_TEXT};">${esc(n.context)}</p>` : ''}
-        <a href="/about" style="display: inline-block; margin-top: 20px; font-size: 15px; font-weight: 600; color: ${INK}; border-bottom: 1px solid ${HAIRLINE_LIGHT}; padding-bottom: 2px; text-decoration: none;">More about Josh</a>
       </div>
     </div>
   </section>`;

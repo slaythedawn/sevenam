@@ -196,8 +196,8 @@ const PAGES = [
        bring people wanting a commission deal we do not offer. */
     slug: 'performance-marketing-agency',
     founderNote: {
-      quote: 'I\'ve run and rebuilt Meta advertising for Australian ecommerce brands through every version of this platform: manual audiences, iOS 14, the collapse of targeting as a craft, and now delivery models that decide more than any operator does.',
-      context: 'Every check is read by me, not handed to an account manager.',
+      claim: 'Your account is read before you are up. Nothing live until you approve it.',
+      bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'Performance Marketing Agency (Australia): Fixed Fee | Sevenam',
     description: 'A performance marketing agency for Australian ecommerce brands: Meta media buying, creative production and written decisions at 7am, on your own ad account for a fixed fee.',
@@ -294,8 +294,8 @@ const PAGES = [
   {
     slug: 'meta-ads-agency',
     founderNote: {
-      quote: 'I\'ve run and rebuilt Meta advertising for Australian ecommerce brands through every version of this platform: manual audiences, iOS 14, the collapse of targeting as a craft, and now delivery models that decide more than any operator does.',
-      context: 'Every check is read by me, not handed to an account manager.',
+      claim: 'Your account is read before you are up. Nothing live until you approve it.',
+      bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'Meta Ads Agency (Australia): Or a System You Own | Sevenam',
     description: 'Looking for a Meta ads agency in Australia? There is a structural alternative: a system installed on your own ad account, decisions at 7am, and a fixed fee.',
@@ -484,8 +484,8 @@ const PAGES = [
   {
     slug: 'digital-marketing-agency',
     founderNote: {
-      quote: 'I have run these accounts. You are not handing yours over.',
-      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+      claim: 'Your account is read before you are up. Nothing live until you approve it.',
+      bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     pills: { label: 'Digital marketing by city', links: [
       { href: '/digital-marketing-agency-sydney', label: 'Sydney' },
@@ -541,8 +541,8 @@ const PAGES = [
   {
     slug: 'facebook-ads-consultant',
     founderNote: {
-      quote: 'I have run these accounts. You are not handing yours over.',
-      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+      claim: 'Your account is read before you are up. Nothing live until you approve it.',
+      bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'Facebook Ads Consultant (Australia): Advice, Or Execution? | Sevenam',
     description: 'A Facebook ads consultant tells you what to do. Here is when advice is enough, when it is not, and what to buy in each case.',
@@ -1214,8 +1214,8 @@ const PAGES = [
       caption: 'Before anything can be automated it has to be read, and read the same way every morning.',
     },
     founderNote: {
-      quote: 'The decision that arrives at 7am is the thing I was doing manually for clients every morning anyway: written down, made repeatable, and handed to the person who actually owns the account.',
-      context: 'Every check is read by me, not handed to an account manager.',
+      claim: 'The read happens before you are up. Nothing moves until you approve it.',
+      bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     sectionsSplit: 1,
     ownership: { render: 'columns', accent: true, listLabel: 'WHAT YOU KEEP' },
@@ -1731,8 +1731,8 @@ const PAGES = [
   {
     slug: 'email-marketing-agency',
     founderNote: {
-      quote: 'Every check is read by me, not handed to an account manager.',
-      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+      claim: 'The follow-up is written before you are up. Nothing sends until you approve it.',
+      bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'Email Marketing Automation Agency (Australia) | Sevenam',
     description: 'Email marketing automation agencies mostly sell a send calendar. The return sits in the flows and the CRM data underneath the channel. What we build instead, and when a campaign agency is the better fit.',
@@ -2058,8 +2058,8 @@ const PAGES = [
        something -- is the page's strongest asset, not a hedge. */
     slug: 'ai-search-optimisation',
     founderNote: {
-      quote: 'I built Sevenam because I kept watching good brands pay a percentage of a budget they’d scaled themselves, for work the platform had already automated.',
-      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+      claim: 'The read happens before you are up. Nothing moves until you approve it.',
+      bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     figure: {
       src: '/img/vision-crop-c2.jpg',
@@ -2182,8 +2182,8 @@ const PAGES = [
       caption: 'One operator across all of it, or any part of it on its own. The structure is the product.',
     },
     founderNote: {
-      quote: 'I built Sevenam because I kept watching good brands pay a percentage of a budget they’d scaled themselves, for work the platform had already automated.',
-      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+      claim: 'The read happens before you are up. Nothing moves until you approve it.',
+      bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'Services: AI Automation, AI Search and the Ad Account | Sevenam',
     description: 'Two kinds of work: the AI services a business needs now, and the standard marketing jobs AI does better than the way they are done today. One system, with a person approving every change.',
@@ -2296,8 +2296,8 @@ const PAGES = [
        would compete with a DR 91 marketplace and a DR 85 .gov.au. */
     slug: 'ai-automation',
     founderNote: {
-      quote: 'I built Sevenam because I kept watching good brands pay a percentage of a budget they’d scaled themselves, for work the platform had already automated.',
-      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+      claim: 'The read happens before you are up. Nothing moves until you approve it.',
+      bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     figure: {
       src: '/img/vision-structure-c2.jpg',
@@ -2394,8 +2394,8 @@ const PAGES = [
        differentiator, not a disclaimer. */
     slug: 'ai-consultant',
     founderNote: {
-      quote: 'I built Sevenam because I kept watching good brands pay a percentage of a budget they’d scaled themselves, for work the platform had already automated.',
-      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+      claim: 'The read happens before you are up. Nothing moves until you approve it.',
+      bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'AI Consultant in Australia: Marketing and Growth | Sevenam',
     description: 'What an AI consultant should actually do, what we take on, and the work we send elsewhere. Sydney-based, marketing and growth systems only: no transformation deck.',
