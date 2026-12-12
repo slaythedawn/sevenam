@@ -559,6 +559,21 @@ input::placeholder, textarea::placeholder { color: #B5B5AD; opacity: 1; }
 button[data-tab][aria-pressed="false"] { border-color: #6B6B63 !important; }
 button[data-tab][aria-pressed="true"] { border-color: #D8FF00 !important; }
 input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #B5B5AD; opacity: 1; }
+
+/* The page stylesheet sets a { color:#0A0A0A } for every link on the site,
+   which is right on paper and invisible on ink: an autolinked term inside a
+   dark section renders #0A0A0A on #0A0A0A, 1:1. It was on 14 links across the
+   generated guides and never showed up in a text-only audit, because the colour
+   is correct in the stylesheet and only wrong where it lands. A link that names
+   its own colour, which is every button and every pill, is left alone. */
+section[style*="background: rgb(10, 10, 10)"] a:not([style*="color:"]),
+section[style*="background: rgb(22, 22, 19)"] a:not([style*="color:"]) { color: inherit; }
+
+/* Volt is a light fill and only ever carries ink text. A remap that recoloured
+   a dark section's text to paper also hit the closing CTA's button and shipped
+   it at 1.07:1; this makes the fill decide the text, so it cannot happen again. */
+a[style*="background: rgb(216, 255, 0)"],
+button[style*="background: rgb(216, 255, 0)"] { color: #0A0A0A !important; }
 </style>
 </head>
 <body>

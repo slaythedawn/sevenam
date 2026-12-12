@@ -195,6 +195,10 @@ const PAGES = [
        deliberately answered rather than targeted, because ranking for them would
        bring people wanting a commission deal we do not offer. */
     slug: 'performance-marketing-agency',
+    founderNote: {
+      quote: 'I\'ve run and rebuilt Meta advertising for Australian ecommerce brands through every version of this platform: manual audiences, iOS 14, the collapse of targeting as a craft, and now delivery models that decide more than any operator does.',
+      context: 'Every check is read by me, not handed to an account manager.',
+    },
     title: 'Performance Marketing Agency (Australia): Fixed Fee | Sevenam',
     description: 'A performance marketing agency for Australian ecommerce brands: Meta media buying, creative production and written decisions at 7am, on your own ad account for a fixed fee.',
     eyebrow: 'PERFORMANCE MARKETING', h1: 'Performance Marketing Agency',
@@ -289,6 +293,10 @@ const PAGES = [
   },
   {
     slug: 'meta-ads-agency',
+    founderNote: {
+      quote: 'I\'ve run and rebuilt Meta advertising for Australian ecommerce brands through every version of this platform: manual audiences, iOS 14, the collapse of targeting as a craft, and now delivery models that decide more than any operator does.',
+      context: 'Every check is read by me, not handed to an account manager.',
+    },
     title: 'Meta Ads Agency (Australia): Or a System You Own | Sevenam',
     description: 'Looking for a Meta ads agency in Australia? There is a structural alternative: a system installed on your own ad account, decisions at 7am, and a fixed fee.',
     eyebrow: 'META ADS', h1: 'Meta Ads Agency',
@@ -532,6 +540,10 @@ const PAGES = [
   },
   {
     slug: 'facebook-ads-consultant',
+    founderNote: {
+      quote: 'I have run these accounts. You are not handing yours over.',
+      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+    },
     title: 'Facebook Ads Consultant (Australia): Advice, Or Execution? | Sevenam',
     description: 'A Facebook ads consultant tells you what to do. Here is when advice is enough, when it is not, and what to buy in each case.',
     eyebrow: 'CONSULTING', h1: 'Facebook Ads Consultant',
@@ -1718,6 +1730,10 @@ const PAGES = [
   },
   {
     slug: 'email-marketing-agency',
+    founderNote: {
+      quote: 'Every check is read by me, not handed to an account manager.',
+      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+    },
     title: 'Email Marketing Automation Agency (Australia) | Sevenam',
     description: 'Email marketing automation agencies mostly sell a send calendar. The return sits in the flows and the CRM data underneath the channel. What we build instead, and when a campaign agency is the better fit.',
     eyebrow: 'EMAIL AUTOMATION', h1: 'Email Marketing Automation Agency',
@@ -2041,6 +2057,10 @@ const PAGES = [
        that nobody can guarantee a citation, and anyone promising one is selling
        something -- is the page's strongest asset, not a hedge. */
     slug: 'ai-search-optimisation',
+    founderNote: {
+      quote: 'I built Sevenam because I kept watching good brands pay a percentage of a budget they’d scaled themselves, for work the platform had already automated.',
+      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+    },
     figure: {
       src: '/img/vision-crop-c2.jpg',
       alt: 'A backlit amber bottle framed by nested acid-yellow crop marks in a dark studio, with a faint grid behind it.',
@@ -2275,6 +2295,10 @@ const PAGES = [
        terms, not a page of ours, and not a directory of our own, which
        would compete with a DR 91 marketplace and a DR 85 .gov.au. */
     slug: 'ai-automation',
+    founderNote: {
+      quote: 'I built Sevenam because I kept watching good brands pay a percentage of a budget they’d scaled themselves, for work the platform had already automated.',
+      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+    },
     figure: {
       src: '/img/vision-structure-c2.jpg',
       alt: 'Product stills in a dark studio, each inside a thin acid-yellow wireframe box, connected by lines branching out from one node on the left.',
@@ -2369,6 +2393,10 @@ const PAGES = [
        lose the lead at the first call. Saying what we do not do is the
        differentiator, not a disclaimer. */
     slug: 'ai-consultant',
+    founderNote: {
+      quote: 'I built Sevenam because I kept watching good brands pay a percentage of a budget they’d scaled themselves, for work the platform had already automated.',
+      context: 'Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one.',
+    },
     title: 'AI Consultant in Australia: Marketing and Growth | Sevenam',
     description: 'What an AI consultant should actually do, what we take on, and the work we send elsewhere. Sydney-based, marketing and growth systems only: no transformation deck.',
     eyebrow: 'AI CONSULTING',

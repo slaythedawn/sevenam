@@ -559,6 +559,21 @@ input::placeholder, textarea::placeholder { color: #B5B5AD; opacity: 1; }
 button[data-tab][aria-pressed="false"] { border-color: #6B6B63 !important; }
 button[data-tab][aria-pressed="true"] { border-color: #D8FF00 !important; }
 input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #B5B5AD; opacity: 1; }
+
+/* The page stylesheet sets a { color:#0A0A0A } for every link on the site,
+   which is right on paper and invisible on ink: an autolinked term inside a
+   dark section renders #0A0A0A on #0A0A0A, 1:1. It was on 14 links across the
+   generated guides and never showed up in a text-only audit, because the colour
+   is correct in the stylesheet and only wrong where it lands. A link that names
+   its own colour, which is every button and every pill, is left alone. */
+section[style*="background: rgb(10, 10, 10)"] a:not([style*="color:"]),
+section[style*="background: rgb(22, 22, 19)"] a:not([style*="color:"]) { color: inherit; }
+
+/* Volt is a light fill and only ever carries ink text. A remap that recoloured
+   a dark section's text to paper also hit the closing CTA's button and shipped
+   it at 1.07:1; this makes the fill decide the text, so it cannot happen again. */
+a[style*="background: rgb(216, 255, 0)"],
+button[style*="background: rgb(216, 255, 0)"] { color: #0A0A0A !important; }
 </style>
 </head>
 <body>
@@ -658,40 +673,40 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
   </section>
 
 
-  <section style="padding: clamp(44px, 7vw, 88px) 32px; border-bottom: 1px solid rgb(227, 227, 221);">
+  <section style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px clamp(56px, 9vw, 112px);">
     <div style="max-width: 1240px; margin: 0px auto; display: flex; flex-direction: column; gap: 36px;">
       <div style="display: flex; flex-direction: column; gap: 14px;">
-        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(85, 85, 79);">Other industries</span>
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(201, 201, 194);">Other industries</span>
         <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-          <a href="/facebook-ads-for-real-estate-agents" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Real estate</a>
-          <a href="/ndis-facebook-ads" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">NDIS</a>
-          <a href="/facebook-ads-for-healthcare" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Healthcare</a>
-          <a href="/facebook-ads-for-schools" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Schools</a>
-          <a href="/facebook-ads-for-hotels" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Hotels</a>
+          <a href="/facebook-ads-for-real-estate-agents" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Real estate</a>
+          <a href="/ndis-facebook-ads" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">NDIS</a>
+          <a href="/facebook-ads-for-healthcare" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Healthcare</a>
+          <a href="/facebook-ads-for-schools" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Schools</a>
+          <a href="/facebook-ads-for-hotels" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Hotels</a>
         </div>
       </div>
       <div style="display: flex; flex-direction: column; gap: 14px;">
-        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(85, 85, 79);">Guides</span>
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(201, 201, 194);">Guides</span>
         <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-          <a href="/what-are-meta-ads" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">What are Meta ads?</a>
-          <a href="/facebook-ads-cost-australia" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">What they cost here</a>
-          <a href="/are-facebook-ads-worth-it" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Still worth it?</a>
-          <a href="/facebook-ads-strategy" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Strategy in 2026</a>
-          <a href="/how-to-run-meta-ads-yourself" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Run them yourself</a>
-          <a href="/facebook-ads-audit" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Audit your account</a>
+          <a href="/what-are-meta-ads" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">What are Meta ads?</a>
+          <a href="/facebook-ads-cost-australia" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">What they cost here</a>
+          <a href="/are-facebook-ads-worth-it" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Still worth it?</a>
+          <a href="/facebook-ads-strategy" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Strategy in 2026</a>
+          <a href="/how-to-run-meta-ads-yourself" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Run them yourself</a>
+          <a href="/facebook-ads-audit" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Audit your account</a>
         </div>
       </div>
       <div style="display: flex; flex-direction: column; gap: 14px;">
-        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(85, 85, 79);">Where we work</span>
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(201, 201, 194);">Where we work</span>
         <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-          <a href="/facebook-ads-perth" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Perth</a>
-          <a href="/facebook-ads-melbourne" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Melbourne</a>
-          <a href="/facebook-ads-sydney" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Sydney</a>
-          <a href="/facebook-ads-brisbane" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Brisbane</a>
-          <a href="/facebook-ads-gold-coast" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Gold Coast</a>
-          <a href="/facebook-ads-sunshine-coast" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Sunshine Coast</a>
-          <a href="/facebook-ads-adelaide" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Adelaide</a>
-          <a href="/facebook-ads-canberra" class="scp2" style="border: 1px solid rgb(227, 227, 221); background: rgb(255, 255, 255); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Canberra</a>
+          <a href="/facebook-ads-perth" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Perth</a>
+          <a href="/facebook-ads-melbourne" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Melbourne</a>
+          <a href="/facebook-ads-sydney" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Sydney</a>
+          <a href="/facebook-ads-brisbane" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Brisbane</a>
+          <a href="/facebook-ads-gold-coast" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Gold Coast</a>
+          <a href="/facebook-ads-sunshine-coast" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Sunshine Coast</a>
+          <a href="/facebook-ads-adelaide" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Adelaide</a>
+          <a href="/facebook-ads-canberra" class="scp2" style="color: rgb(247, 247, 245); border: 1px solid rgb(35, 35, 32); background: rgb(22, 22, 19); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 500;">Canberra</a>
         </div>
       </div>
     </div>

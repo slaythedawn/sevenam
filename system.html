@@ -565,6 +565,21 @@ input::placeholder, textarea::placeholder { color: #B5B5AD; opacity: 1; }
 button[data-tab][aria-pressed="false"] { border-color: #6B6B63 !important; }
 button[data-tab][aria-pressed="true"] { border-color: #D8FF00 !important; }
 input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #B5B5AD; opacity: 1; }
+
+/* The page stylesheet sets a { color:#0A0A0A } for every link on the site,
+   which is right on paper and invisible on ink: an autolinked term inside a
+   dark section renders #0A0A0A on #0A0A0A, 1:1. It was on 14 links across the
+   generated guides and never showed up in a text-only audit, because the colour
+   is correct in the stylesheet and only wrong where it lands. A link that names
+   its own colour, which is every button and every pill, is left alone. */
+section[style*="background: rgb(10, 10, 10)"] a:not([style*="color:"]),
+section[style*="background: rgb(22, 22, 19)"] a:not([style*="color:"]) { color: inherit; }
+
+/* Volt is a light fill and only ever carries ink text. A remap that recoloured
+   a dark section's text to paper also hit the closing CTA's button and shipped
+   it at 1.07:1; this makes the fill decide the text, so it cannot happen again. */
+a[style*="background: rgb(216, 255, 0)"],
+button[style*="background: rgb(216, 255, 0)"] { color: #0A0A0A !important; }
 </style>
 </head>
 <body>
@@ -600,7 +615,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
         <a href="/apply" class="scp0" style="background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 16px; font-weight: 600; padding: 16px 26px; border-radius: 4px;">Get started</a>
         <a href="/pricing" class="scp1" style="border: 1px solid rgb(10, 10, 10); color: rgb(10, 10, 10); font-size: 16px; font-weight: 600; padding: 15px 26px; border-radius: 4px;">See what it costs</a>
       </div>
-        <p style="margin: 20px 0px 0px; max-width: 62ch; font-size: 15px; line-height: 1.6; color: rgb(181, 181, 173);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit: offered at our discretion and in limited numbers.</p>
+        <p style="margin: 20px 0px 0px; max-width: 62ch; font-size: 15px; line-height: 1.6; color: rgb(107, 107, 99);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit: offered at our discretion and in limited numbers.</p>
     </div>
   </section>
 
@@ -746,6 +761,24 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
             <p style="margin: 0px; font-size: 16px; line-height: 1.7; color: rgb(85, 85, 79);">Month to month on the system and on the creative. No notice period, no offboarding fee.</p>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: clamp(48px, 7.7vw, 96px) 32px clamp(48px, 7.7vw, 96px); background: rgb(247, 247, 245); border-bottom: 1px solid rgb(227, 227, 221);">
+    <div style="max-width: 1240px; margin: 0px auto; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 40px; align-items: start;">
+      <div style="min-width: 0px; display: flex; align-items: center; gap: 18px;">
+        <img loading="lazy" decoding="async" width="104" height="104" src="/img/josh-smile-d1.webp" alt="Josh Peacock, who runs Sevenam." style="width: 104px; height: 104px; border-radius: 6px; flex-shrink: 0; object-fit: cover; border: 1px solid rgb(227, 227, 221);">
+        <div style="min-width: 0px;">
+          <span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(85, 85, 79);">Who you deal with</span>
+          <span style="display: block; margin-top: 8px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; color: rgb(10, 10, 10);">Josh Peacock</span>
+          <span style="display: block; margin-top: 4px; font-size: 14px; line-height: 1.6; color: rgb(85, 85, 79);">Founder, Sevenam. Sydney.</span>
+        </div>
+      </div>
+      <div style="min-width: 0px;">
+        <p style="margin: 0px; max-width: 46ch; font-size: clamp(24px, 2.6vw, 34px); font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; color: rgb(10, 10, 10);">The decision that arrives at 7am is the thing I was doing manually for clients every morning anyway: written down, made repeatable, and handed to the person who actually owns the account.</p>
+        <p style="margin: 20px 0px 0px; max-width: 62ch; font-size: 15px; line-height: 1.7; color: rgb(85, 85, 79);">Every check is read by me, not handed to an account manager.</p>
+        <a href="/about" style="display: inline-block; margin-top: 20px; font-size: 15px; font-weight: 600; color: rgb(10, 10, 10); border-bottom: 1px solid rgb(227, 227, 221); padding-bottom: 2px; text-decoration: none;">More about Josh</a>
       </div>
     </div>
   </section>

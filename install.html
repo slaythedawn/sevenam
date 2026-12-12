@@ -559,6 +559,21 @@ input::placeholder, textarea::placeholder { color: #B5B5AD; opacity: 1; }
 button[data-tab][aria-pressed="false"] { border-color: #6B6B63 !important; }
 button[data-tab][aria-pressed="true"] { border-color: #D8FF00 !important; }
 input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #B5B5AD; opacity: 1; }
+
+/* The page stylesheet sets a { color:#0A0A0A } for every link on the site,
+   which is right on paper and invisible on ink: an autolinked term inside a
+   dark section renders #0A0A0A on #0A0A0A, 1:1. It was on 14 links across the
+   generated guides and never showed up in a text-only audit, because the colour
+   is correct in the stylesheet and only wrong where it lands. A link that names
+   its own colour, which is every button and every pill, is left alone. */
+section[style*="background: rgb(10, 10, 10)"] a:not([style*="color:"]),
+section[style*="background: rgb(22, 22, 19)"] a:not([style*="color:"]) { color: inherit; }
+
+/* Volt is a light fill and only ever carries ink text. A remap that recoloured
+   a dark section's text to paper also hit the closing CTA's button and shipped
+   it at 1.07:1; this makes the fill decide the text, so it cannot happen again. */
+a[style*="background: rgb(216, 255, 0)"],
+button[style*="background: rgb(216, 255, 0)"] { color: #0A0A0A !important; }
 </style>
 </head>
 <body>
@@ -606,7 +621,7 @@ input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #
       </div>
       <a href="/apply" class="scp0" style="display: inline-block; margin-top: 52px; background: rgb(216, 255, 0); color: rgb(10, 10, 10); font-size: 16px; font-weight: 600; padding: 16px 26px; border-radius: 4px;">Get started</a>
     </div>
-        <p style="margin: 20px 0px 0px; max-width: 62ch; font-size: 15px; line-height: 1.6; color: rgb(181, 181, 173);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit: offered at our discretion and in limited numbers.</p>
+        <p style="margin: 20px 0px 0px; max-width: 62ch; font-size: 15px; line-height: 1.6; color: rgb(107, 107, 99);">Four fields, and no call booked yet. We read what you send and tell you whether you qualify for a free marketing technology, systems and performance audit: offered at our discretion and in limited numbers.</p>
   </section>
 
   <section style="background: rgb(10, 10, 10); color: rgb(247, 247, 245); padding: clamp(56px, 9vw, 112px) 32px;">
