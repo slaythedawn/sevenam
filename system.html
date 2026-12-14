@@ -566,6 +566,43 @@ button[data-tab][aria-pressed="false"] { border-color: #6B6B63 !important; }
 button[data-tab][aria-pressed="true"] { border-color: #D8FF00 !important; }
 input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #B5B5AD; opacity: 1; }
 
+/* The hub's connectors. They were a static dashed border, which drew the shape
+   of "wired into everything" without showing anything moving through it. The
+   dashes stay the same grey; a short volt highlight travels along each wire
+   TOWARDS the core, which is the direction the data actually goes: left wires
+   sweep right, right wires sweep left. Tagged data-hub-wire="in" / "back" in
+   document order, since the grid alternates them.
+
+   The dashes are a repeating gradient rather than a border because a border
+   cannot be offset, and the highlight is a second, non-repeating layer so the
+   two can move independently. Staggered by pair so the three rows do not pulse
+   in lockstep, which reads as a loading bar rather than a system.
+
+   Hidden below 940px by each page's own stylesheet, where the hub stacks. */
+[data-hub-wire] > span {
+  height: 1px !important;
+  border-top: 0 !important;
+  background-image:
+    linear-gradient(to right, rgba(216,255,0,0) 0%, rgba(216,255,0,0.6) 50%, rgba(216,255,0,0) 100%),
+    repeating-linear-gradient(to right, #3A3A34 0 5px, rgba(0,0,0,0) 5px 11px);
+  background-size: 52px 1px, 11px 1px;
+  background-repeat: no-repeat, repeat;
+  background-position: -52px 0, 0 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-hub-wire="in"] > span   { animation: hubPulse 2.6s cubic-bezier(0.4, 0, 0.3, 1) infinite; }
+  [data-hub-wire="back"] > span { animation: hubPulseBack 2.6s cubic-bezier(0.4, 0, 0.3, 1) infinite; }
+}
+@keyframes hubPulse {
+  0%   { background-position: -52px 0, 0 0; }
+  70%, 100% { background-position: calc(100% + 52px) 0, 0 0; }
+}
+@keyframes hubPulseBack {
+  0%   { background-position: calc(100% + 52px) 0, 0 0; }
+  70%, 100% { background-position: -52px 0, 0 0; }
+}
+
+
 /* The page stylesheet sets a { color:#0A0A0A } for every link on the site,
    which is right on paper and invisible on ink: an autolinked term inside a
    dark section renders #0A0A0A on #0A0A0A, 1:1. It was on 14 links across the
@@ -668,43 +705,43 @@ button[style*="background: rgb(216, 255, 0)"] { color: #0A0A0A !important; }
       <p style="margin: 26px 0px 0px; max-width: 62ch; font-size: 17px; line-height: 1.65; color: rgb(181, 181, 173);">The old model had a person opening Ads Manager, exporting a spreadsheet and forming an opinion once a week. Here, a single agent holds your account data, your brand assets, your thresholds and your past winners at once, and works the account continuously. You stay the decision-maker; it does the reading, the making and the executing.</p>
       <div data-hub="" style="margin-top: 56px; display: grid; grid-template-columns: minmax(0px, 1fr) 48px minmax(240px, 300px) 48px minmax(0px, 1fr); grid-template-rows: repeat(3, auto); gap: 16px 0px; align-items: stretch;">
         <div data-reveal="" data-hub-node="" style="background: rgb(17, 17, 16); border: 1px solid rgb(35, 35, 32); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 7px;">
-          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Your data</span>
+          <span style="display: flex; align-items: center; gap: 9px; color: rgb(216, 255, 0);"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display: block; flex-shrink: 0;"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/></svg><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Your data</span></span>
           <span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em; color: rgb(255, 255, 255);">Meta ad account</span>
           <span style="font-size: 14px; line-height: 1.55; color: rgb(181, 181, 173);">Spend, results and creative performance pulled straight through the API: read, never guessed at.</span>
         </div>
-        <div data-hub-wire="" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52);"></span></div>
+        <div data-hub-wire="in" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52); animation-delay: 0.00s;"></span></div>
         <div data-hub-core="" style="grid-area: 1 / 3 / span 3; background: rgb(10, 10, 10); border: 1px solid rgb(216, 255, 0); border-radius: 6px; padding: 32px 28px; display: flex; flex-direction: column; justify-content: center; gap: 12px; text-align: center; align-self: center; animation: 4s ease-in-out 0s infinite normal none running voltPulse;">
           <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(216, 255, 0);">The control centre</span>
           <span style="font-size: 26px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; color: rgb(255, 255, 255);">An AI agent wired into your account</span>
           <span style="font-size: 14px; line-height: 1.6; color: rgb(181, 181, 173);">One agent with the whole picture: the numbers, your margins, your brand assets and last month's winners. It drafts; you decide.</span>
         </div>
-        <div data-hub-wire="" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52);"></span></div>
+        <div data-hub-wire="back" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52); animation-delay: 0.00s;"></span></div>
         <div data-reveal="" data-hub-node="" style="background: rgb(17, 17, 16); border: 1px solid rgb(35, 35, 32); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 7px;">
-          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Your brand</span>
+          <span style="display: flex; align-items: center; gap: 9px; color: rgb(216, 255, 0);"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display: block; flex-shrink: 0;"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><circle cx="8.8" cy="9.8" r="1.6"/><path d="M4 16.5l4.5-4.5 4 4 3-3 4.5 4.5"/></svg><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Your brand</span></span>
           <span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em; color: rgb(255, 255, 255);">Assets and past winners</span>
           <span style="font-size: 14px; line-height: 1.55; color: rgb(181, 181, 173);">Product shots, hooks and every ad that ever worked, in one place the agent can actually use.</span>
         </div>
         <div data-reveal="" data-hub-node="" style="background: rgb(17, 17, 16); border: 1px solid rgb(35, 35, 32); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 7px;">
-          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Output</span>
+          <span style="display: flex; align-items: center; gap: 9px; color: rgb(216, 255, 0);"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display: block; flex-shrink: 0;"><rect x="3" y="7.5" width="12.5" height="12.5" rx="2"/><path d="M8.5 7.5V5.5a2 2 0 0 1 2-2H19a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-2"/></svg><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Output</span></span>
           <span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em; color: rgb(255, 255, 255);">Creative generation</span>
           <span style="font-size: 14px; line-height: 1.55; color: rgb(181, 181, 173);">New concepts, cuts and formats produced from the winners: a month of testing without a shoot.</span>
         </div>
-        <div data-hub-wire="" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52);"></span></div>
-        <div data-hub-wire="" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52);"></span></div>
+        <div data-hub-wire="in" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52); animation-delay: 0.55s;"></span></div>
+        <div data-hub-wire="back" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52); animation-delay: 0.55s;"></span></div>
         <div data-reveal="" data-hub-node="" style="background: rgb(17, 17, 16); border: 1px solid rgb(35, 35, 32); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 7px;">
-          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Output</span>
+          <span style="display: flex; align-items: center; gap: 9px; color: rgb(216, 255, 0);"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display: block; flex-shrink: 0;"><path d="M14 3.5H7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5z"/><path d="M14 3.5v5h5"/><path d="M8.5 13h7M8.5 16.5h4.5"/></svg><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Output</span></span>
           <span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em; color: rgb(255, 255, 255);">Reports and briefs</span>
           <span style="font-size: 14px; line-height: 1.55; color: rgb(181, 181, 173);">The week in plain English, plus briefs for anything a human still needs to shoot or write.</span>
         </div>
         <div data-reveal="" data-hub-node="" style="background: rgb(17, 17, 16); border: 1px solid rgb(35, 35, 32); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 7px;">
-          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Guardrails</span>
+          <span style="display: flex; align-items: center; gap: 9px; color: rgb(216, 255, 0);"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display: block; flex-shrink: 0;"><path d="M12 3.2l7 2.6v5.4c0 4.2-2.8 7.4-7 9.6-4.2-2.2-7-5.4-7-9.6V5.8z"/></svg><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Guardrails</span></span>
           <span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em; color: rgb(255, 255, 255);">Your thresholds</span>
           <span style="font-size: 14px; line-height: 1.55; color: rgb(181, 181, 173);">Margins, target CPA and what counts as enough data: written down during setup, applied to every decision.</span>
         </div>
-        <div data-hub-wire="" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52);"></span></div>
-        <div data-hub-wire="" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52);"></span></div>
+        <div data-hub-wire="in" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52); animation-delay: 1.10s;"></span></div>
+        <div data-hub-wire="back" aria-hidden="true" style="display: flex; align-items: center;"><span style="width: 100%; height: 0px; border-top: 1px dashed rgb(58, 58, 52); animation-delay: 1.10s;"></span></div>
         <div data-reveal="" data-hub-node="" style="background: rgb(17, 17, 16); border: 1px solid rgb(35, 35, 32); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 7px;">
-          <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Action</span>
+          <span style="display: flex; align-items: center; gap: 9px; color: rgb(216, 255, 0);"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display: block; flex-shrink: 0;"><circle cx="12" cy="12" r="8.5"/><path d="M10.3 8.9l5.2 3.1-5.2 3.1z"/></svg><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(216, 255, 0);">Action</span></span>
           <span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em; color: rgb(255, 255, 255);">Changes made for you</span>
           <span style="font-size: 14px; line-height: 1.55; color: rgb(181, 181, 173);">You approve; the agent executes in Ads Manager. Nothing moves without a human saying yes.</span>
         </div>

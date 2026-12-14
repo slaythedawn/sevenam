@@ -179,7 +179,23 @@ design, but it also means **breaking that file breaks all 67**.
 ## Content rules: these are load-bearing
 
 - Copy on the money pages is written against search terms. **Do not rewrite it for tone.**
-- Never state a precise time for the overnight run: "Before you're up", never "02:00".
+- **No page promises a morning read any more, decided 14 December.** The mechanic
+  is real and gets explained on the call; the name stays ambiguous. About 180
+  strings came out across the four content files, the 19 hand-authored pages,
+  `site.js`, `tools/layout.js`, `tools/build-og.js` and `tools/build-llms.js`:
+  every `7am`, `07:00`, `06:57`, "before you are up", "before your morning",
+  "before your day starts", "before the office opens", "before you've had
+  coffee", "every morning", "each morning", "every night", "overnight", "first
+  thing", "while you sleep". What replaces them is the substance that was
+  always the claim: **the account is read continuously, the decisions are
+  written down with the numbers behind each one, and nothing moves until you
+  approve it.** "Daily" survives where it is a cadence rather than a time of
+  day, because a daily decision instead of a weekly one is the argument and the
+  hour it lands is not. `/pricing`'s "The daily decisions" is a product name and
+  stays. Grep for `7am`, `07:00`, `morning`, `overnight` and `coffee` before
+  believing a new page is clean: the first three sweeps each missed a phrasing.
+  The hero no longer counts to a time, it counts the decisions found and then
+  empties to zero; its hooks are `data-readout` / `data-readout-label`.
 - **No price of ours is published anywhere, on purpose.** The setup is one fixed fee,
   the daily decisions a flat monthly, creative priced by package, and marketing
   automation bespoke: all of it **quoted after we read the account**, none of it as a
@@ -671,6 +687,16 @@ records it at 80 a month with **traffic potential 0**, and `content marketing
 automation` at 60 with 10. It is a service worth naming and a page worth nothing.
 
 ## Icons and social cards
+
+`tools/icons.js` is the icon set: 19 stroke-only inline SVGs on one 24x24 grid,
+`currentColor`, documented with their rules in `DESIGN.md`. `icon(name, size)`
+**throws** on an unknown name rather than rendering nothing. They are on the
+homepage service cards, the hub nodes and `related()`'s cards. Before them the
+site had 21 SVG elements across 96 pages and no icon vocabulary at all.
+
+The footer lockup and the social cards carry the favicon mark, a volt square
+with the ink 7, **not a time**: both used to show an `07:00` chip.
+
 
 `img/favicon.svg` is the source: volt square, ink 7. The PNGs beside it
 (`favicon-32`, `apple-touch-icon`, `icon-192`, `icon-512`) are rasterised from it,
@@ -1228,6 +1254,23 @@ Ink soft `#373732` · Muted on paper `#6B6B63` · Faint on paper `#8A8A82`.
 `#9A9A92` (2.64:1) and `#8A8A82` (3.24:1) both fail AA as body text on paper:
 `#8A8A82` is legal there only at 24px, or 19px at weight 600+. Single typeface: Inter Tight.
 All animation must be disabled under `prefers-reduced-motion: reduce`.
+
+## `tools/check-contrast.js`
+
+Loads every page in Chromium at 1280 and 390 and measures **each text run
+against the background actually painted behind it**. Run it after touching
+colour, a ground, or anything in `theme.js`; it has its own CI job because it
+needs Playwright and `check.js` must stay dependency-free.
+
+It exists because `check-design.js` structurally cannot see this class of bug:
+that tool reads the markup against `DESIGN.md`, so a colour that is legal on
+the surface it was written for passes even when the cascade puts it on the
+opposite one. Three shipped in one afternoon and none was caught by eye:
+the page stylesheet's `a { color:#0A0A0A }` rendered 110 pills and 14
+autolinked terms at **1:1** inside ink sections, a closing CTA button shipped
+paper-on-volt at **1.07:1**, and three `AUDIT_LINE` copies were muted-on-ink
+over paper at 1.92:1. The theme now resolves a link with no colour of its own
+to `inherit`, and makes a volt fill decide its own text colour.
 
 ## What `tools/check.js` cannot see
 

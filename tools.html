@@ -556,6 +556,43 @@ button[data-tab][aria-pressed="false"] { border-color: #6B6B63 !important; }
 button[data-tab][aria-pressed="true"] { border-color: #D8FF00 !important; }
 input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #B5B5AD; opacity: 1; }
 
+/* The hub's connectors. They were a static dashed border, which drew the shape
+   of "wired into everything" without showing anything moving through it. The
+   dashes stay the same grey; a short volt highlight travels along each wire
+   TOWARDS the core, which is the direction the data actually goes: left wires
+   sweep right, right wires sweep left. Tagged data-hub-wire="in" / "back" in
+   document order, since the grid alternates them.
+
+   The dashes are a repeating gradient rather than a border because a border
+   cannot be offset, and the highlight is a second, non-repeating layer so the
+   two can move independently. Staggered by pair so the three rows do not pulse
+   in lockstep, which reads as a loading bar rather than a system.
+
+   Hidden below 940px by each page's own stylesheet, where the hub stacks. */
+[data-hub-wire] > span {
+  height: 1px !important;
+  border-top: 0 !important;
+  background-image:
+    linear-gradient(to right, rgba(216,255,0,0) 0%, rgba(216,255,0,0.6) 50%, rgba(216,255,0,0) 100%),
+    repeating-linear-gradient(to right, #3A3A34 0 5px, rgba(0,0,0,0) 5px 11px);
+  background-size: 52px 1px, 11px 1px;
+  background-repeat: no-repeat, repeat;
+  background-position: -52px 0, 0 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-hub-wire="in"] > span   { animation: hubPulse 2.6s cubic-bezier(0.4, 0, 0.3, 1) infinite; }
+  [data-hub-wire="back"] > span { animation: hubPulseBack 2.6s cubic-bezier(0.4, 0, 0.3, 1) infinite; }
+}
+@keyframes hubPulse {
+  0%   { background-position: -52px 0, 0 0; }
+  70%, 100% { background-position: calc(100% + 52px) 0, 0 0; }
+}
+@keyframes hubPulseBack {
+  0%   { background-position: calc(100% + 52px) 0, 0 0; }
+  70%, 100% { background-position: -52px 0, 0 0; }
+}
+
+
 /* The page stylesheet sets a { color:#0A0A0A } for every link on the site,
    which is right on paper and invisible on ink: an autolinked term inside a
    dark section renders #0A0A0A on #0A0A0A, 1:1. It was on 14 links across the

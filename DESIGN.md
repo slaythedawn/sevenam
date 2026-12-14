@@ -388,3 +388,48 @@ of each card is what carries someone to the call.
 The scale is deliberately short. If something genuinely needs a value that is
 not here, add it to this file in the same commit: an undocumented value is how
 20 font sizes happened in the first place.
+
+## Icons
+
+`tools/icons.js`. Nineteen of them, added 14 December, because the site had
+21 SVG elements across 96 pages and no icon vocabulary at all: every card was
+type, a hairline and an ordinal, which is why the service strip read as a list
+of links rather than a set of things you can buy.
+
+`icon(name, size)` returns inline SVG. An unknown name **throws**, because a
+silently missing icon is how a card ends up with a hole in it on 96 pages.
+
+The rules, so a twentieth icon drawn next year still belongs:
+
+| | |
+| --- | --- |
+| Box | 24x24, drawn on a 2px grid inside a 20px live area |
+| Stroke | 1.5px, round caps, round joins |
+| Fill | none, ever. A filled icon beside a stroked one is the loudest tell of a set that was assembled rather than drawn |
+| Colour | `currentColor`, never a token, so the same icon is correct on ink and on paper and `check-contrast.js` sees the real pair |
+| Diagonal | 45 degrees wherever one appears, matching the stroke of the 7 in `img/favicon.svg`. That one angle is the family resemblance |
+| A11y | `aria-hidden`, `focusable="false"`: every icon sits beside its own label |
+
+Default size 22px. In use: 26px on the homepage service cards, 18px on the hub
+node eyebrows, 18px on `related()`'s keep-reading cards.
+
+`target search layers signal mail flow compass quote doc check key tag bolt
+scan shield database image play arrow`
+
+## Motion
+
+All animation is off under `prefers-reduced-motion: reduce`, enforced by
+`* { animation: none !important }` in every page stylesheet.
+
+- **Reveals.** `data-reveal`, 673 of them. Fade and 22px rise, 0.7s, staggered
+  70ms per sibling within a parent and capped at 420ms. Elements already above
+  90% of the viewport on load are never armed, so nothing above the fold waits.
+- **The hub connectors.** A short volt highlight travels each dotted wire
+  **towards the core**, which is the direction the data goes: wires tagged
+  `data-hub-wire="in"` sweep right, `"back"` sweep left. 2.6s, staggered 0.55s
+  per row. The delay is written inline per wire, not with `:nth-of-type`,
+  because the hub's children are all divs and nth-of-type counted the nodes and
+  the core too.
+- **The hero.** The approval sequence on `/paid-ads`: the readout counts
+  decisions as they are found, the card rows land, the button pulses, then the
+  queue empties to 0. It loops from a snapshot. Nothing in it is a clock.

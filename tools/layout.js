@@ -3,6 +3,7 @@
    of the design bundle, so generated pages can never drift from the design. */
 const fs = require('fs');
 const path = require('path');
+const { icon } = require('./icons.js');
 
 const ROOT = path.join(__dirname, '..');
 const SHELL_SOURCE = path.join(ROOT, 'facebook-ads-sydney.html');
@@ -643,7 +644,7 @@ function pills(label, links) {
 function related(cards) {
   if (!cards || !cards.length) return '';
   const items = cards.map(c =>
-    `<a href="${esc(c.href)}" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid ${HAIRLINE_LIGHT}; border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">${esc(c.title)}</span><span style="font-size: 15px; line-height: 1.6; color: ${PAPER_TEXT};">${esc(c.note)}</span></a>`).join('\n        ');
+    `<a href="${esc(c.href)}" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid ${HAIRLINE_LIGHT}; border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">${esc(c.title)}</span><span style="font-size: 15px; line-height: 1.6; color: ${PAPER_TEXT};">${esc(c.note)}</span><span style="margin-top: 4px; color: ${PAPER_TEXT};">${icon('arrow', 18)}</span></a>`).join('\n        ');
   return `<section style="padding: clamp(48px, 7.7vw, 96px) 32px; border-bottom: 1px solid ${HAIRLINE_LIGHT};">
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: ${PAPER_TEXT};">Keep reading</span>

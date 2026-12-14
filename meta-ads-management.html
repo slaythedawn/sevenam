@@ -561,6 +561,43 @@ button[data-tab][aria-pressed="false"] { border-color: #6B6B63 !important; }
 button[data-tab][aria-pressed="true"] { border-color: #D8FF00 !important; }
 input::-webkit-input-placeholder, textarea::-webkit-input-placeholder { color: #B5B5AD; opacity: 1; }
 
+/* The hub's connectors. They were a static dashed border, which drew the shape
+   of "wired into everything" without showing anything moving through it. The
+   dashes stay the same grey; a short volt highlight travels along each wire
+   TOWARDS the core, which is the direction the data actually goes: left wires
+   sweep right, right wires sweep left. Tagged data-hub-wire="in" / "back" in
+   document order, since the grid alternates them.
+
+   The dashes are a repeating gradient rather than a border because a border
+   cannot be offset, and the highlight is a second, non-repeating layer so the
+   two can move independently. Staggered by pair so the three rows do not pulse
+   in lockstep, which reads as a loading bar rather than a system.
+
+   Hidden below 940px by each page's own stylesheet, where the hub stacks. */
+[data-hub-wire] > span {
+  height: 1px !important;
+  border-top: 0 !important;
+  background-image:
+    linear-gradient(to right, rgba(216,255,0,0) 0%, rgba(216,255,0,0.6) 50%, rgba(216,255,0,0) 100%),
+    repeating-linear-gradient(to right, #3A3A34 0 5px, rgba(0,0,0,0) 5px 11px);
+  background-size: 52px 1px, 11px 1px;
+  background-repeat: no-repeat, repeat;
+  background-position: -52px 0, 0 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-hub-wire="in"] > span   { animation: hubPulse 2.6s cubic-bezier(0.4, 0, 0.3, 1) infinite; }
+  [data-hub-wire="back"] > span { animation: hubPulseBack 2.6s cubic-bezier(0.4, 0, 0.3, 1) infinite; }
+}
+@keyframes hubPulse {
+  0%   { background-position: -52px 0, 0 0; }
+  70%, 100% { background-position: calc(100% + 52px) 0, 0 0; }
+}
+@keyframes hubPulseBack {
+  0%   { background-position: calc(100% + 52px) 0, 0 0; }
+  70%, 100% { background-position: -52px 0, 0 0; }
+}
+
+
 /* The page stylesheet sets a { color:#0A0A0A } for every link on the site,
    which is right on paper and invisible on ink: an autolinked term inside a
    dark section renders #0A0A0A on #0A0A0A, 1:1. It was on 14 links across the
@@ -725,9 +762,9 @@ button[style*="background: rgb(216, 255, 0)"] { color: #0A0A0A !important; }
     <div style="max-width: 1240px; margin: 0px auto;">
       <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(85, 85, 79);">Keep reading</span>
       <div style="margin-top: 24px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px;">
-        <a href="/system" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">How the daily decisions work</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">The mechanism, step by step.</span></a>
-        <a href="/pricing" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">How it works to buy</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">What is published and what is quoted.</span></a>
-        <a href="/facebook-ads-agency" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">Facebook ads agency</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">Or a system you own.</span></a>
+        <a href="/system" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">How the daily decisions work</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">The mechanism, step by step.</span><span style="margin-top: 4px; color: rgb(85, 85, 79);"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display: block; flex-shrink: 0;"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg></span></a>
+        <a href="/pricing" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">How it works to buy</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">What is published and what is quoted.</span><span style="margin-top: 4px; color: rgb(85, 85, 79);"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display: block; flex-shrink: 0;"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg></span></a>
+        <a href="/facebook-ads-agency" class="scp3" style="background: rgb(255, 255, 255); border: 1px solid rgb(227, 227, 221); border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 17px; font-weight: 600; letter-spacing: -0.02em;">Facebook ads agency</span><span style="font-size: 15px; line-height: 1.6; color: rgb(85, 85, 79);">Or a system you own.</span><span style="margin-top: 4px; color: rgb(85, 85, 79);"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display: block; flex-shrink: 0;"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg></span></a>
       </div>
     </div>
   </section>
