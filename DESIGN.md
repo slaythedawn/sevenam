@@ -416,6 +416,23 @@ node eyebrows, 18px on `related()`'s keep-reading cards.
 `target search layers signal mail flow compass quote doc check key tag bolt
 scan shield database image play arrow`
 
+### The tile
+
+`tile(name, size)` is the icon's dressed form and the reason the set stops
+looking like a stock pack: a volt rounded square with the mark knocked out in
+ink, which is how `img/favicon.svg` is built. 48px on the homepage service
+cards, 34px on the hub node eyebrows.
+
+Four treatments were rendered side by side before this one was picked. A bigger
+plain stroke was just bigger; an ink tile with a paper glyph was strong but read
+as generic SaaS; an outlined tile was too quiet to be worth the space.
+
+The tile is a graphic, not text, so volt's 1.6:1 against paper does not apply,
+and the glyph inside it is ink on volt, the highest-contrast pair the palette
+has. **Radius is 8px at every size**, not a ratio: the favicon's 14-of-64 would
+want 11px at 48 and 8px at 34, and 11 is not on the radius scale. Adding a value
+to that scale to make one component happy is how it ends up with twenty of them.
+
 ## Motion
 
 All animation is off under `prefers-reduced-motion: reduce`, enforced by

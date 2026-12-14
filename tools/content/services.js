@@ -2247,6 +2247,7 @@ const PAGES = [
     ],
     related: [
       { href: '/ai-automation', title: 'AI automation', note: 'Agents with job specs, wired to the tools you already own.' },
+      { href: '/ai-consultant', title: 'AI consulting', note: 'Which two jobs are worth automating, and which forty are not.' },
       { href: '/ai-search-optimisation', title: 'AI search optimisation', note: 'Whether an assistant names you in the answer itself.' },
       { href: '/marketing-automation', title: 'Marketing automation', note: 'The systems underneath the ads, built to the stack you have.' },
       { href: '/paid-ads', title: 'Paid ads', note: 'Meta and TikTok media buying on accounts you own.' },

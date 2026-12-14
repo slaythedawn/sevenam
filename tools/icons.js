@@ -76,4 +76,28 @@ function icon(name, size) {
     `aria-hidden="true" focusable="false" style="display: block; flex-shrink: 0;">${d}</svg>`;
 }
 
-module.exports = { icon, NAMES: Object.keys(P) };
+/* The tile is the icon's dressed form, and the reason the set stops looking
+   like a stock pack: a volt rounded square with the mark knocked out in ink,
+   which is exactly how img/favicon.svg is built. Four treatments were rendered
+   side by side before picking it. A bigger plain stroke was just bigger; an ink
+   tile with a paper glyph was strong but read as generic SaaS; an outlined tile
+   was too quiet to be worth the space.
+
+   It is a graphic, not text, so volt's 1.6:1 against paper does not apply, and
+   the glyph inside it is ink on volt, which is the highest contrast pair the
+   palette has. The corner radius is 12 of 48, the same ratio as the favicon's
+   14 of 64. */
+function tile(name, size) {
+  const box = size || 48;
+  const glyph = Math.round(box * 0.54);
+  /* 8px, not a ratio of the box. The favicon's 14-of-64 would want 11px at
+     48 and 8px at 34, and 11 is not on the radius scale in DESIGN.md. Adding
+     a value to that scale to make one component happy is how it ends up with
+     twenty of them, so both sizes snap to the 8 that is already there. */
+  const radius = 8;
+  return `<span style="display: inline-flex; align-items: center; justify-content: center; ` +
+    `flex-shrink: 0; width: ${box}px; height: ${box}px; border-radius: ${radius}px; ` +
+    `background: rgb(216, 255, 0); color: rgb(10, 10, 10);">${icon(name, glyph)}</span>`;
+}
+
+module.exports = { icon, tile, NAMES: Object.keys(P) };
