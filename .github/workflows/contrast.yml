@@ -1,0 +1,31 @@
+# Computed-contrast check, separate from the `check` workflow on purpose.
+#
+# check.js is the commit gate and runs with nothing installed. This one needs
+# Playwright and a browser and takes about a minute, so it gets its own job:
+# a failure here means text landed on a background it is illegible against,
+# not that a link is broken, and the job name in the failure mail says which.
+#
+# It exists because tools/check-design.js structurally cannot see this class of
+# bug. That tool reads the markup against DESIGN.md, so a colour that is legal
+# on the surface it was written for passes even when the cascade puts it on the
+# opposite one. Three shipped that way in a single afternoon, including a
+# closing CTA button at 1.07:1.
+
+name: contrast
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  contrast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save playwright@1.49.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tools/check-contrast.js
