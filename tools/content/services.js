@@ -6,7 +6,7 @@
    after the account is read. Market rates quoted on the cost pages are described
    as typical industry ranges, never as ours. */
 
-const SUPPORT = "Sevenam installs a Meta advertising system on your own ad account and runs the technology that operates it: written decisions at 7am every morning telling you exactly what to do that day. One fixed setup fee, a fixed monthly, priced to the work.";
+const SUPPORT = "Sevenam installs a Meta advertising system on your own ad account and runs the technology that operates it: written decisions telling you exactly what to change, with the number behind each one. One fixed setup fee, a fixed monthly, priced to the work.";
 
 const OWNERSHIP = {
   h2: 'What you own at the end of it.',
@@ -196,11 +196,11 @@ const PAGES = [
        bring people wanting a commission deal we do not offer. */
     slug: 'performance-marketing-agency',
     founderNote: {
-      claim: 'Your account is read before you are up. Nothing live until you approve it.',
+      claim: 'Every ad set read, every decision written down. Nothing live until you approve it.',
       bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'Performance Marketing Agency (Australia): Fixed Fee | Sevenam',
-    description: 'A performance marketing agency for Australian ecommerce brands: Meta media buying, creative production and written decisions at 7am, on your own ad account for a fixed fee.',
+    description: 'A performance marketing agency for Australian ecommerce brands: Meta media buying, creative production and written decisions, on your own ad account for a fixed fee.',
     eyebrow: 'PERFORMANCE MARKETING', h1: 'Performance Marketing Agency',
     lead: 'Paid acquisition judged on what it returns: priced on the work, not on what you spend.',
     s1: {
@@ -230,7 +230,7 @@ const PAGES = [
       ],
     },
     faqs: [
-      { q: 'Do you work with brands outside Australia?', a: "Yes. We are based in Sydney and most of the businesses we work with we have never met in person: the system is delivered remotely and the decisions land first thing in your morning, whichever morning that is. The auction does not know where your operator sits. What matters is that somebody reads the account properly and acts on it the same day." },
+      { q: 'Do you work with brands outside Australia?', a: "Yes. We are based in Sydney and most of the businesses we work with we have never met in person: the system is delivered remotely and the decisions arrive written down wherever you are. The auction does not know where your operator sits. What matters is that somebody reads the account properly and acts on it the same day." },
       { q: 'Do you work on a performance basis: a share of revenue or spend?', a: "No, and it is worth being specific about why. A commission on revenue rewards attributing demand you already had: bidding your own brand terms, retargeting people who were going to buy anyway, and reporting on last click. A percentage of spend rewards spending more. Both put the agency's interest somewhere other than yours. We quote a fixed setup and a fixed monthly against the work the account actually needs, and it does not move because you scaled." },
       { q: 'What makes an account performance marketing rather than just advertising?', a: "That you can say what a conversion is worth, that the number is measured the same way twice, and that spend moves when it changes. If any of those three is missing you are buying reach and calling it performance. It is why the first thing we do is the measurement build rather than the campaign build." },
       { q: 'Which channels do you actually run?', a: "Meta, Facebook and Instagram, and that is deliberate. It is where the depth is for Australian ecommerce, and a team spread across six platforms is not better at any of them. If your best next dollar is in search or a marketplace, we will say so rather than take the budget." },
@@ -294,11 +294,11 @@ const PAGES = [
   {
     slug: 'meta-ads-agency',
     founderNote: {
-      claim: 'Your account is read before you are up. Nothing live until you approve it.',
+      claim: 'Every ad set read, every decision written down. Nothing live until you approve it.',
       bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'Meta Ads Agency (Australia): Or a System You Own | Sevenam',
-    description: 'Looking for a Meta ads agency in Australia? There is a structural alternative: a system installed on your own ad account, decisions at 7am, and a fixed fee.',
+    description: 'Looking for a Meta ads agency in Australia? There is a structural alternative: a system installed on your own ad account, written decisions, and a fixed fee.',
     eyebrow: 'META ADS', h1: 'Meta Ads Agency',
     lead: 'Same platform, different business model.',
     s1: {
@@ -317,12 +317,12 @@ const PAGES = [
     s2: {
       h2: 'What replaces it.',
       paras: [
-        "A one-time setup that builds the account, the tracking and the measurement properly, then a system that reads it every night and writes the day's decisions in plain English. You approve what you agree with; we action it in Ads Manager.",
+        "A one-time setup that builds the account, the tracking and the measurement properly, then a system that reads it continuously and writes the decisions in plain English. You approve what you agree with; we action it in Ads Manager.",
         "Creative is ordered on demand and delivered in days, sized to what the account needs rather than to what the budget would justify as a percentage.",
       ],
       items: [
         'A setup you buy once and keep.',
-        'Written decisions each morning, approved in about a minute.',
+        'Written decisions, approved in about a minute.',
         'Creative production sized to the account, not to the fee.',
         'Reporting a non-specialist can actually audit.',
       ],
@@ -339,7 +339,7 @@ const PAGES = [
     related: [
       { href: '/facebook-ads-agency', title: 'Facebook ads agency', note: 'The same case, the other term.' },
       { href: '/agency-fee', title: 'Fee calculator', note: 'What a percentage really costs.' },
-      { href: '/system', title: 'How it works', note: 'Overnight, then 7am.' },
+      { href: '/system', title: 'How it works', note: 'Read, written, approved by you.' },
       { href: '/meta-ads-agency-new-zealand', title: 'New Zealand', note: 'A market that saturates fast.' },
     ],
   },
@@ -416,7 +416,7 @@ const PAGES = [
       ],
       items: [
         'Media buying and creative production for Meta.',
-        'Written decisions each morning, actioned in your account.',
+        'Written decisions, actioned in your account.',
         'No organic posting, no community management, no strategy decks.',
         'One fixed fee you can hold against one set of results.',
       ],
@@ -457,12 +457,12 @@ const PAGES = [
     s2: {
       h2: 'A system does not get distracted.',
       paras: [
-        "The account is read every night, without exception, and the day's decisions are written before you are up. That is not a claim about being clever; it is a claim about consistency, which is where most accounts actually lose money.",
+        "The account is read continuously, without exception, and the decisions are written down before anything changes. That is not a claim about being clever; it is a claim about consistency, which is where most accounts actually lose money.",
         "You approve what you agree with in about a minute, and we make the changes in Ads Manager for you.",
       ],
       items: [
-        'The account is read every night, not when someone gets to it.',
-        'Decisions arrive at 7am in plain English, with the numbers attached.',
+        'The account is read continuously, not when someone gets to it.',
+        'Decisions arrive in plain English, with the numbers attached.',
         'You approve; we action it in your account the same morning.',
         'Creative ordered when you need it, delivered in days.',
       ],
@@ -477,14 +477,14 @@ const PAGES = [
     closing: { h2: 'Find out what your account is leaving on the table.', p: "Fifteen minutes with Josh, no pitch deck. Usually enough to work out which two or three things are worth looking at first." },
     related: [
       { href: '/facebook-ads-agency', title: 'Facebook ads agency', note: 'The full comparison.' },
-      { href: '/system', title: 'How it works', note: 'Overnight, then 7am.' },
+      { href: '/system', title: 'How it works', note: 'Read, written, approved by you.' },
       { href: '/check', title: 'Account check', note: 'Five days, a straight read.' },
     ],
   },
   {
     slug: 'digital-marketing-agency',
     founderNote: {
-      claim: 'Your account is read before you are up. Nothing live until you approve it.',
+      claim: 'Every ad set read, every decision written down. Nothing live until you approve it.',
       bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     pills: { label: 'Digital marketing by city', links: [
@@ -541,7 +541,7 @@ const PAGES = [
   {
     slug: 'facebook-ads-consultant',
     founderNote: {
-      claim: 'Your account is read before you are up. Nothing live until you approve it.',
+      claim: 'Every ad set read, every decision written down. Nothing live until you approve it.',
       bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'Facebook Ads Consultant (Australia): Advice, Or Execution? | Sevenam',
@@ -980,7 +980,7 @@ const PAGES = [
       ],
     },
     faqs: [
-      { q: 'Do you work with brands outside Australia?', a: "Yes. We are based in Sydney and most of the businesses we work with we have never met in person: the system is delivered remotely and the decisions land first thing in your morning, whichever morning that is. The auction does not know where your operator sits. What matters is that somebody reads the account properly and acts on it the same day." },
+      { q: 'Do you work with brands outside Australia?', a: "Yes. We are based in Sydney and most of the businesses we work with we have never met in person: the system is delivered remotely and the decisions arrive written down wherever you are. The auction does not know where your operator sits. What matters is that somebody reads the account properly and acts on it the same day." },
       { q: 'Do you do email and SMS as well?', a: "No. Klaviyo work, flows and campaign sends are a different discipline and there are specialists who do it well. We will happily tell you whether your numbers say that is where the next dollar should go: quite often it is, particularly for brands with a strong first-order rate and nothing happening after it." },
       { q: 'How do we know whether acquisition is actually our problem?', a: "Look at new-customer volume against repeat rate over the last twelve months. If new customers are flat or falling while repeat holds, the constraint is acquisition. If new customers are growing and second orders are not following, it is retention, and more paid spend makes the problem larger rather than smaller. The account check puts numbers on that in five days." },
       { q: 'Is a specialist better than a full-service agency?', a: "For one channel run to depth, generally yes: a team spread across six services is not better at any of them. For a brand that genuinely needs four disciplines coordinated and has nobody in-house to coordinate them, a full-service agency can be the right answer. It depends on whether you have someone to hold the strategy." },
@@ -1003,7 +1003,7 @@ const PAGES = [
        monthly fee, now that the platform does the buying. */
     slug: 'meta-ads-management',
     title: 'Meta Ads Management: What the Monthly Work Actually Is | Sevenam',
-    description: 'What Meta ads management consists of day to day now that targeting and bidding are automated: creative volume, measurement, and a written decision every morning.',
+    description: 'What Meta ads management consists of day to day now that targeting and bidding are automated: creative volume, measurement, and a written decision with the numbers behind it.',
     eyebrow: 'META ADS MANAGEMENT', h1: 'Meta Ads Management',
     lead: 'The honest question about any monthly fee: what happens on a Tuesday.',
     s1: {
@@ -1022,18 +1022,18 @@ const PAGES = [
     s2: {
       h2: 'What the monthly covers here.',
       paras: [
-        "The account is read overnight and a written decision arrives before you are up: what to turn off, what to scale, what to replace, each with the numbers behind it. You spend about a minute on it. Nothing is actioned that you have not agreed to, and every decision stays on the record.",
+        "The account is read continuously and a written decision arrives for you: what to turn off, what to scale, what to replace, each with the numbers behind it. You spend about a minute on it. Nothing is actioned that you have not agreed to, and every decision stays on the record.",
         "Alongside that, creative is produced continuously rather than in quarterly batches, and the measurement is checked rather than assumed. The fee is a fixed monthly, priced to the work, quoted in writing once the account has been read.",
       ],
       items: [
-        'A written decision every morning, with the reasoning attached.',
+        'A written decision, with the reasoning attached.',
         'Creative produced continuously, not in quarterly batches.',
         'Measurement checked, not assumed to still be correct.',
         'A fixed monthly, month to month, with no notice period.',
       ],
     },
     faqs: [
-      { q: 'What do you actually do each day?', a: "The account is read overnight and the day's decisions are written up before you are up: which ad sets to retire, which to scale, which creative has fatigued and what replaces it, each with the numbers that led to it. You approve what you agree with, it takes about a minute, and we action that. Nothing moves without your say-so." },
+      { q: 'What do you actually do each day?', a: "The account is read continuously and the decisions are written up for you: which ad sets to retire, which to scale, which creative has fatigued and what replaces it, each with the numbers that led to it. You approve what you agree with, it takes about a minute, and we action that. Nothing moves without your say-so." },
       { q: 'How much of our time does it take?', a: "About a minute a day for whoever approves the decisions: usually a founder, a marketing coordinator or an ecommerce manager. If nobody has that minute reliably, the decisions arrive and nothing happens, and we would rather quote the end-to-end option where we do the execution ourselves." },
       { q: 'Is there a lock-in or notice period?', a: "No. It runs month to month and stops at the end of any month, with no notice period and no exit call. The account, the pixel and the creative library are yours already, so nothing has to be handed back." },
       { q: 'What does it cost?', a: "A fixed setup fee and a fixed monthly, priced to the work, and quoted in writing after the account has been read. Triple your spend and the invoice does not move. The setup fee is published on the pricing page; the monthly depends on what the account actually needs." },
@@ -1075,7 +1075,7 @@ const PAGES = [
       h2: 'How that changes the work.',
       paras: [
         "The setup starts with the feed and the measurement rather than the campaigns: a conversion defined the way finance would define it, deduplicated between the pixel and the conversions API, and margin attached to the SKUs that matter. Everything downstream inherits whatever error is left in that.",
-        "After that it is production and pace. Creative is produced continuously so a peak is not being served by concepts built three months earlier, and the daily decision retires what stopped working the morning it stopped working rather than at the next weekly call.",
+        "After that it is production and pace. Creative is produced continuously so a peak is not being served by concepts built three months earlier, and the daily decision retires what stopped working the day it stopped working rather than at the next weekly call.",
       ],
       items: [
         'Feed and measurement first; campaigns after.',
@@ -1189,7 +1189,7 @@ const PAGES = [
       ],
     },
     faqs: [
-      { q: 'Do you work with brands outside Australia?', a: "Yes. We are based in Sydney and most of the businesses we work with we have never met in person: the system is delivered remotely and the decisions land first thing in your morning, whichever morning that is. The auction does not know where your operator sits. What matters is that somebody reads the account properly and acts on it the same day." },
+      { q: 'Do you work with brands outside Australia?', a: "Yes. We are based in Sydney and most of the businesses we work with we have never met in person: the system is delivered remotely and the decisions arrive written down wherever you are. The auction does not know where your operator sits. What matters is that somebody reads the account properly and acts on it the same day." },
       { q: 'Do you run TikTok ads?', a: "No. It is a real channel and for some categories, beauty, fashion, anything with a strong demonstration, it can outperform Meta. But it needs its own creative approach rather than resized Meta assets, and doing it properly is a different specialism. We would rather point you at someone who does it well than run it adequately." },
       { q: 'Should we be on more than one platform?', a: "Once Meta is genuinely saturated: you are fed with creative, measurement is clean, and additional spend is producing worse returns rather than the same ones, then yes, a second channel is the right move. Before that point, a second channel is usually a way of avoiding the harder problem on the first." },
       { q: 'What about LinkedIn?', a: "Different buyer, different economics, and rarely the right first channel for consumer ecommerce. For considered-purchase B2B it can be, and we are not the right people for it." },
@@ -1211,10 +1211,10 @@ const PAGES = [
     figure: {
       src: '/img/vision-detect-c1.jpg',
       alt: 'A jar and a folded knit in a dark studio, each inside a thin acid-yellow wireframe box drawn in perspective, with hairline guides converging off frame.',
-      caption: 'Before anything can be automated it has to be read, and read the same way every morning.',
+      caption: 'Before anything can be automated it has to be read, and read the same way every time.',
     },
     founderNote: {
-      claim: 'The read happens before you are up. Nothing moves until you approve it.',
+      claim: 'The reading and the drafting are already done. Nothing moves until you approve it.',
       bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     sectionsSplit: 1,
@@ -1457,12 +1457,12 @@ const PAGES = [
     s2: {
       h2: 'How we work with New Zealand accounts.',
       paras: [
-        "Remotely, from Sydney, which is two hours behind Auckland, so the overnight read lands before your morning rather than after it. We are not a New Zealand company and do not pretend to be one; what we are is a system that runs on your own Business Manager, in NZD, against the auction you actually compete in.",
-        "The practical difference from a local agency is that nothing sits in a weekly call. The account is read every morning, the decisions arrive written down with the numbers behind them, and you approve what runs. When the audience is this small, the cost of leaving a losing ad set alone for six days is a much larger share of the month.",
+        "Remotely, from Sydney, which is two hours behind Auckland, so nothing has to wait for a call in either timezone. We are not a New Zealand company and do not pretend to be one; what we are is a system that runs on your own Business Manager, in NZD, against the auction you actually compete in.",
+        "The practical difference from a local agency is that nothing sits in a weekly call. The account is read continuously, the decisions arrive written down with the numbers behind them, and you approve what runs. When the audience is this small, the cost of leaving a losing ad set alone for six days is a much larger share of the month.",
       ],
       items: [
         'Your Business Manager, your ad account, your billing in NZD.',
-        'Decisions written every morning, not discussed weekly.',
+        'Decisions written down, not discussed weekly.',
         'Sydney-based and remote: no local office, and we will not claim one.',
         'The same fixed fees as our Australian work, priced to the work.',
         'Set up to expand into Australia when the domestic auction tightens.',
@@ -1555,12 +1555,12 @@ const PAGES = [
     s2: {
       h2: 'How the account is run.',
       paras: [
-        "On your own Business Manager, with the account read every morning and the day's decisions written down with the numbers behind each one. In an expensive auction the cost of a slow decision is measured directly: an ad set left running four days past the point it turned is a real number, and in Singapore it is a larger one than most markets.",
-        "We are based in Sydney and work remotely: two to three hours ahead of Singapore depending on the time of year, which means the overnight read is waiting when your day starts. We are not a Singapore agency and will not present as one.",
+        "On your own Business Manager, with the account read continuously and the decisions written down with the numbers behind each one. In an expensive auction the cost of a slow decision is measured directly: an ad set left running four days past the point it turned is a real number, and in Singapore it is a larger one than most markets.",
+        "We are based in Sydney and work remotely: two to three hours ahead of Singapore depending on the time of year, but nothing depends on it: the read is done and the decisions are waiting. We are not a Singapore agency and will not present as one.",
       ],
       items: [
         'Your Business Manager, your billing, your data.',
-        'A written decision every morning rather than a weekly call.',
+        'A written decision rather than a weekly call.',
         'Sydney-based and remote, ahead of your working day.',
         'Fixed fees that do not move when the budget does.',
         'Regional expansion assessed as a lever, not assumed.',
@@ -1653,7 +1653,7 @@ const PAGES = [
     s2: {
       h2: 'How we run it.',
       paras: [
-        "On your own Business Manager, read every morning, with the day's decisions written down and the numbers beside them. In a cheap-media market the most valuable discipline is refusing to celebrate a low cost per click: we judge the account on what reached the bank, which usually means watching blended revenue rather than the number the platform reports.",
+        "On your own Business Manager, read continuously, with the decisions written down and the numbers beside them. In a cheap-media market the most valuable discipline is refusing to celebrate a low cost per click: we judge the account on what reached the bank, which usually means watching blended revenue rather than the number the platform reports.",
         "We are Sydney-based and work remotely, two to three hours ahead of Malaysia. We do not have a local office and will not claim one, and where creative needs Malay or Chinese, the language is yours: we build the system and the testing around it.",
       ],
       items: [
@@ -1731,7 +1731,7 @@ const PAGES = [
   {
     slug: 'email-marketing-agency',
     founderNote: {
-      claim: 'The follow-up is written before you are up. Nothing sends until you approve it.',
+      claim: 'The follow-up is drafted for you. Nothing sends until you approve it.',
       bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'Email Marketing Automation Agency (Australia) | Sevenam',
@@ -1759,7 +1759,7 @@ const PAGES = [
       h2: 'What we build instead.',
       paras: [
         "We are not an email marketing agency and will not write your weekly send. What we build is the layer underneath it: a marketing data repository holding what the market is actually telling you: objections from sales calls, the language that earns replies, the offers that converted, and a set of agents with written job specs that read it, draft against it, and hand a person the decision.",
-        "In practice the first return is almost always CRM automation. Records that update themselves from real activity, lifecycle stages that move on evidence rather than on someone remembering, and lists that are correct on the morning you send rather than correct last quarter. A mediocre email into a correct segment beats an excellent one into a stale list, every time.",
+        "In practice the first return is almost always CRM automation. Records that update themselves from real activity, lifecycle stages that move on evidence rather than on someone remembering, and lists that are correct on the day you send rather than correct last quarter. A mediocre email into a correct segment beats an excellent one into a stale list, every time.",
         "Nothing goes to a customer without someone approving it. That is the whole reason this can be trusted with a live list: an agent drafts, a person agrees, and the send happens. It is scoped after we map what you run, and quoted bespoke, because a business on one clean CRM and a business running four disconnected tools are not the same job.",
       ],
       items: [
@@ -1811,9 +1811,9 @@ const PAGES = [
     s2: {
       h2: 'What we actually do, and what we do not.',
       paras: [
-        "Three things. Meta advertising installed on your own ad account and operated by written decisions every morning. The creative that feeds it, because in a market this expensive the only durable lever is what goes into the auction. And the marketing automation underneath both: the CRM, the data, the agents that read what the market is telling you and draft against it.",
+        "Three things. Meta advertising installed on your own ad account and operated by written decisions. The creative that feeds it, because in a market this expensive the only durable lever is what goes into the auction. And the marketing automation underneath both: the CRM, the data, the agents that read what the market is telling you and draft against it.",
         "We do not run your SEO, write your press releases, or manage your organic social calendar. If what you want is one supplier for all of it, a full-service Sydney agency is the right hire and we will say so on the call rather than take the work and subcontract it. What we are is the technical half done properly, on infrastructure you own outright.",
-        "We are based in Sydney, so a same-day conversation is genuinely same-day. But nothing depends on that: the account is read every morning and the decisions arrive written down whether anyone is in the room or not.",
+        "We are based in Sydney, so a same-day conversation is genuinely same-day. But nothing depends on that: the account is read continuously and the decisions arrive written down whether anyone is in the room or not.",
       ],
       items: [
         'Meta advertising, on your own Business Manager from the first hour.',
@@ -1862,9 +1862,9 @@ const PAGES = [
     s2: {
       h2: 'What we actually do, and what we do not.',
       paras: [
-        "Meta advertising on your own ad account, operated by written decisions every morning. The creative that feeds it, produced at the rate this market actually consumes rather than the rate a retainer makes convenient. And marketing automation underneath both: CRM, the data repository, agents with real job specs.",
+        "Meta advertising on your own ad account, operated by written decisions. The creative that feeds it, produced at the rate this market actually consumes rather than the rate a retainer makes convenient. And marketing automation underneath both: CRM, the data repository, agents with real job specs.",
         "We do not do SEO, PR or organic social. In a market where every second agency offers all of it, saying that out loud costs us some enquiries and saves everyone the more expensive discovery six months in. If you need the full stack, hire the full stack and let us do the paid and the systems inside it.",
-        "We work from Sydney and run Melbourne accounts remotely. There is no Melbourne office and we will not imply one: what there is instead is a read of the account before your morning, every morning, which is worth considerably more than a quarterly visit.",
+        "We work from Sydney and run Melbourne accounts remotely. There is no Melbourne office and we will not imply one: what there is instead is a read of the account that does not wait for a visit, which is worth considerably more than a quarterly visit.",
       ],
       items: [
         'Creative volume as the primary lever, because here it is the constraint.',
@@ -1913,7 +1913,7 @@ const PAGES = [
     s2: {
       h2: 'What we actually do, and what we do not.',
       paras: [
-        "Meta advertising built on your own ad account and run by written decisions every morning: one page, in plain English, telling you what to do that day. The creative that feeds it. And marketing automation across the wider business, which in a franchise or multi-site group is often where the largest return sits, because the same manual work is being repeated in every location.",
+        "Meta advertising built on your own ad account and run by written decisions: one page, in plain English, telling you what to change. The creative that feeds it. And marketing automation across the wider business, which in a franchise or multi-site group is often where the largest return sits, because the same manual work is being repeated in every location.",
         "We do not do SEO, PR or organic social. For a Brisbane business that mostly means keeping a local specialist for the local search work and using us for the paid and the systems, which is usually cheaper than one supplier billing for both.",
         "We are Sydney-based and work remotely. Same time zone for most of the year, no travel cost baked into a fee, and nothing that depends on being in the room.",
       ],
@@ -1951,7 +1951,7 @@ const PAGES = [
       paras: [
         "Perth sits two to three hours behind Sydney and Melbourne depending on the season, and almost every national agency is on the east coast. In practice that means an eastern team starts work as the Perth morning is already underway and finishes before the Perth afternoon does. A question asked at 9am in Perth is answered at lunchtime; a problem spotted on Friday afternoon in Perth reaches the account on Monday.",
         "That gap is invisible on a monthly report and expensive in an ad account. A losing ad set left running from Friday to Monday is three days of spend, and the platform does not pause while anyone is offline. It is the single most common reason a Perth business ends up feeling like it is being serviced rather than managed.",
-        "A written decision removes the problem entirely, because it does not require anyone to be awake at the same time as anyone else. The account is read overnight, the instruction is waiting before your morning, and you approve what runs. Distance from the agency stops mattering when the agency is not the bottleneck.",
+        "A written decision removes the problem entirely, because it does not require anyone to be awake at the same time as anyone else. The account is read continuously, the instruction is waiting for you, and you approve what runs. Distance from the agency stops mattering when the agency is not the bottleneck.",
       ],
       items: [
         'Two to three hours behind the agencies most likely to be pitching you.',
@@ -1964,12 +1964,12 @@ const PAGES = [
     s2: {
       h2: 'What we actually do, and what we do not.',
       paras: [
-        "Meta advertising on your own ad account with a written decision waiting each morning, which for a Perth account means genuinely each morning, not the east coast's. The creative that feeds it. And marketing automation across the business, which suits the resources-adjacent B2B common here, where the sales cycle runs long past the click and most of the value is in what the CRM does with the lead afterwards.",
+        "Meta advertising on your own ad account with a written decision waiting for you rather than a call scheduled on the east coast's clock. The creative that feeds it. And marketing automation across the business, which suits the resources-adjacent B2B common here, where the sales cycle runs long past the click and most of the value is in what the CRM does with the lead afterwards.",
         "We do not do SEO, PR or organic social. Perth has a good local market for that work and we would rather you used it than let us subcontract something we cannot audit.",
         "We are Sydney-based and remote, and we are not going to pretend the time difference is a feature. What we will say is that the operating model was built so it does not matter, and that is a stronger claim than a fly-in visit twice a year.",
       ],
       items: [
-        'The morning decision lands in your morning, not the east coast’s.',
+        'The decision is written to your account, not to a call schedule.',
         'Your Business Manager and your creative library from hour one.',
         'Automation for long B2B cycles, where the CRM does most of the work.',
         'No SEO, no PR, no organic calendar.',
@@ -1977,7 +1977,7 @@ const PAGES = [
       ],
     },
     faqs: [
-      { q: 'Does the time difference actually matter?', a: "It matters when the operating model depends on people talking. Ours does not: the account is read overnight and the instruction is written before your morning. That is the reason we can say the distance is not the issue without it being a sales line." },
+      { q: 'Does the time difference actually matter?', a: "It matters when the operating model depends on people talking. Ours does not: the account is read continuously and the instruction is written down for you. That is the reason we can say the distance is not the issue without it being a sales line." },
       { q: 'Do you have a Perth office?', a: "No. We are based in Sydney and work remotely across Australia and the region. If a local presence is a requirement, say so early and we will not waste your time." },
       { q: 'Do you work with B2B and resources-adjacent businesses?', a: "Yes, and the shape of the work is different: fewer decisions in the ad account, far more in what happens between the lead arriving and the deal closing. That is usually an automation and CRM project with paid social attached, rather than the other way round." },
       { q: 'Can you handle Western Australian compliance requirements?', a: "We build to whatever claims and evidentiary standards your industry requires, and where an industry has specific advertising rules the approval gate is where they get enforced. We are not lawyers and will not act as your compliance sign-off." },
@@ -1988,7 +1988,7 @@ const PAGES = [
       { href: '/digital-marketing-agency', title: 'Digital marketing agency', note: 'The full argument.' },
       { href: '/facebook-ads-perth', title: 'Facebook ads Perth', note: 'The paid social side.' },
       { href: '/marketing-automation', title: 'Marketing automation', note: 'The systems side.' },
-      { href: '/system', title: 'How the mornings work', note: 'The operating model.' },
+      { href: '/system', title: 'How the daily decisions work', note: 'The operating model.' },
     ],
   },
   {
@@ -2058,7 +2058,7 @@ const PAGES = [
        something -- is the page's strongest asset, not a hedge. */
     slug: 'ai-search-optimisation',
     founderNote: {
-      claim: 'The read happens before you are up. Nothing moves until you approve it.',
+      claim: 'The reading and the drafting are already done. Nothing moves until you approve it.',
       bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     figure: {
@@ -2182,7 +2182,7 @@ const PAGES = [
       caption: 'One operator across all of it, or any part of it on its own. The structure is the product.',
     },
     founderNote: {
-      claim: 'The read happens before you are up. Nothing moves until you approve it.',
+      claim: 'The reading and the drafting are already done. Nothing moves until you approve it.',
       bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'Services: AI Automation, AI Search and the Ad Account | Sevenam',
@@ -2193,11 +2193,11 @@ const PAGES = [
     s1: {
       h2: 'The gaps AI closes in work you already pay for.',
       paras: [
-        'Most marketing services are shaped by what one person could physically get through. An ad account is reviewed weekly because nobody can read it every morning. A new ad takes a fortnight because it waits on a shoot and an approval chain. Reporting arrives monthly, as a deck, long after the decision it describes was due. None of those intervals are correct. They are what human throughput allowed, and they got written into how the services are sold.',
+        'Most marketing services are shaped by what one person could physically get through. An ad account is reviewed weekly because nobody can read it continuously. A new ad takes a fortnight because it waits on a shoot and an approval chain. Reporting arrives monthly, as a deck, long after the decision it describes was due. None of those intervals are correct. They are what human throughput allowed, and they got written into how the services are sold.',
         'That is the gap, and it is the larger half of this. The work does not change, somebody still decides what to turn off and what to scale, but the interval collapses, and the person is left doing the judgement instead of the reading. It is invisible if you only look at AI as a new product to sell rather than as a different cost of doing the existing job.',
       ],
       items: [
-        'Media buying: read every morning instead of every week, with the day’s decisions already written up.',
+        'Media buying: read continuously instead of once a week, with the decisions already written up.',
         'Ad creative: concepts and iterations in market weekly, instead of a fortnight waiting on a shoot.',
         'Reporting: a written decision with the numbers behind it, not a monthly deck nobody opens.',
         'Follow-up: the sequence that was always going to get built later, built and running.',
@@ -2215,7 +2215,7 @@ const PAGES = [
         'AI automation: agents with real job specs, wired to the CRM and the tools you already run.',
         'AI search optimisation: being named in the answer, not only ranked in the list.',
         'Organic social automation: the posting, the replies and the reporting, without the daily handling.',
-        'AI inside the ad account: the overnight read that writes the morning decisions.',
+        'AI inside the ad account: the read that writes the decisions.',
       'AI training: the workshop that maps your work, then your team running it without us.',
       ],
     },
@@ -2250,7 +2250,7 @@ const PAGES = [
       { href: '/ai-search-optimisation', title: 'AI search optimisation', note: 'Whether an assistant names you in the answer itself.' },
       { href: '/marketing-automation', title: 'Marketing automation', note: 'The systems underneath the ads, built to the stack you have.' },
       { href: '/paid-ads', title: 'Paid ads', note: 'Meta and TikTok media buying on accounts you own.' },
-      { href: '/adwords-agency', title: 'Paid search', note: 'Google Ads on your own account, read every morning.' },
+      { href: '/adwords-agency', title: 'Paid search', note: 'Google Ads on your own account, read continuously.' },
       { href: '/google-ads-consultant', title: 'Google Ads consultant', note: 'A written read of the search account, before any retainer.' },
       { href: '/ad-creative', title: 'Ad creative', note: 'New concepts and iterations in market every week.' },
       { href: '/social-media-automation', title: 'Social media automation', note: 'Publishing and reporting without the daily handling.' },
@@ -2296,7 +2296,7 @@ const PAGES = [
        would compete with a DR 91 marketplace and a DR 85 .gov.au. */
     slug: 'ai-automation',
     founderNote: {
-      claim: 'The read happens before you are up. Nothing moves until you approve it.',
+      claim: 'The reading and the drafting are already done. Nothing moves until you approve it.',
       bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     figure: {
@@ -2325,7 +2325,7 @@ const PAGES = [
     s2: {
       h2: 'Where it works, and where it does not.',
       paras: [
-        'It works where the volume is high enough that nobody is doing the job properly and a wrong call is recoverable: triaging and routing enquiries, drafting the follow-up a human then sends, reading an ad account every morning, keeping a CRM honest, turning a week of activity into the three things that actually need a decision.',
+        'It works where the volume is high enough that nobody is doing the job properly and a wrong call is recoverable: triaging and routing enquiries, drafting the follow-up a human then sends, reading an ad account continuously, keeping a CRM honest, turning a week of activity into the three things that actually need a decision.',
         'It does not work where the judgement is the product, where the data to make the call does not exist in any system you own, or where a wrong answer is expensive and cannot be walked back. Anyone who tells you otherwise has not run one in production past the pilot. The honest version of this work is unglamorous: most of the effort is the connections and the job specs, and the model is the part that already works.',
       ],
       items: [
@@ -2394,7 +2394,7 @@ const PAGES = [
        differentiator, not a disclaimer. */
     slug: 'ai-consultant',
     founderNote: {
-      claim: 'The read happens before you are up. Nothing moves until you approve it.',
+      claim: 'The reading and the drafting are already done. Nothing moves until you approve it.',
       bio: 'I\'m Josh. Fifteen years running paid media from first sale to international scale, as an operator carrying the P&L, not a consultant presenting to one. Every check is read by me, not handed to an account manager.',
     },
     title: 'AI Consultant in Australia: Marketing and Growth | Sevenam',
@@ -2609,12 +2609,12 @@ const PAGES = [
     s2: {
       h2: 'How we run it, and what TikTok Shop changes.',
       paras: [
-        'The system is the one already described elsewhere on this site. The account is read overnight, the day’s decisions are written up before you are up, and you approve what runs. The account is yours, the creative files are yours, and nothing changes without a person saying so. What differs on TikTok is the weighting: more of the work is making things, and less of it is adjusting them.',
+        'The system is the one already described elsewhere on this site. The account is read continuously, the decisions are written up for you, and you approve what runs. The account is yours, the creative files are yours, and nothing changes without a person saying so. What differs on TikTok is the weighting: more of the work is making things, and less of it is adjusting them.',
         'The larger change is coming. TikTok Shop launches in Australia in the first half of 2027, and in markets where it already runs the ads and the storefront stop being separate decisions: the ad is the shelf. If you sell physical product, the useful work now is the slow part: whether your margin survives creator commission on top of media, and whether fulfilment copes with one video going unexpectedly well.',
       ],
       items: [
         'Your ad account, your pixel, your creative library: permanently.',
-        'Decisions written up every morning, approved by you before anything moves.',
+        'Decisions written up for you, approved before anything moves.',
         'Creative produced on a pipeline rather than a campaign cycle.',
         'TikTok Shop lands in the first half of 2027 and merges the ads with the storefront.',
       ],
@@ -2689,10 +2689,10 @@ const PAGES = [
       h2: 'What Sydney actually changes.',
       paras: [
         'Almost nothing about this work requires being in the room. Mapping what you run, deciding which jobs are worth automating, and building them happens against systems rather than in meetings, and the one genuinely useful in-person session: the workshop where somebody senior walks you through how the business really operates rather than how the org chart says it does: is a half day, once.',
-        'What being here does change is small and worth naming honestly: same timezone, so a decision does not wait overnight; the half day is easy to arrange; and we have seen enough Sydney businesses to know what the local stack usually looks like. That is the whole list. Anyone selling a Sydney postcode as the differentiator is selling the wrong thing.',
+        'What being here does change is small and worth naming honestly: same timezone, so a question gets an answer the same working day; the half day is easy to arrange; and we have seen enough Sydney businesses to know what the local stack usually looks like. That is the whole list. Anyone selling a Sydney postcode as the differentiator is selling the wrong thing.',
       ],
       items: [
-        'Same timezone, so the morning decisions land in your morning.',
+        'Same timezone, so a question gets an answer the same working day.',
         'The one workshop worth doing in person is easy to arrange.',
         'Everything after it is remote, because it runs against systems.',
         'We work with businesses outside Sydney on exactly the same terms.',
@@ -2776,11 +2776,11 @@ const PAGES = [
     s2: {
       h2: 'How this is run.',
       paras: [
-        'The account is read every morning and the decisions are written down: what to pause, what to move, what to test, and the numbers behind each one. You approve them before anything changes. The reading is where AI earns its place here: a model can go through every search term, every ad and every placement daily, which is a job no account manager does by hand at any fee.',
+        'The account is read continuously and the decisions are written down: what to pause, what to move, what to test, and the numbers behind each one. You approve them before anything changes. The reading is where AI earns its place here: a model can go through every search term, every ad and every placement daily, which is a job no account manager does by hand at any fee.',
         'What it does not do is decide. Nothing moves in the account until a person has approved it, which is the whole point of writing the decisions down rather than reporting on them afterwards.',
       ],
       items: [
-        'Written decisions every morning, approved by you.',
+        'Written decisions, approved by you.',
         'Built in your own Google Ads account from the first hour.',
         'Search, Shopping and Performance Max, where each one earns it.',
         'Run alongside Meta and TikTok rather than argued against them.',
@@ -2847,7 +2847,7 @@ const PAGES = [
       h2: 'What an engagement looks like.',
       paras: [
         'It starts as a read, not a retainer. The account, the conversion tracking and the search terms get gone through, and what comes back is written: what the account is paying for that it should not be, what is mistracked, what the structure makes impossible, and which of it is worth your time in what order.',
-        'Some accounts need nothing more than that. Where it goes further, the work is the same thing continued: the account read every morning, the decisions written down, and you approving them before anything moves. A model doing the reading is what makes daily affordable; a person approving is what keeps it sane.',
+        'Some accounts need nothing more than that. Where it goes further, the work is the same thing continued: the account read continuously, the decisions written down, and you approving them before anything moves. A model doing the reading is what makes daily affordable; a person approving is what keeps it sane.',
       ],
       items: [
         'A written read of the account, with the numbers behind each point.',
@@ -2898,7 +2898,7 @@ const PAGES = [
    most repeated positioning sentence on the site. These pages say what is
    actually run instead. The ads pages keep SUPPORT: their copy is written
    against their search terms and is not broadened for tone. */
-const SUPPORT_BROAD = "Sevenam runs the marketing system end to end: the media buying, the creative that feeds it, the automation underneath it, and whether an assistant names you when a buyer asks who does this. Written decisions every morning, approved by you, priced to the work.";
+const SUPPORT_BROAD = "Sevenam runs the marketing system end to end: the media buying, the creative that feeds it, the automation underneath it, and whether an assistant names you when a buyer asks who does this. Written decisions, approved by you, priced to the work.";
 
 const SUPPORT_AUTOMATION = "Sevenam builds the system underneath your marketing: a repository of what the market is telling you, a set of agents with real job specs, and the workflows that connect them to the CRM and the tools you already own. Scoped and quoted after we map what you run.";
 
@@ -2937,7 +2937,7 @@ const OWNERSHIP_SEARCH = {
   ],
 };
 
-const SUPPORT_SEARCH = "Sevenam runs your search account on your own Google Ads login, which queries you pay for, the copy that answers them, and written decisions every morning telling you exactly what to change that day. One fixed setup fee, a fixed monthly, priced to the work.";
+const SUPPORT_SEARCH = "Sevenam runs your search account on your own Google Ads login, which queries you pay for, the copy that answers them, and written decisions telling you exactly what to change, with the number behind each one. One fixed setup fee, a fixed monthly, priced to the work.";
 
 for (const slug of ['adwords-agency', 'google-ads-consultant']) {
   const page = PAGES.find(x => x.slug === slug);

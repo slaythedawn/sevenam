@@ -5,7 +5,7 @@
    Run from the repo root:   node tools/check.js
    Exits non-zero on any failure, so CI fails the build.
 
-   What it does NOT cover: anything that needs a browser: the 7am hero sequence,
+   What it does NOT cover: anything that needs a browser: the hero approval sequence,
    the FAQ accordion, the calculator, the quiz. Those still need a human to look.
    See "Verifying changes" in README.md. */
 const fs = require('fs');

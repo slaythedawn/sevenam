@@ -22,8 +22,8 @@ const ROOT = path.join(__dirname, '..');
 
 const SUMMARY =
   'Meta advertising systems and marketing automation for Australian ecommerce brands. ' +
-  'Sydney-based, working wherever the auction runs. The account is read overnight and the ' +
-  "day's decisions arrive at 7am in writing, with the numbers behind each one, for you to approve.";
+  'Sydney-based, working wherever the auction runs. The account is read continuously and the ' +
+  'decisions arrive in writing, with the numbers behind each one, for you to approve.';
 
 const CONTEXT = [
   'The system is installed on your own Business Manager and handed over: it is not a retainer that holds your accounts.',

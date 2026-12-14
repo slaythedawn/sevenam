@@ -9,7 +9,7 @@ const INDUSTRIES = [
     h1: 'Facebook Ads for Healthcare',
     lead: 'Compliance decides what you can say, so creative volume decides how well it works.',
     title: 'Facebook Ads for Healthcare: Compliant Creative | Sevenam',
-    description: 'Meta advertising for Australian healthcare and allied health providers. Compliant creative, decisions at 7am, on your own ad account for a fixed fee.',
+    description: 'Meta advertising for Australian healthcare and allied health providers. Compliant creative and written decisions, on your own ad account for a fixed fee.',
     s1: {
       h2: 'Compliance is the constraint, not the audience.',
       paras: [
@@ -68,7 +68,7 @@ const INDUSTRIES = [
     h1: 'Facebook Ads for Hotels',
     lead: 'Every direct booking is the one the OTAs did not take a cut of.',
     title: 'Facebook Ads for Hotels: Direct Bookings, Not OTA Commission | Sevenam',
-    description: 'Meta advertising for Australian hotels and accommodation. Drive direct bookings, run it on your own ad account, decisions at 7am for a fixed fee.',
+    description: 'Meta advertising for Australian hotels and accommodation. Drive direct bookings, run it on your own ad account, written decisions for a fixed fee.',
     s1: {
       h2: 'The commission you are trying to avoid.',
       paras: [
@@ -86,7 +86,7 @@ const INDUSTRIES = [
       h2: 'What the daily decisions handle.',
       paras: [
         "Rates change, availability changes and demand changes daily; the advertising usually does not. That mismatch is the single most expensive thing in most accommodation accounts.",
-        "The system reads the account overnight and writes what should change that day: where budget moves as occupancy shifts, which creative to push into a soft midweek, what to stop when a period is already filling.",
+        "The system reads the account continuously and writes what should change: where budget moves as occupancy shifts, which creative to push into a soft midweek, what to stop when a period is already filling.",
       ],
       items: [
         'Budget follows occupancy rather than a fixed monthly plan.',
@@ -127,7 +127,7 @@ const INDUSTRIES = [
     h1: 'Facebook Ads for Real Estate Agents',
     lead: 'Listings sell themselves. Appraisals are what the advertising is actually for.',
     title: 'Facebook Ads for Real Estate Agents: Appraisals First | Sevenam',
-    description: 'Meta advertising for Australian real estate agents and agencies. Vendor appraisals and buyer enquiry on your own ad account, decisions at 7am, fixed fee.',
+    description: 'Meta advertising for Australian real estate agents and agencies. Vendor appraisals and buyer enquiry on your own ad account, written decisions, fixed fee.',
     s1: {
       h2: 'Listing ads are the easy half.',
       paras: [
@@ -186,7 +186,7 @@ const INDUSTRIES = [
     h1: 'Facebook Ads for Schools',
     lead: 'One enrolment decision, made by a family, over a year or more.',
     title: 'Facebook Ads for Schools: Enrolment Enquiry That Converts | Sevenam',
-    description: 'Meta advertising for Australian schools and education providers. Enrolment enquiry on your own ad account, with decisions at 7am and a fixed fee.',
+    description: 'Meta advertising for Australian schools and education providers. Enrolment enquiry on your own ad account, with written decisions and a fixed fee.',
     s1: {
       h2: 'An enrolment is not a purchase.',
       paras: [
@@ -245,7 +245,7 @@ const INDUSTRIES = [
     h1: 'NDIS Facebook Ads',
     lead: 'Participant enquiry, generated within the rules, measured on who you can actually support.',
     title: 'NDIS Facebook Ads: Participant Enquiry, Within the Rules | Sevenam',
-    description: 'Meta advertising for Australian NDIS providers. Compliant participant enquiry on your own ad account, decisions at 7am, a fixed fee priced to the work.',
+    description: 'Meta advertising for Australian NDIS providers. Compliant participant enquiry on your own ad account, written decisions, a fixed fee priced to the work.',
     s1: {
       h2: 'Volume is not the problem. Fit is.',
       paras: [
@@ -300,7 +300,7 @@ const INDUSTRIES = [
   },
 ];
 
-const SUPPORT = "Sevenam installs a Meta advertising system on your own ad account and runs the technology that operates it: written decisions at 7am every morning telling you exactly what to do that day. One fixed setup fee, a fixed monthly, priced to the work.";
+const SUPPORT = "Sevenam installs a Meta advertising system on your own ad account and runs the technology that operates it: written decisions telling you exactly what to change, with the number behind each one. One fixed setup fee, a fixed monthly, priced to the work.";
 
 function build() {
   return INDUSTRIES.map(v => ({

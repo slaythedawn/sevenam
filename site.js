@@ -203,43 +203,15 @@
     onDrift();
   }
 
-  /* ------------------------------------------------- header 07:00 announcement */
-  /* Real local time: the band shows for the five minutes after 7am. ?seven forces it. */
-  function setupNavBand() {
-    var header = q("header");
-    if (!header || q("[data-seven-band]")) return;
-    var demo = false;
-    try { demo = new URLSearchParams(location.search).has("seven"); } catch (e) {}
-    function check() {
-      var t = new Date();
-      var secs = t.getHours() * 3600 + t.getMinutes() * 60 + t.getSeconds();
-      var on = demo || (secs >= 25200 && secs < 25500);
-      var band = q("[data-seven-band]");
-      if (on && !band) {
-        band = document.createElement("div");
-        band.setAttribute("data-seven-band", "");
-        band.style.cssText = "background:" + VOLT + "; color:#0A0A0A; padding:9px 32px; text-align:center;" +
-          "font-size:13px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase;" +
-          (reduced ? "" : "animation:chipIn 0.5s " + EASE + " both;");
-        band.textContent = "07:00: today's decisions are ready";
-        header.appendChild(band);
-      } else if (!on && band) {
-        band.remove();
-      }
-    }
-    check();
-    setInterval(check, 30000);
-  }
-
-  /* ------------------------------------------------------ the 7am hero moment */
+  /* --------------------------------------------------- the approval moment */
   /* The sequence loops. Every element it mutates is snapshotted before the first
      run and restored between cycles, so a repeat starts from exactly the state
      the HTML shipped in rather than from wherever the last cycle left off. It
      only advances while the hero is on screen and the tab is visible. */
   function setupHero() {
-    var clock = q("[data-clock]");
+    var clock = q("[data-readout]");
     if (!clock) return;
-    var label = q("[data-clock-label]");
+    var label = q("[data-readout-label]");
     var approved = false;
 
     var hTimers = [];
@@ -278,7 +250,7 @@
 
     function settle(instant) {
       clock.style.color = VOLT;
-      if (label) { label.textContent = "Today's decisions are ready"; label.style.color = VOLT; }
+      if (label) { label.textContent = "Decisions waiting for you"; label.style.color = VOLT; }
       var btn = q("[data-approve]");
       if (btn) { btn.style.background = VOLT; btn.style.color = "#0A0A0A"; btn.style.cursor = "pointer"; }
       if (instant) {
@@ -313,9 +285,13 @@
         }, 220 + i * 320);
       });
       hLater(function () {
-        if (badge) { badge.textContent = "Done · 07:04"; badge.style.color = "#8A8A82"; }
+        setClock("0");
+        if (label) { label.textContent = "Nothing waiting"; label.style.color = "#8A8A82"; }
+        clock.style.color = "#8A8A82";
+        clock.style.textShadow = "none";
+        if (badge) { badge.textContent = "All actioned"; badge.style.color = "#8A8A82"; }
         if (foot) {
-          foot.textContent = "All three changes are live in your account. Nothing else to do today.";
+          foot.textContent = "All three changes are live in your account. Nothing else waiting.";
           foot.style.color = "#B5B5AD";
         }
       }, 1300);
@@ -369,7 +345,7 @@
 
     function setClock(v) { clock.textContent = v; }
 
-    if (reduced) { setClock("07:00"); settle(true); return; }
+    if (reduced) { setClock("3"); settle(true); return; }
 
     collect();
 
@@ -380,7 +356,14 @@
     function run() {
       clearHero();
       restore();
-      ["06:58", "06:59", "07:00"].forEach(function (v, i) {
+      /* The readout counts the decisions as they are found rather than
+         counting down to a time. It matches the three rows in the card below
+         it, so the number is the illustration, not a claim about an account.
+         It opens on the reading state so the first thing a viewer sees is not
+         the shipped "3" dropping back to "1", which read as a glitch. */
+      setClock("0");
+      if (label) { label.textContent = "Reading your account"; label.style.color = "#55554F"; }
+      ["1", "2", "3"].forEach(function (v, i) {
         hLater(function () { setClock(v); }, 900 + i * 900);
       });
       hLater(fireSeven, 900 + 2 * 900);
@@ -1537,7 +1520,6 @@
   /* ------------------------------------------------------------------- init */
   function init() {
     recordFirstTouch();
-    setupNavBand();
     setupReveals();
     setupParallax();
     setupDrift();

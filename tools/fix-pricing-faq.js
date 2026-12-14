@@ -42,7 +42,7 @@ const section = `<section data-pricing-faq style="padding: 112px 32px; border-bo
 
   `;
 
-/* Insert immediately before the closing 07:00 CTA section. */
+/* Insert immediately before the closing CTA section. */
 const main = html.slice(html.indexOf('<main'), html.indexOf('</main>'));
 const lastSectionAt = html.indexOf('<main') + main.lastIndexOf('<section');
 html = html.slice(0, lastSectionAt) + section + html.slice(lastSectionAt);

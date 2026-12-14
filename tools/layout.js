@@ -657,7 +657,7 @@ function related(cards) {
 function closing(c) {
   return `<section style="background: ${INK}; color: rgb(247, 247, 245); padding: clamp(65px, 10.4vw, 130px) 32px;">
     <div style="max-width: 1240px; margin: 0px auto; display: flex; flex-direction: column; align-items: flex-start; gap: 30px;">
-      <span style="background: ${VOLT}; color: ${INK}; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; padding: 5px 9px; border-radius: 3px;">07:00</span>
+      <span style="background: ${VOLT}; color: ${INK}; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 9px; border-radius: 3px;">Next step</span>
       <h2 style="margin: 0px; max-width: 18ch; font-size: clamp(38px, 5.4vw, 74px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.05;">${esc(c.h2)}</h2>
       <p style="margin: 0px; max-width: 56ch; font-size: 19px; line-height: 1.65; color: ${INK_TEXT};">${esc(c.p)}</p>
       <a href="/apply" class="scp0" style="background: ${VOLT}; color: ${INK}; font-size: 17px; font-weight: 600; padding: 18px 30px; border-radius: 4px;">Get started</a>

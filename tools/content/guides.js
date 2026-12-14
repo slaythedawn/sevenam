@@ -1,7 +1,7 @@
 /* Guides and tools pages. These carry Article schema rather than Service, and
    their job is to be genuinely useful whether or not the reader ever buys. */
 
-const SUPPORT = "Sevenam installs a Meta advertising system on your own ad account and runs the technology that operates it: written decisions at 7am every morning telling you exactly what to do that day. One fixed setup fee, a fixed monthly, priced to the work.";
+const SUPPORT = "Sevenam installs a Meta advertising system on your own ad account and runs the technology that operates it: written decisions telling you exactly what to change, with the number behind each one. One fixed setup fee, a fixed monthly, priced to the work.";
 
 const PAGES = [
   {
@@ -1002,13 +1002,13 @@ const PAGES = [
       { q: 'Why do agencies still charge a percentage?', a: "Because it is simple to explain, it scales revenue without scaling headcount, and clients have accepted it for years. Those are good reasons for an agency and not reasons for you." },
       { q: 'What if automation improves further?', a: "Then the remaining work concentrates even harder on creative and judgement, and the case for a spend-based fee gets weaker again. We would rather be positioned for that than against it." },
       { q: 'Does this mean media buying is dead?', a: "It means the mechanical part is. Somebody still has to decide what to stop, what to scale and what to make next, and those decisions are worth more now, not less." },
-      { q: 'Where does AI fit?', a: "In reading the account overnight and drafting the day's decisions, and in creative production volume. Not in deciding what your customers are worth or what is worth saying to them." },
+      { q: 'Where does AI fit?', a: "In reading the account continuously and drafting the decisions, and in creative production volume. Not in deciding what your customers are worth or what is worth saying to them." },
     ],
     closing: { h2: 'See what the thesis looks like applied to your account.', p: "Fifteen minutes with Josh, no pitch deck. Or leave your details first and get a straight read on which part fits." },
     related: [
       { href: '/agency-fee', title: 'Agency fee calculator', note: 'The percentage, in dollars.' },
       { href: '/about', title: 'About', note: 'Who builds the system.' },
-      { href: '/system', title: 'How it works', note: 'Overnight, then 7am.' },
+      { href: '/system', title: 'How it works', note: 'Read, written, approved by you.' },
       { href: '/ai-marketing-agency', title: 'Where we use AI', note: 'And where we do not.' },
     ],
   },
@@ -1059,7 +1059,7 @@ const PAGES = [
       { href: '/meta-ads-mcp', title: 'Meta Ads MCP', note: 'The connector, explained.' },
       { href: '/meta-ads-manager', title: 'Ads Manager', note: 'What each level controls.' },
       { href: '/automate-meta-ads', title: 'Automating Meta ads', note: 'What holds up daily.' },
-      { href: '/system', title: 'How ours runs', note: 'Read overnight, decided by 7am.' },
+      { href: '/system', title: 'How ours runs', note: 'Read, written, approved by you.' },
       { href: '/meta-advantage-plus', title: 'Advantage+', note: 'Meta’s own automation.' },
     ],
   },
@@ -1103,13 +1103,13 @@ const PAGES = [
       { q: 'What permissions does it need?', a: "ads_read to analyse, ads_management to change anything. Start with read. It answers nearly every question worth asking and it cannot spend your money." },
       { q: 'Is it safe?', a: "As safe as the token you give it and the approval step you put behind it. The risk is not the protocol, it is granting write access to something nobody is checking. Scope it narrowly and revoke it from Business Settings when it is idle." },
       { q: 'Can it run without me watching?', a: "The reading can, and should: that is the tedious part. Letting it act unattended is a different decision, and we do not recommend it for anything that moves budget." },
-      { q: 'Do you use one?', a: "Yes. The system reads accounts overnight through a connector and writes the day's decisions with the numbers behind each one. Nothing is actioned until someone agrees to it." },
+      { q: 'Do you use one?', a: "Yes. The system reads accounts continuously through a connector and writes the decisions with the numbers behind each one. Nothing is actioned until someone agrees to it." },
     ],
     closing: { h2: 'See how a daily read actually works.', p: "Fifteen minutes with Josh, no pitch deck. Tell him what you are running and he will talk through what a daily read looks for." },
     related: [
       { href: '/ai-in-meta-ads-manager', title: 'AI in Ads Manager', note: 'The three ways in.' },
       { href: '/automate-meta-ads', title: 'Automating Meta ads', note: 'What survives daily use.' },
-      { href: '/system', title: 'How ours runs', note: 'Read overnight, decided by 7am.' },
+      { href: '/system', title: 'How ours runs', note: 'Read, written, approved by you.' },
       { href: '/how-to-run-meta-ads-yourself', title: 'Running it yourself', note: 'The manual version.' },
     ],
   },
@@ -1159,7 +1159,7 @@ const PAGES = [
     related: [
       { href: '/meta-ads-mcp', title: 'Meta Ads MCP', note: 'The connector, explained.' },
       { href: '/ai-in-meta-ads-manager', title: 'AI in Ads Manager', note: 'The three ways in.' },
-      { href: '/system', title: 'How ours runs', note: 'Read overnight, decided by 7am.' },
+      { href: '/system', title: 'How ours runs', note: 'Read, written, approved by you.' },
       { href: '/agency-fee', title: 'What a percentage costs', note: 'Run your own numbers.' },
     ],
   },
@@ -1207,7 +1207,7 @@ const PAGES = [
       { q: 'Why do Ads Manager numbers not match my store?', a: "Because they are counting different things by different rules: modelled versus recorded, view-through windows, cross-device stitching, and browsers that block what they can. Treat Ads Manager as the steering instrument and your own sales data as the scoreboard, and reconcile them monthly rather than expecting agreement." },
       { q: 'Can I let Meta run the account for me?', a: "Parts of it, and increasingly well: Advantage+ placements and audience expansion do a job that hand-building rarely beats. What no automation inside the interface does is decide what to stop funding this morning, which is the decision that actually moves an account." },
     ],
-    closing: { h2: 'Or have the decisions arrive already made.', p: "Reading Ads Manager well is a daily job. If you would rather it arrived written down each morning with the numbers behind it, that is what we build." },
+    closing: { h2: 'Or have the decisions arrive already made.', p: "Reading Ads Manager well is a daily job. If you would rather it arrived written down with the numbers behind it, that is what we build." },
     related: [
       { href: '/ai-in-meta-ads-manager', title: 'AI inside Ads Manager', note: 'What it can and cannot do.' },
       { href: '/how-to-run-meta-ads-yourself', title: 'Run it yourself', note: 'The honest version.' },

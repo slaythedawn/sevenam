@@ -73,8 +73,7 @@ function card({ headline, support }) {
   .glow{position:absolute;right:-160px;top:-160px;width:620px;height:620px;border-radius:50%;
         background:radial-gradient(circle,rgba(216,255,0,0.16) 0%,rgba(216,255,0,0) 68%)}
   .top{display:flex;align-items:center;gap:16px;position:relative}
-  .badge{background:${VOLT};color:${INK};font-size:20px;font-weight:600;letter-spacing:0.04em;
-         font-variant-numeric:tabular-nums;padding:7px 12px;border-radius:5px}
+  .badge{display:block;width:38px;height:38px}
   .mark{font-size:24px;font-weight:600;letter-spacing:-0.02em;color:${PAPER}}
   h1{font-size:${size}px;font-weight:600;letter-spacing:-0.035em;line-height:1.04;
      max-width:19ch;position:relative;text-wrap:balance}
@@ -86,7 +85,7 @@ function card({ headline, support }) {
   .rule{position:absolute;left:0;top:-1px;width:132px;height:2px;background:${VOLT}}
 </style></head><body>
   <div class="glow"></div>
-  <div class="top"><span class="badge">07:00</span><span class="mark">sevenam</span></div>
+  <div class="top"><svg class="badge" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="${VOLT}"/><path d="M18.4 17.6h27.2v6.1L31.9 46.4h-9.3l13.4-22.4H18.4z" fill="${INK}"/></svg><span class="mark">sevenam</span></div>
   <div>
     <h1>${esc(headline)}</h1>
     <p class="support">${esc(trimmed)}</p>
